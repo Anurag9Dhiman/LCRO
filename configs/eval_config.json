@@ -1,0 +1,12 @@
+{
+  "datasets": {
+    "gsm8k":  {"hf_name": "gsm8k",                      "hf_config": "main",   "answer_type": "integer"},
+    "math":   {"hf_name": "hendrycks/competition_math",  "hf_config": null,     "answer_type": "latex"},
+    "bbh":    {"hf_name": "maveriq/bigbenchhard",        "hf_config": null,     "answer_type": "string"}
+  },
+  "baselines": ["sft", "rlhf", "vanilla_dpo"],
+  "n_seeds": 5,
+  "bootstrap_n": 1000,
+  "significance_alpha": 0.05,
+  "metrics": ["task_accuracy", "contradiction_rate", "uncertainty"]
+}

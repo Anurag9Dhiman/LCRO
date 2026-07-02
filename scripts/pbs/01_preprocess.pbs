@@ -1,0 +1,37 @@
+#!/bin/bash
+#PBS -N lcro_preprocess
+#PBS -q gpu
+#PBS -l select=1:ncpus=8:mem=32gb
+#PBS -l walltime=02:00:00
+#PBS -o logs/pbs/01_preprocess.out
+#PBS -e logs/pbs/01_preprocess.err
+#PBS -j oe
+
+# ── LCRO Step 0: Preprocess all datasets ──────────────────────────────────────
+# Runtime: ~30 min (downloads + tokenization)
+# Runs on CPU — no GPU needed.
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+
+# Environment
+module purge
+module load nvhpc-24.5/nvhpc-hpcx-cuda12/24.5
+source /home/apps/MLDL/DL-CondaPy3/etc/profile.d/conda.sh
+conda activate /home/ma25m004/lcro_env
+
+export TRANSFORMERS_OFFLINE=1
+export HF_DATASETS_OFFLINE=1
+export TOKENIZERS_PARALLELISM=false
+export HF_HOME=/scratch/ma25m004/huggingface_cache
+
+mkdir -p logs/pbs logs/app data/processed
+
+echo "[PBS] Job ID: $PBS_JOBID  Node: $(hostname)  Start: $(date)"
+
+python scripts/run_preprocess.py \
+    --config     configs/lcro_config.json \
+    --output_dir data/processed \
+    --log_dir    logs/app
+
+echo "[PBS] Preprocess done: $(date)"

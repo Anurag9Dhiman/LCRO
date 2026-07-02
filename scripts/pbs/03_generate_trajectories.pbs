@@ -1,0 +1,70 @@
+#!/bin/bash
+#PBS -N lcro_gen_${MODEL}_${DATASET}
+#PBS -q gpu
+#PBS -l select=1:ncpus=8:mem=64gb:ngpus=2
+#PBS -l walltime=24:00:00
+#PBS -o logs/pbs/03_gen_${MODEL}_${DATASET}.out
+#PBS -e logs/pbs/03_gen_${MODEL}_${DATASET}.err
+#PBS -j oe
+
+# ── LCRO Step 2: Generate K=8 trajectories per problem ────────────────────────
+# One PBS job per (model, dataset) — 9 jobs total.
+# Submit with: MODEL=llama DATASET=gsm8k qsub 03_generate_trajectories.pbs
+#
+# Runtime per job:
+#   GSM8K  (~7.5K train): ~6h  on 2×V100
+#   MATH   (~7.5K train): ~10h on 2×V100
+#   BBH    (~5.4K train): ~5h  on 2×V100
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+
+# ── model and dataset must be set via environment variables ──
+MODEL="${MODEL:?Set MODEL env var: llama|mistral|qwen}"
+DATASET="${DATASET:?Set DATASET env var: gsm8k|math|bbh}"
+
+module purge
+module load nvhpc-24.5/nvhpc-hpcx-cuda12/24.5
+source /home/apps/MLDL/DL-CondaPy3/etc/profile.d/conda.sh
+conda activate /home/ma25m004/lcro_env
+
+export TRANSFORMERS_OFFLINE=1
+export HF_DATASETS_OFFLINE=1
+export TOKENIZERS_PARALLELISM=false
+export HF_HOME=/scratch/ma25m004/huggingface_cache
+
+mkdir -p logs/pbs logs/app "data/trajectories/$MODEL/$DATASET"
+
+echo "[PBS] Job ID: $PBS_JOBID  Node: $(hostname)  Model: $MODEL  Dataset: $DATASET"
+echo "[PBS] Start: $(date)"
+nvidia-smi
+
+# Resolve model path from config
+MODEL_PATH=$(python -c "
+import json
+cfg = json.load(open('configs/lcro_config.json'))
+m = next((x for x in cfg['models'] if x['slug']=='$MODEL'), {})
+print(m.get('local_path', m.get('hf_name', '')))
+")
+
+if [ -z "$MODEL_PATH" ]; then
+    echo "ERROR: Could not resolve model path for $MODEL" >&2
+    exit 1
+fi
+
+RESUME_FLAG=""
+[ -d "data/trajectories/$MODEL/$DATASET" ] && RESUME_FLAG="--resume"
+
+python scripts/run_generate_trajectories.py \
+    --model      "$MODEL" \
+    --dataset    "$DATASET" \
+    --config     configs/lcro_config.json \
+    --data_dir   data/processed \
+    --output_dir data/trajectories \
+    --model_path "$MODEL_PATH" \
+    --log_dir    logs/app \
+    --shard_size 500 \
+    --device     cuda \
+    $RESUME_FLAG
+
+echo "[PBS] Generate done ($MODEL/$DATASET): $(date)"

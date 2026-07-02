@@ -1,0 +1,49 @@
+# Large data and model files — not tracked in git
+checkpoints/
+data/trajectories/
+data/scored/
+data/pairs/
+data/ref_logprobs/
+data/trajectory_state/
+data/raw/
+data/preference_pairs/
+logs/
+results/latent_analysis/
+results/figures/
+results/tables/
+results/lcro/
+results/vanilla_dpo/
+results/baseline/
+results/no_sft/
+results/no_consistency/
+
+# Conda environment
+lcro_env/
+lcro_wheels/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Slurm job outputs (generated at runtime)
+logs/slurm/
+
+# Keep processed data (small, needed to reproduce)
+!data/processed/

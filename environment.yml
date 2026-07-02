@@ -1,0 +1,28 @@
+name: lcro
+channels:
+  - conda-forge
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - conda-forge::pyarrow
+  - pip:
+    - --extra-index-url https://download.pytorch.org/whl/cu118
+    - torch==2.0.1+cu118
+    - transformers==4.45.0
+    - peft==0.10.0
+    - trl==0.8.6
+    - accelerate==0.29.0
+    - datasets==2.18.0
+    - "numpy<2.0"
+    - scikit-learn==1.4.0
+    - scipy==1.12.0
+    - plotly==5.18.0
+    - pandas==2.1.4
+    - tokenizers==0.20.0
+    - sentencepiece==0.2.0
+    - protobuf==3.20.3
+    - tqdm==4.66.2
+    - omegaconf==2.3.0
+    - tensorboard==2.14.0

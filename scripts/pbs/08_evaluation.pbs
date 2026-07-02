@@ -1,0 +1,56 @@
+#!/bin/bash
+#PBS -N lcro_eval
+#PBS -q gpu
+#PBS -l select=1:ncpus=8:mem=80gb:ngpus=2
+#PBS -l walltime=12:00:00
+#PBS -o logs/pbs/08_evaluation.out
+#PBS -e logs/pbs/08_evaluation.err
+#PBS -j oe
+
+# ── LCRO Step 7: Evaluate trained models ──────────────────────────────────────
+# Run after all step 07 (dpo_training) jobs complete.
+# Evaluates all (model, dataset) combinations in a single job.
+# n_seeds=5 evaluation runs per combination → bootstrap 95% CI.
+# Results logged to logs/app/evaluate.jsonl.
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+
+module purge
+module load nvhpc-24.5/nvhpc-hpcx-cuda12/24.5
+source /home/apps/MLDL/DL-CondaPy3/etc/profile.d/conda.sh
+conda activate /home/ma25m004/lcro_env
+
+export TRANSFORMERS_OFFLINE=1
+export HF_DATASETS_OFFLINE=1
+export TOKENIZERS_PARALLELISM=false
+export HF_HOME=/scratch/ma25m004/huggingface_cache
+
+mkdir -p logs/pbs logs/app results
+
+echo "[PBS] Job ID: $PBS_JOBID  Node: $(hostname)"
+echo "[PBS] Start: $(date)"
+nvidia-smi
+
+# Evaluate all models and datasets
+for MODEL in llama mistral qwen; do
+    MODEL_PATH=$(python -c "
+import json
+cfg = json.load(open('configs/lcro_config.json'))
+m = next((x for x in cfg['models'] if x['slug']=='$MODEL'), {})
+print(m.get('local_path', m.get('hf_name', '')))
+")
+    python scripts/run_evaluation.py \
+        --config          configs/lcro_config.json \
+        --model           "$MODEL" \
+        --checkpoint_dir  checkpoints/dpo \
+        --data_dir        data/processed \
+        --verifier_ckpt   checkpoints/verifier/best_model.pt \
+        --log_dir         logs/app \
+        --n_seeds         5 \
+        --model_path      "$MODEL_PATH" \
+        --device          cuda
+    echo "[PBS] Evaluation done for $MODEL: $(date)"
+done
+
+echo "[PBS] All evaluations done: $(date)"
