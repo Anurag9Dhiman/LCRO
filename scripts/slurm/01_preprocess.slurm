@@ -1,7 +1,7 @@
 #!/bin/bash
 #SBATCH --job-name=lcro_preprocess
 #SBATCH --partition=gpu
-#SBATCH -A iitm                   # <-- replace with your PARAM-Rudra account name
+#SBATCH -A YOUR_HPC_ACCOUNT   # set to your cluster account (sbatch --account=... or edit here)
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=8
@@ -20,13 +20,14 @@ set -euo pipefail
 cd "$SLURM_SUBMIT_DIR"
 
 module purge
-module load nvhpc-24.5/nvhpc-hpcx-cuda12/24.5                # adjust to available module: `module avail cuda`
+# Load CUDA module for your cluster — adjust name as needed (run: module avail cuda)
+module load cuda/12.4
 
-source /home/apps/MLDL/DL-CondaPy3/etc/profile.d/conda.sh
-conda activate /home/ma25m004/lcro_env
+eval "$(conda shell.bash hook)" 2>/dev/null || source "$(conda info --base)/etc/profile.d/conda.sh"
+conda activate lcro
 
 export TRANSFORMERS_OFFLINE=1
-export HF_HOME=/scratch/$USER/huggingface_cache
+export HF_HOME="${HF_HOME:-$HOME/.cache/huggingface}"
 export HF_DATASETS_OFFLINE=1
 export TOKENIZERS_PARALLELISM=false
 

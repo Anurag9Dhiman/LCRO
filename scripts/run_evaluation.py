@@ -34,15 +34,14 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from src.logging_utils import JSONLLogger
 from src.reproducibility import set_global_seed
 
-VALID_MODELS   = ["llama", "mistral", "qwen"]
 VALID_DATASETS = ["gsm8k", "math", "bbh"]
 
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Evaluate LCRO models")
     p.add_argument("--config",          default="configs/lcro_config.json")
-    p.add_argument("--model",           default=None, choices=VALID_MODELS + [None],
-                   help="Limit to one model (default: all)")
+    p.add_argument("--model",           default=None,
+                   help="Limit to one model slug (default: all in config)")
     p.add_argument("--dataset",         default=None, choices=VALID_DATASETS + [None],
                    help="Limit to one dataset (default: all)")
     p.add_argument("--checkpoint_dir",  default="checkpoints/dpo")
@@ -75,7 +74,7 @@ def main() -> None:
     cfg.setdefault("evaluation", {})["n_seeds"] = args.n_seeds
 
     model_cfgs = {m["slug"]: m for m in cfg.get("models", [])}
-    models   = [args.model]   if args.model   else [m for m in VALID_MODELS if m in {x["slug"] for x in cfg.get("models", [])}]
+    models   = [args.model]   if args.model   else [m["slug"] for m in cfg.get("models", [])]
     datasets = [args.dataset] if args.dataset else VALID_DATASETS
 
     vcfg = cfg.get("verifier", {})
@@ -84,7 +83,7 @@ def main() -> None:
 
     for model_slug in models:
         model_info = model_cfgs.get(model_slug, {})
-        base_model_path = args.model_path or model_info.get("hf_name")
+        base_model_path = args.model_path or model_info.get("local_path") or model_info.get("hf_name")
         if base_model_path is None:
             logger.warning("no_model_path", model=model_slug)
             continue

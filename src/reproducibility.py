@@ -30,7 +30,7 @@ def set_global_seed(seed: int) -> None:
 def make_run_seed(model_name: str, dataset: str, shard_idx: int = 0) -> int:
     """
     Deterministic seed per (model, dataset, shard) combination.
-    Ensures trajectory generation is reproducible across PBS restarts.
+    Ensures trajectory generation is reproducible across job-scheduler restarts.
     """
     key = f"{model_name}||{dataset}||{shard_idx}"
     # Keep within 32-bit range for numpy compatibility (numpy<2.0)

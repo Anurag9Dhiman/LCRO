@@ -1,4 +1,4 @@
-"""Quick verification suite for LCRO codebase — run on login node before qsub."""
+"""Quick verification suite for LCRO codebase — run before submitting any jobs."""
 import sys
 import os
 import tempfile

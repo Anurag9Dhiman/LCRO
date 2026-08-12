@@ -219,7 +219,7 @@ def train_verifier(
         output_dir:    checkpoint directory
         config:        verifier_config.json contents
         logger:        JSONLLogger instance
-        walltime:      PBS walltime string HH:MM:SS
+        walltime:      HPC walltime string HH:MM:SS
         resume:        whether to resume from latest checkpoint
 
     Returns:

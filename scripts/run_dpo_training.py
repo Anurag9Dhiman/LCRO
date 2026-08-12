@@ -37,13 +37,12 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from src.logging_utils import JSONLLogger
 from src.reproducibility import set_global_seed
 
-VALID_MODELS   = ["llama", "mistral", "qwen"]
 VALID_DATASETS = ["gsm8k", "math", "bbh"]
 
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="LCRO DPO training")
-    p.add_argument("--model",           required=True, choices=VALID_MODELS)
+    p.add_argument("--model",           required=True)
     p.add_argument("--dataset",         required=True, choices=VALID_DATASETS)
     p.add_argument("--config",          default="configs/lcro_config.json")
     p.add_argument("--pairs_dir",       default="data/pairs")
@@ -86,7 +85,7 @@ def main() -> None:
 
     model_cfgs = {m["slug"]: m for m in cfg.get("models", [])}
     model_info = model_cfgs.get(args.model, {})
-    model_path = args.model_path or model_info.get("hf_name")
+    model_path = args.model_path or model_info.get("local_path") or model_info.get("hf_name")
     if model_path is None:
         raise ValueError(
             f"No model path for '{args.model}'. Pass --model_path or set hf_name in config."

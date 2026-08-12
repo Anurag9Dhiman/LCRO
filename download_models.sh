@@ -1,21 +1,25 @@
 #!/bin/bash
-# Download and cache all models needed for LCRO.
-# Run ONCE on the login node (has internet). Compute nodes use TRANSFORMERS_OFFLINE=1.
+# Download and cache all model weights needed for LCRO.
 #
-# Usage: bash download_models.sh
+# Run this once before starting training. On HPC clusters, run on the
+# login node (which has internet access) and set HF_HOME to a directory
+# visible to compute nodes.
 #
-# Models downloaded (~60 GB total):
-#   microsoft/deberta-v3-large  (~900 MB) — step-consistency verifier
-#   mistralai/Mistral-7B-Instruct-v0.2 (~14 GB) — policy model
-#   Qwen/Qwen2-7B-Instruct      (~15 GB) — policy model
+# Usage:
+#   bash download_models.sh
+#
+# Models downloaded (~30 GB total):
+#   microsoft/deberta-v3-large         (~900 MB)  — step-consistency verifier
+#   mistralai/Mistral-7B-Instruct-v0.2 (~14 GB)   — policy model (optional)
+#   Qwen/Qwen2-7B-Instruct             (~15 GB)   — policy model (optional)
 
 set -euo pipefail
 cd "$(dirname "$0")"
 
-source /home/apps/MLDL/DL-CondaPy3/etc/profile.d/conda.sh
-conda activate /home/ma25m004/lcro_env
+eval "$(conda shell.bash hook)" 2>/dev/null || source "$(conda info --base)/etc/profile.d/conda.sh"
+conda activate lcro
 
-export HF_HOME=/scratch/ma25m004/huggingface_cache
+export HF_HOME="${HF_HOME:-$HOME/.cache/huggingface}"
 export TOKENIZERS_PARALLELISM=false
 
 echo "============================================================"
@@ -41,10 +45,10 @@ for hf_name, role in models:
             AutoModel.from_pretrained(hf_name)
         else:
             AutoModelForCausalLM.from_pretrained(hf_name)
-        print(f"  ✓ {hf_name} cached.", flush=True)
+        print(f"  Done: {hf_name}", flush=True)
     except Exception as e:
-        print(f"  ✗ FAILED: {e}", flush=True)
+        print(f"  FAILED: {e}", flush=True)
         raise
 
-print("\nAll models cached. Ready to submit PBS jobs.")
+print("\nAll models cached.")
 EOF
