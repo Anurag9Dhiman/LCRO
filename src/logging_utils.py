@@ -2,7 +2,7 @@
 Structured JSONL logger for LCRO.
 
 Writes every event as a single JSON line to a JSONL file (append mode,
-line-buffered — safe across PBS restarts) and echoes human-readable output
+line-buffered — safe across job-scheduler restarts) and echoes human-readable output
 to stderr via stdlib logging. No external dependencies (no wandb, no loguru).
 """
 
@@ -36,7 +36,7 @@ class JSONLLogger:
         self._start_ts = time.time()
 
         os.makedirs(os.path.dirname(os.path.abspath(log_path)), exist_ok=True)
-        # Append mode: safe if PBS restarts the job
+        # Append mode: safe if the job scheduler restarts the job
         self._fh = open(log_path, "a", buffering=1)
 
         # Human-readable stderr logger

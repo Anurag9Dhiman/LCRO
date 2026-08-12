@@ -6,7 +6,7 @@ Subclasses TRL DPOTrainer (trl==0.8.6) to add:
   2. Uncertainty penalty: high variance in V_phi scores across the pair
   3. Pre-computed reference log-probs (no reference forward pass during training)
   4. Per-step JSONL logging (no wandb required)
-  5. Walltime-aware checkpointing for PBS 48h limit
+  5. Walltime-aware checkpointing (graceful save before HPC walltime limit)
 
 Compatible with:
   - trl==0.8.6
@@ -301,7 +301,7 @@ def run_lcro_training(
       5. Create LCROTrainer and run training
       6. Save final checkpoint
     """
-    # Deferred imports — avoids fork-crash on PBS multi-node launch
+    # Deferred imports — avoids fork-crash on multi-node launch
     from datasets import Dataset as HFDataset  # noqa: PLC0415
 
     from src.dataset.preference_builder import load_pairs_gz  # noqa: PLC0415
@@ -411,7 +411,7 @@ def run_lcro_training(
 
     # ── 5d. Resume: restore model weights from latest checkpoint ─────────
     # Optimizer state is not restored (starts fresh) — momentum is lost but
-    # model weights are preserved, which is what matters for PBS requeue.
+    # model weights are preserved, which is what matters for job requeue.
     if resume:
         latest = ckpt_mgr.load_latest()
         if latest is not None:

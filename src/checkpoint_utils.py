@@ -1,5 +1,5 @@
 """
-Checkpoint management and PBS walltime guard for LCRO.
+Checkpoint management and walltime guard for LCRO.
 
 CheckpointManager:
   - Saves model, optimizer, scheduler, RNG state, and metadata
@@ -7,8 +7,8 @@ CheckpointManager:
   - Rotates old checkpoints, always keeps the best
 
 WalltimeGuard:
-  - Monitors PBS walltime and triggers graceful save 30 min before limit
-  - Handles SIGTERM and SIGUSR1 (PBS preemption signals)
+  - Monitors HPC walltime and triggers graceful save 30 min before limit
+  - Handles SIGTERM and SIGUSR1 (job-scheduler preemption signals)
 """
 
 import hashlib
@@ -195,7 +195,7 @@ class CheckpointManager:
             self.manifest["best_metric_value"] = metric_val
             self.manifest["best_checkpoint_path"] = ckpt_path
             self.manifest["best_step"] = meta.get("step", 0)
-            # Hard copy (not symlink) for PBS portability
+            # Hard copy (not symlink) for portability across filesystems
             best_dir = os.path.join(self.checkpoint_dir, "best")
             if os.path.exists(best_dir):
                 shutil.rmtree(best_dir)
@@ -231,7 +231,7 @@ class CheckpointManager:
 
 class WalltimeGuard:
     """
-    Detects approaching PBS walltime and handles SIGTERM / SIGUSR1.
+    Detects an approaching HPC walltime limit and handles SIGTERM / SIGUSR1.
 
     Usage::
 

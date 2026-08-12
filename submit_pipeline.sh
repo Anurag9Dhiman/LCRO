@@ -2,7 +2,12 @@
 # Submit the full LCRO pipeline with SLURM job dependencies.
 # Each stage waits for the previous stage to complete (afterok).
 #
-# Usage (from lcro/ directory on login node):
+# Prerequisites:
+#   1. Set your HPC account in every scripts/slurm/*.slurm file (#SBATCH -A YOUR_HPC_ACCOUNT)
+#   2. Run: bash setup.sh && bash download_models.sh
+#   3. Run: sbatch scripts/slurm/01_preprocess.slurm  (once, before this script)
+#
+# Usage (from the lcro/ directory):
 #   bash submit_pipeline.sh
 #
 # Models: mistral, qwen  |  Datasets: gsm8k, math, bbh
@@ -33,7 +38,7 @@ for MODEL in "${MODELS[@]}"; do
         KEY="${MODEL}_${DATASET}"
 
         echo ""
-        echo "[03] $KEY — generate (depends on $JID_VERIFIER)"
+        echo "[03] $KEY — generate (depends on verifier $JID_VERIFIER)"
         JID_GEN[$KEY]=$(sbatch --parsable \
             --dependency=afterok:$JID_VERIFIER \
             --export=MODEL=$MODEL,DATASET=$DATASET \
@@ -72,18 +77,17 @@ done
 
 # ── Stage 08: Evaluation (depends on ALL DPO jobs) ───────────────────────────
 ALL_DPO=$(printf ":%s" "${JID_DPO[@]}"); ALL_DPO=${ALL_DPO:1}
-DEPEND_EVAL="afterok:${ALL_DPO}"
 
 echo ""
 echo "[08] Submitting evaluation (depends on all DPO jobs)..."
 JID_EVAL=$(sbatch --parsable \
-    --dependency=$DEPEND_EVAL \
+    --dependency=afterok:${ALL_DPO} \
     scripts/slurm/08_evaluation.slurm)
 echo "     Job: $JID_EVAL"
 
-# ── Stage 09: Ablations — one job per ablation, all run in parallel ───────────
+# ── Stage 09: Ablations ───────────────────────────────────────────────────────
 echo ""
-echo "[09] Submitting ablations in parallel (each depends on $JID_EVAL)..."
+echo "[09] Submitting ablations (each depends on $JID_EVAL)..."
 ABLATIONS=(no_consistency no_contradiction no_uncertainty random_verifier task_only_pairs k4_trajectories)
 for ABL in "${ABLATIONS[@]}"; do
     JID=$(sbatch --parsable \
@@ -94,11 +98,10 @@ for ABL in "${ABLATIONS[@]}"; do
     echo "     $ABL → Job: $JID"
 done
 
-# ── Summary ───────────────────────────────────────────────────────────────────
 echo ""
 echo "============================================================"
-echo " Pipeline submitted. Monitor with:"
-echo "   squeue -u $USER"
-echo "   tail -f logs/app/train_verifier.jsonl"
-echo " Cancel all: scancel -u $USER"
+echo " Pipeline submitted. Useful commands:"
+echo "   squeue -u \$USER          # list your jobs"
+echo "   tail -f logs/app/*.jsonl  # watch training logs"
+echo "   scancel -u \$USER         # cancel all your jobs"
 echo "============================================================"

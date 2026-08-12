@@ -3,7 +3,7 @@ Trajectory generator for LCRO.
 
 For each problem, generates K=8 reasoning trajectories by sampling from the
 policy model. Saves output as gzipped JSONL shards with resume support:
-completed problem IDs are tracked so PBS restarts continue from where they left off.
+completed problem IDs are tracked so job-scheduler restarts continue from where they left off.
 
 Compatible with: transformers==4.45.0, peft==0.10.0, torch==2.0.1+cu117
 No bitsandbytes — bfloat16 full weights with LoRA.
@@ -33,9 +33,25 @@ _ANSWER_RE    = re.compile(r"[Tt]he answer is[:\s]+(.+?)(?:\.|$)", re.MULTILINE)
 _ANS_WORD_RE  = re.compile(r"(?:[Aa]nswer|[Rr]esult|[Tt]otal)[:\s]+\$?([\-]?\d[\d,\.]*)")
 _EQ_LAST_RE   = re.compile(r"=\s*\$?([\-]?\d[\d,]*)")
 _NUMBER_RE    = re.compile(r"\$?([\-]?\d[\d,]*)")
+_THINK_RE     = re.compile(r"<think>(.*?)</think>", re.DOTALL)
+
+
+def strip_think_tags(text: str) -> str:
+    """For DeepSeek-R1 style output: extract content after </think> for answer parsing."""
+    if "</think>" in text:
+        return text.split("</think>", 1)[-1].strip()
+    return text
+
+
+def extract_think_steps(text: str) -> Optional[str]:
+    """Return the content inside <think>...</think> if present."""
+    m = _THINK_RE.search(text)
+    return m.group(1).strip() if m else None
 
 
 def extract_answer(text: str, dataset: str) -> Optional[str]:
+    # DeepSeek-R1 style: answer follows </think> tag
+    text = strip_think_tags(text)
     if dataset == "gsm8k":
         # Try standard GSM8K format first
         m = _GSM8K_RE.search(text)
@@ -95,25 +111,41 @@ def load_policy_model(
     model_name: str,
     lora_checkpoint: Optional[str] = None,
     device_map: str = "auto",
+    trust_remote_code: bool = False,
 ) -> tuple:
     """
     Load base model in bfloat16 with optional LoRA adapter.
     sdpa attention (not flash_attention_2 — V100 is pre-Ampere).
     Heavy imports deferred to avoid macOS fork issues.
     """
-    # Deferred imports: only load at call time, not at module import
     from transformers import AutoModelForCausalLM, AutoTokenizer  # noqa: PLC0415
 
-    tokenizer = AutoTokenizer.from_pretrained(model_name)
-    tokenizer.pad_token    = tokenizer.eos_token
-    tokenizer.padding_side = "left"
-
-    model = AutoModelForCausalLM.from_pretrained(
-        model_name,
-        torch_dtype=torch.bfloat16,
-        device_map=device_map,
-        attn_implementation="sdpa",   # V100-compatible
+    tokenizer = AutoTokenizer.from_pretrained(
+        model_name, trust_remote_code=trust_remote_code,
     )
+    if tokenizer.pad_token is None:
+        tokenizer.pad_token = tokenizer.eos_token
+    tokenizer.padding_side = "left"
+    # Fix missing bos_token_id (Qwen, some base models)
+    if tokenizer.bos_token_id is None:
+        tokenizer.bos_token_id = tokenizer.eos_token_id
+
+    try:
+        model = AutoModelForCausalLM.from_pretrained(
+            model_name,
+            torch_dtype=torch.bfloat16,
+            device_map=device_map,
+            attn_implementation="sdpa",
+            trust_remote_code=trust_remote_code,
+        )
+    except Exception:
+        # Some models (OpenELM) don't support sdpa — fall back to eager
+        model = AutoModelForCausalLM.from_pretrained(
+            model_name,
+            torch_dtype=torch.bfloat16,
+            device_map=device_map,
+            trust_remote_code=trust_remote_code,
+        )
 
     if lora_checkpoint is not None:
         from peft import PeftModel  # noqa: PLC0415
@@ -174,6 +206,7 @@ def generate_trajectories(
     n_shards: int = 2,
     shard_idx: int = 0,
     lora_checkpoint: Optional[str] = None,
+    trust_remote_code: bool = False,
 ) -> None:
     """
     Generate K trajectories per problem for one (model, dataset) pair.
@@ -206,7 +239,9 @@ def generate_trajectories(
     set_global_seed(seed)
 
     device = torch.device(f"cuda:{gpu_idx}" if torch.cuda.is_available() else "cpu")
-    model, tokenizer = load_policy_model(model_name, lora_checkpoint)
+    model, tokenizer = load_policy_model(
+        model_name, lora_checkpoint, trust_remote_code=trust_remote_code,
+    )
 
     # Shard problems across GPUs
     my_problems = [p for i, p in enumerate(problems) if i % n_shards == shard_idx]
@@ -258,7 +293,12 @@ def generate_trajectories(
             gen_ids = out[k][prompt_len:]
             text = tokenizer.decode(gen_ids, skip_special_tokens=True)
 
-            steps = parse_steps(text, min_steps=min_steps, max_steps=max_steps)
+            # For DeepSeek-R1: parse steps from <think> block if present
+            think_content = extract_think_steps(text)
+            steps = parse_steps(
+                think_content if think_content else text,
+                min_steps=min_steps, max_steps=max_steps,
+            )
             pred_ans = extract_answer(text, dataset_name)
             r_task   = is_correct(pred_ans, problem["answer"], dataset_name)
 

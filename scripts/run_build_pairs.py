@@ -30,14 +30,14 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from src.logging_utils import JSONLLogger
 from src.reproducibility import set_global_seed
 
-VALID_MODELS    = ["llama", "mistral", "qwen"]
+VALID_MODELS    = None  # any slug from lcro_config.json
 VALID_DATASETS  = ["gsm8k", "math", "bbh"]
 VALID_STRATEGIES = ["margin", "top_bottom", "hard"]
 
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Build LCRO DPO preference pairs")
-    p.add_argument("--model",      required=True, choices=VALID_MODELS)
+    p.add_argument("--model",      required=True)
     p.add_argument("--dataset",    required=True, choices=VALID_DATASETS)
     p.add_argument("--config",     default="configs/lcro_config.json")
     p.add_argument("--scored_dir", default="data/scored")
