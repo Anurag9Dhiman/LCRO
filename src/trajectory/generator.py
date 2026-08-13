@@ -3,7 +3,7 @@ Trajectory generator for LCRO.
 
 For each problem, generates K=8 reasoning trajectories by sampling from the
 policy model. Saves output as gzipped JSONL shards with resume support:
-completed problem IDs are tracked so job-scheduler restarts continue from where they left off.
+completed problem IDs are tracked so process restarts continue from where they left off.
 
 Compatible with: transformers==4.45.0, peft==0.10.0, torch==2.0.1+cu117
 No bitsandbytes — bfloat16 full weights with LoRA.
