@@ -15,9 +15,9 @@ Standard DPO labels preference pairs using only final-answer correctness. This i
 r_logic(τ) = r_task(τ) + β_logic · (C_τ − λ · V_τ)
 ```
 
-- **r_task** — binary correctness reward (1 if answer is correct, 0 otherwise)  
-- **C_τ** — causal consistency score: how much each reasoning step causally drives the correct answer  
-- **V_τ** — verifier contradiction score: DeBERTa-v3 NLI classifier detecting contradictions between adjacent steps  
+- **r_task** — binary correctness reward (1 if answer is correct, 0 otherwise)
+- **C_τ** — causal consistency score: how much each reasoning step causally drives the correct answer
+- **V_τ** — verifier contradiction score: DeBERTa-v3 NLI classifier detecting contradictions between adjacent steps
 - **β_logic = 0.5**, **λ = 0.3** (set in `configs/lcro_config.json`)
 
 Preference pairs are labeled with this richer reward; the DPO loss is unchanged. LCRO is a drop-in replacement for the pair-labeling step in any DPO pipeline.
@@ -43,7 +43,7 @@ CR = Contradiction Rate (lower is better). See the paper for full accuracy resul
 ```
 lcro/
 ├── configs/
-│   ├── lcro_config.json       # single source of truth for all hyperparameters
+│   ├── lcro_config.json           # single source of truth for all hyperparameters
 │   ├── eval_config.json
 │   └── verifier_config.json
 ├── scripts/
@@ -56,8 +56,7 @@ lcro/
 │   ├── run_dpo_training.py           # Step 7: DPO fine-tuning (LCRO / vanilla / ablations)
 │   ├── run_sft_training.py           # Step 7b: SFT baseline
 │   ├── run_evaluation.py             # Step 8: evaluate on test sets
-│   ├── run_ablations.py              # Step 9: ablation sweeps
-│   └── slurm/                        # SLURM job scripts (one per pipeline step)
+│   └── run_ablations.py              # Step 9: ablation sweeps
 ├── src/
 │   ├── dpo/
 │   │   ├── lcro_trainer.py    # LCROTrainer (subclasses TRL DPOTrainer)
@@ -73,38 +72,38 @@ lcro/
 │   │   ├── evaluator.py       # accuracy, CR, causal delta
 │   │   └── ablation.py        # ablation runner
 │   ├── visualization/         # plotting utilities
-│   ├── checkpoint_utils.py    # CheckpointManager + WalltimeGuard
+│   ├── checkpoint_utils.py    # CheckpointManager + TimeoutGuard
 │   ├── logging_utils.py       # JSONL structured logger
 │   └── reproducibility.py     # seed management
-├── setup.sh                   # one-time setup (env + datasets)
-├── download_models.sh         # download model weights
-├── submit_pipeline.sh         # submit full SLURM pipeline with dependencies
+├── setup.sh                   # one-time setup (conda env + datasets)
+├── download_models.sh         # download model weights from HuggingFace
 ├── test_suite.py              # 10-check verification suite
 └── environment.yml            # conda environment spec
 ```
 
 ---
 
-## Quick Start — Local Machine
+## Quick Start
 
 ### 1. Clone and set up
 
 ```bash
 git clone <repo-url> && cd lcro
-bash setup.sh          # creates conda env 'lcro', downloads datasets, runs tests
+bash setup.sh            # creates conda env 'lcro', downloads datasets, runs tests
 bash download_models.sh  # downloads ~30 GB of model weights
 ```
 
-### 2. Run the pipeline (single model × dataset)
+### 2. Run the pipeline
 
 Activate the environment once:
+
 ```bash
 conda activate lcro
-export HF_HOME="$HOME/.cache/huggingface"
 export TOKENIZERS_PARALLELISM=false
 ```
 
-Then run each step:
+Then run each step in order:
+
 ```bash
 # Step 1 — preprocess datasets
 python scripts/run_preprocess.py \
@@ -117,8 +116,9 @@ python scripts/run_train_verifier.py \
     --data_dir data/processed \
     --output_dir checkpoints/verifier
 
-# Steps 3–7: per model × dataset (repeat for each combination)
-MODEL=qwen DATASET=gsm8k
+# Steps 3–7: per model x dataset
+MODEL=qwen
+DATASET=gsm8k
 
 python scripts/run_generate_trajectories.py \
     --model $MODEL --dataset $DATASET \
@@ -165,7 +165,7 @@ python scripts/run_evaluation.py \
     --data_dir data/processed --log_dir logs/app
 ```
 
-### 3. Run vanilla DPO or ablations
+### 3. Vanilla DPO and ablations
 
 Pass `--variant` to `run_dpo_training.py`:
 
@@ -177,38 +177,6 @@ python scripts/run_dpo_training.py --model qwen --dataset gsm8k \
 # Ablation: remove consistency term
 python scripts/run_dpo_training.py --model qwen --dataset gsm8k \
     --variant no_consistency ...
-```
-
----
-
-## Quick Start — SLURM Cluster
-
-### 1. Configure your account
-
-Edit the account line in every SLURM script (or pass via `--account`):
-
-```bash
-sed -i 's/YOUR_HPC_ACCOUNT/your_actual_account/g' scripts/slurm/*.slurm
-```
-
-Also update the CUDA module name to match your cluster:
-```bash
-# Find available CUDA modules:
-module avail cuda
-# Then edit the module load line in scripts/slurm/*.slurm accordingly
-```
-
-### 2. Run setup and submit
-
-```bash
-bash setup.sh
-bash download_models.sh
-
-# Preprocess once (no GPU needed)
-sbatch scripts/slurm/01_preprocess.slurm
-
-# Submit the rest with dependency chaining
-bash submit_pipeline.sh
 ```
 
 ---
@@ -228,7 +196,8 @@ All hyperparameters live in `configs/lcro_config.json`. Key values:
 | `lora.r` | 16 | LoRA rank |
 | `lora.alpha` | 32 | LoRA alpha |
 
-To point to a locally cached model, add a `local_path` key to any entry in the `models` array:
+To use a locally cached model, add a `local_path` key to any entry in the `models` array:
+
 ```json
 {"slug": "qwen", "hf_name": "Qwen/Qwen2-7B-Instruct", "local_path": "/path/to/local/model"}
 ```
@@ -246,7 +215,8 @@ trl 0.8.6
 datasets 2.18.0
 ```
 
-Full spec: `environment.yml`. For CPU-only testing, install PyTorch without the CUDA suffix:
+Full spec: `environment.yml`. For CPU-only testing:
+
 ```bash
 pip install torch==2.0.1  # CPU only
 ```

@@ -1,5 +1,5 @@
 """
-Checkpoint management and walltime guard for LCRO.
+Checkpoint management and training timeout guard for LCRO.
 
 CheckpointManager:
   - Saves model, optimizer, scheduler, RNG state, and metadata
@@ -7,8 +7,8 @@ CheckpointManager:
   - Rotates old checkpoints, always keeps the best
 
 WalltimeGuard:
-  - Monitors HPC walltime and triggers graceful save 30 min before limit
-  - Handles SIGTERM and SIGUSR1 (job-scheduler preemption signals)
+  - Monitors elapsed training time and triggers a graceful save before the time limit
+  - Handles SIGTERM and SIGUSR1 (process interruption signals)
 """
 
 import hashlib
@@ -231,7 +231,7 @@ class CheckpointManager:
 
 class WalltimeGuard:
     """
-    Detects an approaching HPC walltime limit and handles SIGTERM / SIGUSR1.
+    Detects an approaching training time limit and handles SIGTERM / SIGUSR1.
 
     Usage::
 

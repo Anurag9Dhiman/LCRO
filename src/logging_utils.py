@@ -2,7 +2,7 @@
 Structured JSONL logger for LCRO.
 
 Writes every event as a single JSON line to a JSONL file (append mode,
-line-buffered — safe across job-scheduler restarts) and echoes human-readable output
+line-buffered — safe across process restarts) and echoes human-readable output
 to stderr via stdlib logging. No external dependencies (no wandb, no loguru).
 """
 
@@ -30,13 +30,13 @@ class JSONLLogger:
         run_id: Optional[str] = None,
     ) -> None:
         self.stage = stage
-        self.job_id = os.environ.get("SLURM_JOB_ID", "local")
+        self.job_id = os.environ.get("JOB_ID", os.environ.get("SLURM_JOB_ID", "local"))
         self.node = os.environ.get("HOSTNAME", "unknown")
         self.run_id = run_id or datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
         self._start_ts = time.time()
 
         os.makedirs(os.path.dirname(os.path.abspath(log_path)), exist_ok=True)
-        # Append mode: safe if the job scheduler restarts the job
+        # Append mode: safe on process restart
         self._fh = open(log_path, "a", buffering=1)
 
         # Human-readable stderr logger

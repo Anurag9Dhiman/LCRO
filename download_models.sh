@@ -1,17 +1,13 @@
 #!/bin/bash
 # Download and cache all model weights needed for LCRO.
 #
-# Run this once before starting training. On HPC clusters, run on the
-# login node (which has internet access) and set HF_HOME to a directory
-# visible to compute nodes.
-#
 # Usage:
 #   bash download_models.sh
 #
 # Models downloaded (~30 GB total):
 #   microsoft/deberta-v3-large         (~900 MB)  — step-consistency verifier
-#   mistralai/Mistral-7B-Instruct-v0.2 (~14 GB)   — policy model (optional)
-#   Qwen/Qwen2-7B-Instruct             (~15 GB)   — policy model (optional)
+#   mistralai/Mistral-7B-Instruct-v0.2 (~14 GB)   — policy model
+#   Qwen/Qwen2-7B-Instruct             (~15 GB)   — policy model
 
 set -euo pipefail
 cd "$(dirname "$0")"

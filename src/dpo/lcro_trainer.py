@@ -6,7 +6,7 @@ Subclasses TRL DPOTrainer (trl==0.8.6) to add:
   2. Uncertainty penalty: high variance in V_phi scores across the pair
   3. Pre-computed reference log-probs (no reference forward pass during training)
   4. Per-step JSONL logging (no wandb required)
-  5. Walltime-aware checkpointing (graceful save before HPC walltime limit)
+  5. Time-limit-aware checkpointing (graceful save before training is interrupted)
 
 Compatible with:
   - trl==0.8.6
@@ -156,7 +156,7 @@ class LCROTrainer(DPOTrainer):
         inputs: Dict[str, torch.Tensor],
         return_outputs: bool = False,
     ) -> Union[torch.Tensor, Tuple]:
-        # Walltime check — save and exit gracefully before SLURM kills the job
+        # Time-limit check — save and exit gracefully if the process is about to be interrupted
         if self._walltime_guard is not None and self._walltime_guard.should_save_and_exit():
             self._save_walltime_checkpoint()
             sys.exit(0)
