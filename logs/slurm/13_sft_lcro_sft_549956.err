@@ -1,0 +1,60 @@
+2026-07-26T09:50:25 | lcro.sft_train           | INFO    | [start] model=qwen dataset=math model_path=Qwen/Qwen2-7B-Instruct
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.97s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.94s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.93s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.86s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.89s/it]
+2026-07-26T09:50:37 | lcro.sft_train           | INFO    | [dataset_loaded] n_examples=177
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/trl/trainer/sft_trainer.py:487: UserWarning: You passed `remove_unused_columns=False` on a non-packed dataset. This might create some issues with the default collator and yield to errors. If you want to inspect dataset other columns (in this case ['text']), you can subclass `DataCollatorForLanguageModeling` in case you used the default collator and create your own data collator in order to inspect the unused dataset columns.
+  warnings.warn(
+Map:   0%|          | 0/177 [00:00<?, ? examples/s]Map: 100%|██████████| 177/177 [00:00<00:00, 1133.68 examples/s]Map: 100%|██████████| 177/177 [00:00<00:00, 1121.52 examples/s]
+Detected kernel version 4.18.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+  0%|          | 0/22 [00:00<?, ?it/s]Traceback (most recent call last):
+  File "/home/ma25m004/lcro/scripts/run_sft_training.py", line 197, in <module>
+    main()
+  File "/home/ma25m004/lcro/scripts/run_sft_training.py", line 187, in main
+    trainer.train()
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/trl/trainer/sft_trainer.py", line 361, in train
+    output = super().train(*args, **kwargs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/trainer.py", line 2052, in train
+    return inner_training_loop(
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/trainer.py", line 2345, in _inner_training_loop
+    for step, inputs in enumerate(epoch_iterator):
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/accelerate/data_loader.py", line 452, in __iter__
+    current_batch = next(dataloader_iter)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 631, in __next__
+    data = self._next_data()
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 1346, in _next_data
+    return self._process_data(data)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 1372, in _process_data
+    data.reraise()
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/_utils.py", line 722, in reraise
+    raise exception
+ValueError: Caught ValueError in DataLoader worker process 0.
+Original Traceback (most recent call last):
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 775, in convert_to_tensors
+    tensor = as_tensor(value)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 737, in as_tensor
+    return torch.tensor(value)
+ValueError: too many dimensions 'str'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/utils/data/_utils/worker.py", line 308, in _worker_loop
+    data = fetcher.fetch(index)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 54, in fetch
+    return self.collate_fn(data)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/data/data_collator.py", line 45, in __call__
+    return self.torch_call(features)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/trl/trainer/utils.py", line 126, in torch_call
+    batch = super().torch_call(examples)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/data/data_collator.py", line 806, in torch_call
+    batch = pad_without_fast_tokenizer_warning(
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/data/data_collator.py", line 66, in pad_without_fast_tokenizer_warning
+    padded = tokenizer.pad(*pad_args, **pad_kwargs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 3544, in pad
+    return BatchEncoding(batch_outputs, tensor_type=return_tensors)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 240, in __init__
+    self.convert_to_tensors(tensor_type=tensor_type, prepend_batch_axis=prepend_batch_axis)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 791, in convert_to_tensors
+    raise ValueError(
+ValueError: Unable to create tensor, you should probably activate truncation and/or padding with 'padding=True' 'truncation=True' to have batched tensors with the same length. Perhaps your features (`text` in this case) have excessive nesting (inputs type `list` where type `int` is expected).
+
+  0%|          | 0/22 [00:00<?, ?it/s]

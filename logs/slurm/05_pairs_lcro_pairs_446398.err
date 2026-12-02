@@ -1,0 +1,4 @@
+2026-05-31T22:55:32 | lcro.pair_build          | INFO    | [start] model=qwen dataset=bbh strategy=margin
+2026-05-31T22:55:33 | lcro.pair_build          | INFO    | [dataset_summary] n_problems=1998 n_problems_skipped_no_diversity=1660 n_pairs_total=1467 n_hard_pairs=0 hard_pair_pct=0.0 margin_mean=0.7761 margin_p50=0.9736 margin_p25=0.8722 margin_p75=1.0192
+2026-05-31T22:55:33 | lcro.pair_build          | INFO    | [stage_complete] total_pairs_train=1301 total_pairs_val=166 hard_pairs_total=0 train_path=data/pairs/qwen/bbh/pairs_train.jsonl.gz val_path=data/pairs/qwen/bbh/pairs_val.jsonl.gz
+2026-05-31T22:55:33 | lcro.pair_build          | INFO    | [done] model=qwen dataset=bbh train_path=data/pairs/qwen/bbh/pairs_train.jsonl.gz val_path=data/pairs/qwen/bbh/pairs_val.jsonl.gz

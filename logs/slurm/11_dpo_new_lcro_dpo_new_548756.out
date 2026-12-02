@@ -1,0 +1,35 @@
+[SLURM] Job ID: 548756  Node: rsgpu017
+[SLURM] Model: deepseek  Dataset: math  Variant: lcro
+[SLURM] Start: Fri Jul 24 19:42:14 IST 2026
+Fri Jul 24 19:42:17 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.54.14              Driver Version: 550.54.14      CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100 80GB PCIe          Off |   00000000:3B:00.0 Off |                    0 |
+| N/A   48C    P0             73W /  300W |       0MiB /  81920MiB |      2%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA A100 80GB PCIe          Off |   00000000:5E:00.0 Off |                    0 |
+| N/A   50C    P0             71W /  300W |       0MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+trainable params: 18,464,768 || all params: 1,795,552,768 || trainable%: 1.0283612004657052
+{'loss': 17.8198, 'grad_norm': 6.125, 'learning_rate': 4.799948609147061e-07, 'epoch': 0.44}
+{'loss': 17.8202, 'grad_norm': 5.78125, 'learning_rate': 3.3865122176063385e-07, 'epoch': 0.88}
+{'loss': 18.242, 'grad_norm': 5.875, 'learning_rate': 1.428268596492364e-07, 'epoch': 1.32}
+{'loss': 17.8077, 'grad_norm': 5.96875, 'learning_rate': 1.2865889513213628e-08, 'epoch': 1.76}
+{'train_runtime': 224.644, 'train_samples_per_second': 3.241, 'train_steps_per_second': 0.196, 'train_loss': 17.799063769253817, 'epoch': 1.93}
+[dpo_training] Done. Model checkpoint → /scratch/ma25m004/lcro_new/checkpoints/dpo/lcro/deepseek/math/
+[SLURM] DPO training done (lcro/deepseek/math): Fri Jul 24 19:46:33 IST 2026

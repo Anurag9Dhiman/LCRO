@@ -1,0 +1,10 @@
+2026-07-28T00:32:42 | lcro.sft_train           | INFO    | [start] model=mistral dataset=bbh model_path=mistralai/Mistral-7B-Instruct-v0.2
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.31s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:06<00:03,  3.31s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:09<00:00,  3.46s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:09<00:00,  3.32s/it]
+Traceback (most recent call last):
+  File "/home/ma25m004/lcro/scripts/run_sft_training.py", line 209, in <module>
+    main()
+  File "/home/ma25m004/lcro/scripts/run_sft_training.py", line 154, in main
+    examples = load_sft_dataset(args.pairs_dir, args.data_dir, args.model, args.dataset)
+  File "/home/ma25m004/lcro/scripts/run_sft_training.py", line 64, in load_sft_dataset
+    with open(processed_path) as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'data/processed/bbh_train.jsonl'

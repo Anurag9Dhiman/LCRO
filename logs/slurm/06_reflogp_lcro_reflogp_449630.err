@@ -1,0 +1,7 @@
+2026-06-01T21:10:33 | lcro.ref_logprobs        | INFO    | [start] model=mistral dataset=math model_path=mistralai/Mistral-7B-Instruct-v0.2 batch_size=4
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.42s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.44s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:07<00:00,  2.33s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:07<00:00,  2.36s/it]
+2026-06-01T21:10:42 | lcro.ref_logprobs        | INFO    | [start] model=mistralai/Mistral-7B-Instruct-v0.2 n_pairs=437 batch_size=4
+Starting from v4.46, the `logits` model output will have the same type as the model (except at train time, where it will always be FP32)
+2026-06-01T21:12:03 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=400 total=437 throughput_per_sec=4.97
+2026-06-01T21:12:10 | lcro.ref_logprobs        | INFO    | [stage_complete] model=mistralai/Mistral-7B-Instruct-v0.2 n_cached=425 output_path=data/ref_logprobs/mistral/math/ref_logprobs.pt
+2026-06-01T21:12:10 | lcro.ref_logprobs        | INFO    | [done] model=mistral dataset=math cache_path=data/ref_logprobs/mistral/math/ref_logprobs.pt

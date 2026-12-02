@@ -1,0 +1,11 @@
+environment: line 17: /opt/ohpc/admin/lmod/lmod/libexec/lmod: No such file or directory
+environment: line 17: /opt/ohpc/admin/lmod/lmod/libexec/lmod: No such file or directory
+2026-05-02T12:32:22 | lcro.verifier_train      | INFO    | [start] config=configs/lcro_config.json data_dir=data/processed output_dir=checkpoints/verifier resume=False
+2026-05-02T12:32:58 | lcro.verifier_train      | INFO    | [train_start] model=microsoft/deberta-v3-large n_train_pairs=84161 n_val_pairs=9351 n_pos=30183 n_neg=63329 dtype=bfloat16
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/tokenization_utils_base.py:1617: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be deprecated in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/convert_slow_tokenizer.py:558: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+2026-05-02T12:35:17 | lcro.verifier_train      | INFO    | [step] epoch=1 step=100 train_loss=0.215247 lr=1.52e-06
+2026-05-02T12:37:07 | lcro.verifier_train      | INFO    | [step] epoch=1 step=200 train_loss=0.211826 lr=3.04e-06
+slurmstepd: error: *** JOB 416377 ON rsgpu009 CANCELLED AT 2026-05-02T12:38:06 ***

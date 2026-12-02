@@ -1,0 +1,34 @@
+[SLURM] Job: 547537  Node: rsgpu021
+[SLURM] Model: deepseek  Dataset: gsm8k
+[SLURM] Scratch: /scratch/ma25m004/lcro_new
+[SLURM] Start: Thu Jul 23 11:59:24 IST 2026
+Thu Jul 23 11:59:25 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.54.14              Driver Version: 550.54.14      CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100 80GB PCIe          Off |   00000000:5E:00.0 Off |                    0 |
+| N/A   47C    P0             75W /  300W |       0MiB /  81920MiB |      2%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+[Step 1/3] Generating trajectories...
+[generate] Done → /scratch/ma25m004/lcro_new/trajectories/deepseek/gsm8k/
+[Step 1/3] Done: Thu Jul 23 12:01:34 IST 2026
+[Step 2/3] Scoring trajectories...
+[score] Done. Scored trajectories → /scratch/ma25m004/lcro_new/scored/deepseek/gsm8k/scored.jsonl.gz
+[Step 2/3] Done: Thu Jul 23 12:06:17 IST 2026
+[Step 3/3] Building preference pairs...
+[build_pairs] Done. Pairs → /scratch/ma25m004/lcro_new/pairs/deepseek/gsm8k/
+[Step 3/3] Done: Thu Jul 23 12:06:23 IST 2026
+[SLURM] Pipeline complete for deepseek/gsm8k

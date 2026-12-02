@@ -1,0 +1,33 @@
+[SLURM] Job ID: 452596  Node: rsgpu024
+[SLURM] Model: mistral  Dataset: math
+[SLURM] Start: Wed Jun  3 17:23:24 IST 2026
+Wed Jun  3 17:23:25 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.54.14              Driver Version: 550.54.14      CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100 80GB PCIe          Off |   00000000:3B:00.0 Off |                    0 |
+| N/A   55C    P0             74W /  300W |       0MiB /  81920MiB |      2%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+=== Latent Analysis Summary (mistral/math) ===
+  Base Model            coherence=0.2078  acc=0.0300
+  Vanilla DPO           coherence=0.2015  acc=0.0300
+  LCRO (ours)           coherence=0.2082  acc=0.0100
+  Saved: results/latent_analysis/mistral/math/step_coherence.pdf
+  t-SNE skipped: TSNE.__init__() got an unexpected keyword argument 'n_iter'
+  Saved: results/latent_analysis/mistral/math/representation_drift.pdf
+[SLURM] Latent analysis done (mistral/math): Wed Jun  3 19:43:49 IST 2026
+[SLURM] Figures saved to: results/latent_analysis/mistral/math/

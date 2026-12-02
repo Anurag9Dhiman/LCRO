@@ -1,0 +1,4 @@
+[SLURM] Job ID: 416431  Node: rsgpu004  Model: mistral  Dataset: math
+[SLURM] Start: Sun May  3 17:10:20 IST 2026
+[build_pairs] Done. Pairs → data/pairs/mistral/math/
+[SLURM] Build pairs done (mistral/math): Sun May  3 17:10:30 IST 2026

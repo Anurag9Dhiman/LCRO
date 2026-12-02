@@ -1,0 +1,20 @@
+2026-07-30T07:48:09 | lcro.eval                | INFO    | [eval_start] model=qwen dataset=bbh adapter_path=checkpoints/dpo/sft/qwen/bbh/final_adapter
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:03<00:11,  3.77s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:07<00:07,  3.74s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:11<00:03,  3.81s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:14<00:00,  3.52s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:14<00:00,  3.61s/it]
+2026-07-30T07:48:35 | lcro.eval                | INFO    | [adapter_loaded] checkpoint_path=checkpoints/dpo/sft/qwen/bbh/final_adapter
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/tokenization_utils_base.py:1617: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be deprecated in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/convert_slow_tokenizer.py:558: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+2026-07-30T07:48:52 | lcro.eval                | INFO    | [eval_seed_start] model=Qwen/Qwen2-7B-Instruct dataset=bbh seed=0
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:601: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:606: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:623: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+Starting from v4.46, the `logits` model output will have the same type as the model (except at train time, where it will always be FP32)
+2026-07-30T07:58:45 | lcro.eval                | INFO    | [seed_result] model=Qwen/Qwen2-7B-Instruct dataset=bbh split=test seed=0 task_accuracy=0.082 contradiction_rate=0.052203 uncertainty=0.012706 n_correct=41 n_total=500
+2026-07-30T07:58:46 | lcro.eval                | INFO    | [causal_eval_start] model=Qwen/Qwen2-7B-Instruct dataset=bbh
+2026-07-30T08:59:33 | lcro.eval                | INFO    | [dataset_result] model=Qwen/Qwen2-7B-Instruct dataset=bbh split=test n_seeds=1 task_accuracy_mean=0.082 task_accuracy_std=0.0 task_accuracy_ci_lower=0.082 task_accuracy_ci_upper=0.082 contradiction_rate_mean=0.052203 contradiction_rate_std=0.0 uncertainty_mean=0.012706 uncertainty_std=0.0 causal_delta=0.200422 causal_n_evaluated=474
+2026-07-30T08:59:33 | lcro.eval                | INFO    | [stage_complete] model=Qwen/Qwen2-7B-Instruct
+2026-07-30T08:59:33 | lcro.eval                | INFO    | [all_done] 

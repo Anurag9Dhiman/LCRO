@@ -1,0 +1,13 @@
+2026-06-01T08:31:54 | lcro.score               | INFO    | [start] model=mistral dataset=math verifier_ckpt=checkpoints/verifier/best_model.pt beta_logic=0.5 lambda_u=0.3
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/tokenization_utils_base.py:1617: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be deprecated in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/convert_slow_tokenizer.py:558: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+2026-06-01T08:32:29 | lcro.score               | INFO    | [collection_start] trajectory_dir=data/trajectories/mistral/math
+2026-06-01T08:32:29 | lcro.score               | INFO    | [dedup] total_trajectories=1584 total_step_pairs=9195 unique_step_pairs=9165 dedup_pct=0.33
+2026-06-01T08:32:29 | lcro.score               | INFO    | [scoring_start] n_unique_pairs=9165 batch_size=64
+2026-06-01T08:32:36 | lcro.score               | INFO    | [batch_scored] pairs_done=64 total_pairs=9165 throughput_per_sec=9.2
+2026-06-01T08:33:03 | lcro.score               | INFO    | [batch_scored] pairs_done=3264 total_pairs=9165 throughput_per_sec=97.1
+2026-06-01T08:33:30 | lcro.score               | INFO    | [batch_scored] pairs_done=6464 total_pairs=9165 throughput_per_sec=106.9
+2026-06-01T08:33:53 | lcro.score               | INFO    | [stage_complete] output_path=data/scored/mistral/math/scored.jsonl.gz total_trajectories=1584 total_step_pairs=9195 unique_step_pairs=9165 dedup_pct=0.33 r_logic_mean=0.3012 r_logic_std=0.1298 r_logic_p25=0.2524 r_logic_p50=0.2926 r_logic_p75=0.3275
+2026-06-01T08:33:53 | lcro.score               | INFO    | [done] model=mistral dataset=math output_path=data/scored/mistral/math/scored.jsonl.gz

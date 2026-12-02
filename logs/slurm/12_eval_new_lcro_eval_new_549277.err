@@ -1,0 +1,23 @@
+2026-07-25T07:05:45 | lcro.eval                | INFO    | [eval_start] model=phi2 dataset=bbh adapter_path=/scratch/ma25m004/lcro_new/checkpoints/dpo/vanilla_dpo/phi2/bbh/final_adapter
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [01:23<01:23, 83.11s/it]Loading checkpoint shards: 100%|██████████| 2/2 [01:32<00:00, 39.94s/it]Loading checkpoint shards: 100%|██████████| 2/2 [01:32<00:00, 46.41s/it]
+2026-07-25T07:07:25 | lcro.eval                | INFO    | [adapter_loaded] checkpoint_path=/scratch/ma25m004/lcro_new/checkpoints/dpo/vanilla_dpo/phi2/bbh/final_adapter
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/tokenization_utils_base.py:1617: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be deprecated in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/convert_slow_tokenizer.py:558: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+2026-07-25T07:07:41 | lcro.eval                | INFO    | [eval_seed_start] model=/scratch/ma25m004/huggingface_cache/models--microsoft--phi-2/snapshots/810d367871c1d460086d9f82db8696f2e0a0fcd0 dataset=bbh seed=0
+Starting from v4.46, the `logits` model output will have the same type as the model (except at train time, where it will always be FP32)
+2026-07-25T07:16:29 | lcro.eval                | INFO    | [seed_result] model=/scratch/ma25m004/huggingface_cache/models--microsoft--phi-2/snapshots/810d367871c1d460086d9f82db8696f2e0a0fcd0 dataset=bbh split=test seed=0 task_accuracy=0.008 contradiction_rate=0.050012 uncertainty=0.015823 n_correct=4 n_total=500
+2026-07-25T07:16:30 | lcro.eval                | INFO    | [causal_eval_start] model=/scratch/ma25m004/huggingface_cache/models--microsoft--phi-2/snapshots/810d367871c1d460086d9f82db8696f2e0a0fcd0 dataset=bbh
+Traceback (most recent call last):
+  File "/home/ma25m004/lcro/scripts/run_evaluation.py", line 116, in <module>
+    main()
+  File "/home/ma25m004/lcro/scripts/run_evaluation.py", line 99, in main
+    run_evaluation(
+  File "/home/ma25m004/lcro/src/evaluation/evaluator.py", line 423, in run_evaluation
+    logger.info(
+  File "/home/ma25m004/lcro/src/logging_utils.py", line 86, in info
+    self.log(event, level="INFO", **kwargs)
+  File "/home/ma25m004/lcro/src/logging_utils.py", line 72, in log
+    self._fh.write(json.dumps(record, default=str) + "\n")
+OSError: [Errno 122] Disk quota exceeded

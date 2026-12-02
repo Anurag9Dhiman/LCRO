@@ -1,0 +1,34 @@
+[SLURM] Job: 547545  Node: rsgpu027
+[SLURM] Model: phi2  Dataset: bbh
+[SLURM] Scratch: /scratch/ma25m004/lcro_new
+[SLURM] Start: Thu Jul 23 16:03:18 IST 2026
+Thu Jul 23 16:03:20 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.54.14              Driver Version: 550.54.14      CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100 80GB PCIe          Off |   00000000:5E:00.0 Off |                    0 |
+| N/A   52C    P0             78W /  300W |       0MiB /  81920MiB |      2%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+[Step 1/3] Generating trajectories...
+[generate] Done → /scratch/ma25m004/lcro_new/trajectories/phi2/bbh/
+[Step 1/3] Done: Thu Jul 23 16:07:06 IST 2026
+[Step 2/3] Scoring trajectories...
+[score] Done. Scored trajectories → /scratch/ma25m004/lcro_new/scored/phi2/bbh/scored.jsonl.gz
+[Step 2/3] Done: Thu Jul 23 16:11:46 IST 2026
+[Step 3/3] Building preference pairs...
+[build_pairs] Done. Pairs → /scratch/ma25m004/lcro_new/pairs/phi2/bbh/
+[Step 3/3] Done: Thu Jul 23 16:11:51 IST 2026
+[SLURM] Pipeline complete for phi2/bbh

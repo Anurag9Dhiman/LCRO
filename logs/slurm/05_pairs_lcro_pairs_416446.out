@@ -1,0 +1,4 @@
+[SLURM] Job ID: 416446  Node: rsgpu001  Model: qwen  Dataset: math
+[SLURM] Start: Mon May  4 03:51:57 IST 2026
+[build_pairs] Done. Pairs → data/pairs/qwen/math/
+[SLURM] Build pairs done (qwen/math): Mon May  4 03:52:08 IST 2026

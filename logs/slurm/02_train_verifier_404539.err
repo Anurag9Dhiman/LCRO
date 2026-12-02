@@ -1,0 +1,4 @@
+usage: run_train_verifier.py [-h] [--config CONFIG] [--data_dir DATA_DIR]
+                             [--output_dir OUTPUT_DIR] [--log_dir LOG_DIR]
+                             [--resume]
+run_train_verifier.py: error: unrecognized arguments: --device cuda

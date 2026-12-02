@@ -1,0 +1,4 @@
+2026-05-04T03:52:01 | lcro.pair_build          | INFO    | [start] model=qwen dataset=math strategy=margin
+2026-05-04T03:52:03 | lcro.pair_build          | INFO    | [dataset_summary] n_problems=3495 n_pairs_total=25583 n_hard_pairs=0 hard_pair_pct=0.0 margin_mean=0.5046 margin_p50=0.1551 margin_p25=0.0798 margin_p75=0.9971
+2026-05-04T03:52:07 | lcro.pair_build          | INFO    | [stage_complete] total_pairs_train=23048 total_pairs_val=2535 hard_pairs_total=0 train_path=data/pairs/qwen/math/pairs_train.jsonl.gz val_path=data/pairs/qwen/math/pairs_val.jsonl.gz
+2026-05-04T03:52:07 | lcro.pair_build          | INFO    | [done] model=qwen dataset=math train_path=data/pairs/qwen/math/pairs_train.jsonl.gz val_path=data/pairs/qwen/math/pairs_val.jsonl.gz

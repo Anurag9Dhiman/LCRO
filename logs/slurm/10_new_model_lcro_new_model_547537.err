@@ -1,0 +1,29 @@
+2026-07-23T12:00:36 | lcro.generate            | INFO    | [start] model=deepseek dataset=gsm8k model_path=/scratch/ma25m004/huggingface_cache/hub/models--deepseek-ai--DeepSeek-R1-Distill-Qwen-1.5B/snapshots/ad9f0ae0864d7fbcd1cd905e3c6c5b069cc8b562 K=4 temperature=0.7 resume=True
+2026-07-23T12:01:26 | lcro.generate            | INFO    | [start] model=/scratch/ma25m004/huggingface_cache/hub/models--deepseek-ai--DeepSeek-R1-Distill-Qwen-1.5B/snapshots/ad9f0ae0864d7fbcd1cd905e3c6c5b069cc8b562 dataset=gsm8k shard_idx=0 n_total=2000 n_already_done=2000 n_remaining=0 K=4 temperature=0.7 seed=1153078618
+2026-07-23T12:01:26 | lcro.generate            | INFO    | [stage_complete] model=/scratch/ma25m004/huggingface_cache/hub/models--deepseek-ai--DeepSeek-R1-Distill-Qwen-1.5B/snapshots/ad9f0ae0864d7fbcd1cd905e3c6c5b069cc8b562 dataset=gsm8k n_problems=2000 elapsed_s=0.0
+2026-07-23T12:01:26 | lcro.generate            | INFO    | [done] model=deepseek dataset=gsm8k output_dir=/scratch/ma25m004/lcro_new/trajectories/deepseek/gsm8k
+2026-07-23T12:01:38 | lcro.score               | INFO    | [start] model=deepseek dataset=gsm8k verifier_ckpt=checkpoints/verifier/best_model.pt beta_logic=0.5 lambda_u=0.3
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/tokenization_utils_base.py:1617: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be deprecated in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/convert_slow_tokenizer.py:558: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+2026-07-23T12:01:57 | lcro.score               | INFO    | [collection_start] trajectory_dir=/scratch/ma25m004/lcro_new/trajectories/deepseek/gsm8k
+2026-07-23T12:01:58 | lcro.score               | INFO    | [dedup] total_trajectories=7910 total_step_pairs=31431 unique_step_pairs=29320 dedup_pct=6.72
+2026-07-23T12:01:58 | lcro.score               | INFO    | [scoring_start] n_unique_pairs=29320 batch_size=64
+2026-07-23T12:02:05 | lcro.score               | INFO    | [batch_scored] pairs_done=64 total_pairs=29320 throughput_per_sec=8.3
+2026-07-23T12:02:32 | lcro.score               | INFO    | [batch_scored] pairs_done=3264 total_pairs=29320 throughput_per_sec=94.5
+2026-07-23T12:02:59 | lcro.score               | INFO    | [batch_scored] pairs_done=6464 total_pairs=29320 throughput_per_sec=105.0
+2026-07-23T12:03:27 | lcro.score               | INFO    | [batch_scored] pairs_done=9664 total_pairs=29320 throughput_per_sec=108.9
+2026-07-23T12:03:54 | lcro.score               | INFO    | [batch_scored] pairs_done=12864 total_pairs=29320 throughput_per_sec=110.9
+2026-07-23T12:04:21 | lcro.score               | INFO    | [batch_scored] pairs_done=16064 total_pairs=29320 throughput_per_sec=112.0
+2026-07-23T12:04:48 | lcro.score               | INFO    | [batch_scored] pairs_done=19264 total_pairs=29320 throughput_per_sec=112.9
+2026-07-23T12:05:16 | lcro.score               | INFO    | [batch_scored] pairs_done=22464 total_pairs=29320 throughput_per_sec=113.4
+2026-07-23T12:05:43 | lcro.score               | INFO    | [batch_scored] pairs_done=25664 total_pairs=29320 throughput_per_sec=113.9
+2026-07-23T12:06:10 | lcro.score               | INFO    | [batch_scored] pairs_done=28864 total_pairs=29320 throughput_per_sec=114.2
+2026-07-23T12:06:15 | lcro.score               | INFO    | [stage_complete] output_path=/scratch/ma25m004/lcro_new/scored/deepseek/gsm8k/scored.jsonl.gz total_trajectories=7910 total_step_pairs=31431 unique_step_pairs=29320 dedup_pct=6.72 r_logic_mean=0.3605 r_logic_std=0.26 r_logic_p25=0.2617 r_logic_p50=0.309 r_logic_p75=0.332
+2026-07-23T12:06:15 | lcro.score               | INFO    | [done] model=deepseek dataset=gsm8k output_path=/scratch/ma25m004/lcro_new/scored/deepseek/gsm8k/scored.jsonl.gz
+2026-07-23T12:06:21 | lcro.pair_build          | INFO    | [start] model=deepseek dataset=gsm8k strategy=margin
+2026-07-23T12:06:21 | lcro.pair_build          | INFO    | [dataset_summary] n_problems=2000 n_problems_skipped_no_diversity=1 n_pairs_total=3784 n_hard_pairs=0 hard_pair_pct=0.0 margin_mean=0.6232 margin_p50=0.9421 margin_p25=0.0661 margin_p75=1.0091
+2026-07-23T12:06:22 | lcro.pair_build          | INFO    | [stage_complete] total_pairs_train=3417 total_pairs_val=367 hard_pairs_total=0 train_path=/scratch/ma25m004/lcro_new/pairs/deepseek/gsm8k/pairs_train.jsonl.gz val_path=/scratch/ma25m004/lcro_new/pairs/deepseek/gsm8k/pairs_val.jsonl.gz
+2026-07-23T12:06:22 | lcro.pair_build          | INFO    | [done] model=deepseek dataset=gsm8k train_path=/scratch/ma25m004/lcro_new/pairs/deepseek/gsm8k/pairs_train.jsonl.gz val_path=/scratch/ma25m004/lcro_new/pairs/deepseek/gsm8k/pairs_val.jsonl.gz
+/var/share/slurm/d/job547537/slurm_script: line 93: PAIRS_DIR: unbound variable

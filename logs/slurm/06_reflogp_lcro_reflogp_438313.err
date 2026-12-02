@@ -1,0 +1,84 @@
+2026-05-21T05:19:08 | lcro.ref_logprobs        | INFO    | [start] model=mistral dataset=gsm8k model_path=mistralai/Mistral-7B-Instruct-v0.2 batch_size=4
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:04<00:08,  4.08s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:08<00:04,  4.08s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:11<00:00,  3.65s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:11<00:00,  3.77s/it]
+2026-05-21T05:19:42 | lcro.ref_logprobs        | INFO    | [start] model=mistralai/Mistral-7B-Instruct-v0.2 n_pairs=31235 batch_size=4
+Starting from v4.46, the `logits` model output will have the same type as the model (except at train time, where it will always be FP32)
+2026-05-21T05:21:08 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=400 total=31235 throughput_per_sec=4.63
+2026-05-21T05:22:29 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=800 total=31235 throughput_per_sec=4.77
+2026-05-21T05:23:51 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=1200 total=31235 throughput_per_sec=4.82
+2026-05-21T05:25:12 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=1600 total=31235 throughput_per_sec=4.84
+2026-05-21T05:26:33 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=2000 total=31235 throughput_per_sec=4.86
+2026-05-21T05:27:55 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=2400 total=31235 throughput_per_sec=4.87
+2026-05-21T05:29:16 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=2800 total=31235 throughput_per_sec=4.88
+2026-05-21T05:30:37 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=3200 total=31235 throughput_per_sec=4.88
+2026-05-21T05:31:59 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=3600 total=31235 throughput_per_sec=4.88
+2026-05-21T05:33:20 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=4000 total=31235 throughput_per_sec=4.89
+2026-05-21T05:34:42 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=4400 total=31235 throughput_per_sec=4.89
+2026-05-21T05:36:03 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=4800 total=31235 throughput_per_sec=4.89
+2026-05-21T05:37:24 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=5200 total=31235 throughput_per_sec=4.89
+2026-05-21T05:38:46 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=5600 total=31235 throughput_per_sec=4.9
+2026-05-21T05:40:07 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=6000 total=31235 throughput_per_sec=4.9
+2026-05-21T05:41:28 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=6400 total=31235 throughput_per_sec=4.9
+2026-05-21T05:42:49 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=6800 total=31235 throughput_per_sec=4.9
+2026-05-21T05:44:09 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=7200 total=31235 throughput_per_sec=4.91
+2026-05-21T05:45:30 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=7600 total=31235 throughput_per_sec=4.91
+2026-05-21T05:46:51 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=8000 total=31235 throughput_per_sec=4.91
+2026-05-21T05:48:12 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=8400 total=31235 throughput_per_sec=4.91
+2026-05-21T05:49:33 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=8800 total=31235 throughput_per_sec=4.91
+2026-05-21T05:50:54 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=9200 total=31235 throughput_per_sec=4.91
+2026-05-21T05:52:15 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=9600 total=31235 throughput_per_sec=4.91
+2026-05-21T05:53:36 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=10000 total=31235 throughput_per_sec=4.92
+2026-05-21T05:54:57 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=10400 total=31235 throughput_per_sec=4.92
+2026-05-21T05:56:18 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=10800 total=31235 throughput_per_sec=4.92
+2026-05-21T05:57:39 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=11200 total=31235 throughput_per_sec=4.92
+2026-05-21T05:59:00 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=11600 total=31235 throughput_per_sec=4.92
+2026-05-21T06:00:21 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=12000 total=31235 throughput_per_sec=4.92
+2026-05-21T06:01:42 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=12400 total=31235 throughput_per_sec=4.92
+2026-05-21T06:03:03 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=12800 total=31235 throughput_per_sec=4.92
+2026-05-21T06:04:24 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=13200 total=31235 throughput_per_sec=4.92
+2026-05-21T06:05:45 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=13600 total=31235 throughput_per_sec=4.92
+2026-05-21T06:07:06 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=14000 total=31235 throughput_per_sec=4.92
+2026-05-21T06:08:27 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=14400 total=31235 throughput_per_sec=4.92
+2026-05-21T06:09:48 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=14800 total=31235 throughput_per_sec=4.92
+2026-05-21T06:11:09 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=15200 total=31235 throughput_per_sec=4.92
+2026-05-21T06:12:30 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=15600 total=31235 throughput_per_sec=4.92
+2026-05-21T06:13:51 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=16000 total=31235 throughput_per_sec=4.92
+2026-05-21T06:15:12 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=16400 total=31235 throughput_per_sec=4.92
+2026-05-21T06:16:33 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=16800 total=31235 throughput_per_sec=4.92
+2026-05-21T06:17:54 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=17200 total=31235 throughput_per_sec=4.92
+2026-05-21T06:19:15 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=17600 total=31235 throughput_per_sec=4.92
+2026-05-21T06:20:36 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=18000 total=31235 throughput_per_sec=4.93
+2026-05-21T06:21:58 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=18400 total=31235 throughput_per_sec=4.93
+2026-05-21T06:23:19 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=18800 total=31235 throughput_per_sec=4.92
+2026-05-21T06:24:40 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=19200 total=31235 throughput_per_sec=4.92
+2026-05-21T06:26:01 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=19600 total=31235 throughput_per_sec=4.93
+2026-05-21T06:27:22 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=20000 total=31235 throughput_per_sec=4.93
+2026-05-21T06:28:43 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=20400 total=31235 throughput_per_sec=4.93
+2026-05-21T06:30:04 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=20800 total=31235 throughput_per_sec=4.93
+2026-05-21T06:31:25 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=21200 total=31235 throughput_per_sec=4.93
+2026-05-21T06:32:46 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=21600 total=31235 throughput_per_sec=4.93
+2026-05-21T06:34:07 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=22000 total=31235 throughput_per_sec=4.93
+2026-05-21T06:35:28 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=22400 total=31235 throughput_per_sec=4.93
+2026-05-21T06:36:49 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=22800 total=31235 throughput_per_sec=4.93
+2026-05-21T06:38:10 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=23200 total=31235 throughput_per_sec=4.93
+2026-05-21T06:39:31 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=23600 total=31235 throughput_per_sec=4.93
+2026-05-21T06:40:56 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=24000 total=31235 throughput_per_sec=4.92
+2026-05-21T06:42:17 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=24400 total=31235 throughput_per_sec=4.92
+2026-05-21T06:43:38 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=24800 total=31235 throughput_per_sec=4.92
+2026-05-21T06:44:59 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=25200 total=31235 throughput_per_sec=4.92
+2026-05-21T06:46:20 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=25600 total=31235 throughput_per_sec=4.92
+2026-05-21T06:47:41 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=26000 total=31235 throughput_per_sec=4.92
+2026-05-21T06:49:02 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=26400 total=31235 throughput_per_sec=4.93
+2026-05-21T06:50:23 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=26800 total=31235 throughput_per_sec=4.93
+2026-05-21T06:51:44 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=27200 total=31235 throughput_per_sec=4.93
+2026-05-21T06:53:06 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=27600 total=31235 throughput_per_sec=4.93
+2026-05-21T06:54:27 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=28000 total=31235 throughput_per_sec=4.92
+2026-05-21T06:55:49 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=28400 total=31235 throughput_per_sec=4.92
+2026-05-21T06:57:10 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=28800 total=31235 throughput_per_sec=4.92
+2026-05-21T06:58:31 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=29200 total=31235 throughput_per_sec=4.92
+2026-05-21T06:59:52 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=29600 total=31235 throughput_per_sec=4.92
+2026-05-21T07:01:13 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=30000 total=31235 throughput_per_sec=4.93
+2026-05-21T07:02:34 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=30400 total=31235 throughput_per_sec=4.93
+2026-05-21T07:03:55 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=30800 total=31235 throughput_per_sec=4.93
+2026-05-21T07:05:16 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=31200 total=31235 throughput_per_sec=4.93
+2026-05-21T07:05:24 | lcro.ref_logprobs        | INFO    | [stage_complete] model=mistralai/Mistral-7B-Instruct-v0.2 n_cached=28766 output_path=data/ref_logprobs/mistral/gsm8k/ref_logprobs.pt
+2026-05-21T07:05:24 | lcro.ref_logprobs        | INFO    | [done] model=mistral dataset=gsm8k cache_path=data/ref_logprobs/mistral/gsm8k/ref_logprobs.pt

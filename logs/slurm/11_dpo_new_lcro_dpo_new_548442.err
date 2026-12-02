@@ -1,0 +1,19 @@
+2026-07-24T04:24:51 | lcro.dpo_train           | INFO    | [start] model=falcon3 dataset=bbh model_path=/scratch/ma25m004/huggingface_cache/hub/models--tiiuae--Falcon3-3B-Instruct/snapshots/411bb94318f94f7a5735b77109f456b1e74b42a1 lambda_c=0.5 lambda_u=0.1 beta_dpo=0.1 lr=5e-05 epochs=1 resume=False
+2026-07-24T04:24:54 | lcro.dpo_train           | INFO    | [prompt_lookup_built] n_problems=4555
+2026-07-24T04:24:54 | lcro.dpo_train           | INFO    | [pairs_loaded] n_train=1935 n_val=211
+Traceback (most recent call last):
+  File "/home/ma25m004/lcro/scripts/run_dpo_training.py", line 144, in <module>
+    main()
+  File "/home/ma25m004/lcro/scripts/run_dpo_training.py", line 120, in main
+    run_lcro_training(
+  File "/home/ma25m004/lcro/src/dpo/lcro_trainer.py", line 360, in run_lcro_training
+    ref_cache = load_ref_cache(ref_cache_path)
+  File "/home/ma25m004/lcro/src/dpo/ref_logprobs.py", line 258, in load_ref_cache
+    data = torch.load(cache_path, map_location="cpu")
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/serialization.py", line 998, in load
+    with _open_file_like(f, 'rb') as opened_file:
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/serialization.py", line 445, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/serialization.py", line 426, in __init__
+    super().__init__(open(name, mode))
+FileNotFoundError: [Errno 2] No such file or directory: '/scratch/ma25m004/lcro_new/ref_logprobs/falcon3/bbh/ref_logprobs.pt'

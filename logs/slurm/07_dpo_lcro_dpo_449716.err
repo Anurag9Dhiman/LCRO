@@ -1,0 +1,47 @@
+2026-06-02T16:26:34 | lcro.dpo_train           | INFO    | [start] model=qwen dataset=math model_path=Qwen/Qwen2-7B-Instruct lambda_c=0.0 lambda_u=0.0 beta_dpo=0.1 lr=5e-05 epochs=1 resume=False
+2026-06-02T16:26:37 | lcro.dpo_train           | INFO    | [prompt_lookup_built] n_problems=7496
+2026-06-02T16:26:37 | lcro.dpo_train           | INFO    | [pairs_loaded] n_train=448 n_val=36
+2026-06-02T16:26:37 | lcro.dpo_train           | INFO    | [ref_cache_loaded] n_cached_pairs=425
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:03<00:09,  3.33s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:07<00:07,  3.65s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:09<00:02,  2.86s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:11<00:00,  2.61s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:11<00:00,  2.84s/it]
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/training_args.py:1545: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+Map:   0%|          | 0/448 [00:00<?, ? examples/s]Map:   7%|▋         | 32/448 [00:00<00:01, 311.52 examples/s]Map:  16%|█▌        | 72/448 [00:00<00:01, 350.92 examples/s]Map:  25%|██▌       | 112/448 [00:00<00:00, 371.73 examples/s]Map:  35%|███▍      | 156/448 [00:00<00:00, 392.89 examples/s]Map:  45%|████▌     | 203/448 [00:00<00:00, 418.44 examples/s]Map:  58%|█████▊    | 261/448 [00:00<00:00, 399.96 examples/s]Map:  68%|██████▊   | 303/448 [00:00<00:00, 403.17 examples/s]Map:  77%|███████▋  | 346/448 [00:00<00:00, 408.50 examples/s]Map:  87%|████████▋ | 389/448 [00:00<00:00, 409.69 examples/s]Map: 100%|██████████| 448/448 [00:01<00:00, 284.82 examples/s]Map: 100%|██████████| 448/448 [00:01<00:00, 346.35 examples/s]
+Map:   0%|          | 0/36 [00:00<?, ? examples/s]Map: 100%|██████████| 36/36 [00:00<00:00, 361.86 examples/s]
+Detected kernel version 4.18.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+2026-06-02T16:26:52 | lcro.dpo_train           | INFO    | [train_start] model=qwen dataset=math n_train=448 n_val=36 lambda_c=0.0 lambda_u=0.0
+  0%|          | 0/56 [00:00<?, ?it/s]Starting from v4.46, the `logits` model output will have the same type as the model (except at train time, where it will always be FP32)
+2026-06-02T16:26:53 | lcro.dpo_train           | INFO    | [step] step=0 epoch_frac=0.0 loss_total=2.999063 base_dpo_margin=-2.596861 logic_margin=0.035254 uncertainty_diff=-0.00332 chosen_reward=9.55372 rejected_reward=12.150581 reward_margin=-2.596861 gpu0_mem_gb=9.96
+Could not estimate the number of tokens of the input, floating-point operations will not be computed
+2026-06-02T16:26:54 | lcro.dpo_train           | INFO    | [step] step=0 epoch_frac=0.0 loss_total=0.048835 base_dpo_margin=4.417588 logic_margin=0.025352 uncertainty_diff=0.006344 chosen_reward=9.740536 rejected_reward=5.322947 reward_margin=4.417588 gpu0_mem_gb=9.96
+2026-06-02T16:26:55 | lcro.dpo_train           | INFO    | [step] step=0 epoch_frac=0.0 loss_total=0.164325 base_dpo_margin=2.298992 logic_margin=0.042248 uncertainty_diff=-0.004255 chosen_reward=7.790668 rejected_reward=5.491675 reward_margin=2.298992 gpu0_mem_gb=10.07
+Traceback (most recent call last):
+  File "/home/ma25m004/lcro/scripts/run_dpo_training.py", line 145, in <module>
+    main()
+  File "/home/ma25m004/lcro/scripts/run_dpo_training.py", line 121, in main
+    run_lcro_training(
+  File "/home/ma25m004/lcro/src/dpo/lcro_trainer.py", line 436, in run_lcro_training
+    trainer.train()
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/trainer.py", line 2052, in train
+    return inner_training_loop(
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/trainer.py", line 2388, in _inner_training_loop
+    tr_loss_step = self.training_step(model, inputs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/trainer.py", line 3518, in training_step
+    self.accelerator.backward(loss, **kwargs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/accelerate/accelerator.py", line 2013, in backward
+    loss.backward(**kwargs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/_tensor.py", line 522, in backward
+    torch.autograd.backward(
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/autograd/__init__.py", line 266, in backward
+    Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/autograd/function.py", line 289, in apply
+    return user_fn(self, *args)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/utils/checkpoint.py", line 319, in backward
+    torch.autograd.backward(outputs_with_grad, args_with_grad)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/autograd/__init__.py", line 266, in backward
+    Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+RuntimeError: CUDA error: uncorrectable ECC error encountered
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1.
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+  0%|          | 0/56 [00:03<?, ?it/s]

@@ -1,0 +1,12 @@
+2026-06-01T20:59:48 | lcro.ref_logprobs        | INFO    | [start] model=mistral dataset=gsm8k model_path=mistralai/Mistral-7B-Instruct-v0.2 batch_size=4
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:04<00:08,  4.13s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:08<00:04,  4.09s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:11<00:00,  3.59s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:11<00:00,  3.73s/it]
+2026-06-01T21:00:17 | lcro.ref_logprobs        | INFO    | [start] model=mistralai/Mistral-7B-Instruct-v0.2 n_pairs=2696 batch_size=4
+Starting from v4.46, the `logits` model output will have the same type as the model (except at train time, where it will always be FP32)
+2026-06-01T21:01:41 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=400 total=2696 throughput_per_sec=4.79
+2026-06-01T21:03:01 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=800 total=2696 throughput_per_sec=4.87
+2026-06-01T21:04:22 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=1200 total=2696 throughput_per_sec=4.89
+2026-06-01T21:05:43 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=1600 total=2696 throughput_per_sec=4.9
+2026-06-01T21:07:04 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=2000 total=2696 throughput_per_sec=4.91
+2026-06-01T21:08:25 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=2400 total=2696 throughput_per_sec=4.92
+2026-06-01T21:09:25 | lcro.ref_logprobs        | INFO    | [stage_complete] model=mistralai/Mistral-7B-Instruct-v0.2 n_cached=2636 output_path=data/ref_logprobs/mistral/gsm8k/ref_logprobs.pt
+2026-06-01T21:09:25 | lcro.ref_logprobs        | INFO    | [done] model=mistral dataset=gsm8k cache_path=data/ref_logprobs/mistral/gsm8k/ref_logprobs.pt

@@ -1,0 +1,36 @@
+2026-05-14T01:26:02 | lcro.dpo_train           | INFO    | [start] model=mistral dataset=gsm8k model_path=mistralai/Mistral-7B-Instruct-v0.2 lambda_c=0.5 lambda_u=0.1 beta_dpo=0.1 lr=5e-05 epochs=1 resume=False
+2026-05-14T01:26:55 | lcro.dpo_train           | INFO    | [prompt_lookup_built] n_problems=7473
+2026-05-14T01:26:56 | lcro.dpo_train           | INFO    | [pairs_loaded] n_train=24077 n_val=2727
+2026-05-14T01:26:56 | lcro.dpo_train           | INFO    | [ref_cache_loaded] n_cached_pairs=21962
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:04<00:09,  4.72s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:09<00:04,  4.98s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:13<00:00,  4.30s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:13<00:00,  4.45s/it]
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/training_args.py:1545: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ma25m004/lcro/scripts/run_dpo_training.py", line 130, in <module>
+    main()
+  File "/home/ma25m004/lcro/scripts/run_dpo_training.py", line 106, in main
+    run_lcro_training(
+  File "/home/ma25m004/lcro/src/dpo/lcro_trainer.py", line 362, in run_lcro_training
+    dpo_config = build_dpo_config(
+  File "/home/ma25m004/lcro/src/dpo/lcro_trainer.py", line 452, in build_dpo_config
+    return TrainingArguments(
+  File "<string>", line 132, in __init__
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/training_args.py", line 1750, in __post_init__
+    self.device
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/training_args.py", line 2250, in device
+    return self._setup_devices
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/utils/generic.py", line 60, in __get__
+    cached = self.fget(obj)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/training_args.py", line 2180, in _setup_devices
+    self.distributed_state = PartialState(**accelerator_state_kwargs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/accelerate/state.py", line 265, in __init__
+    torch.distributed.init_process_group(backend=self.backend, **kwargs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/distributed/c10d_logger.py", line 86, in wrapper
+    func_return = func(*args, **kwargs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py", line 1177, in init_process_group
+    store, rank, world_size = next(rendezvous_iterator)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/distributed/rendezvous.py", line 246, in _env_rendezvous_handler
+    store = _create_c10d_store(master_addr, master_port, rank, world_size, timeout, use_libuv)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/distributed/rendezvous.py", line 174, in _create_c10d_store
+    return TCPStore(
+torch.distributed.DistStoreError: Timed out after 1801 seconds waiting for clients. 1/2 clients joined.

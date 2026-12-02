@@ -1,0 +1,4 @@
+[SLURM] Job ID: 447020  Node: rsgpu015  Model: mistral  Dataset: math
+[SLURM] Start: Mon Jun  1 08:34:03 IST 2026
+[build_pairs] Done. Pairs → data/pairs/mistral/math/
+[SLURM] Build pairs done (mistral/math): Mon Jun  1 08:34:07 IST 2026

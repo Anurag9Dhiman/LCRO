@@ -1,0 +1,4 @@
+2026-06-01T20:59:20 | lcro.pair_build          | INFO    | [start] model=mistral dataset=gsm8k strategy=margin
+2026-06-01T20:59:21 | lcro.pair_build          | INFO    | [dataset_summary] n_problems=2000 n_problems_skipped_no_diversity=1 n_pairs_total=2959 n_hard_pairs=0 hard_pair_pct=0.0 margin_mean=0.5943 margin_p50=0.9374 margin_p25=0.052 margin_p75=1.004
+2026-06-01T20:59:22 | lcro.pair_build          | INFO    | [stage_complete] total_pairs_train=2696 total_pairs_val=263 hard_pairs_total=0 train_path=data/pairs/mistral/gsm8k/pairs_train.jsonl.gz val_path=data/pairs/mistral/gsm8k/pairs_val.jsonl.gz
+2026-06-01T20:59:22 | lcro.pair_build          | INFO    | [done] model=mistral dataset=gsm8k train_path=data/pairs/mistral/gsm8k/pairs_train.jsonl.gz val_path=data/pairs/mistral/gsm8k/pairs_val.jsonl.gz

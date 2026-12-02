@@ -1,0 +1,10 @@
+environment: line 17: /opt/ohpc/admin/lmod/lmod/libexec/lmod: No such file or directory
+environment: line 17: /opt/ohpc/admin/lmod/lmod/libexec/lmod: No such file or directory
+Traceback (most recent call last):
+  File "/home/ma25m004/lcro/scripts/run_evaluation.py", line 114, in <module>
+    main()
+  File "/home/ma25m004/lcro/scripts/run_evaluation.py", line 80, in main
+    from src.evaluation.evaluator import run_evaluation
+  File "/home/ma25m004/lcro/src/evaluation/evaluator.py", line 237, in <module>
+    model: AutoModelForCausalLM,
+NameError: name 'AutoModelForCausalLM' is not defined

@@ -1,0 +1,36 @@
+2026-07-23T11:49:49 | lcro.generate            | INFO    | [start] model=falcon3 dataset=math model_path=/scratch/ma25m004/huggingface_cache/hub/models--tiiuae--Falcon3-3B-Instruct/snapshots/411bb94318f94f7a5735b77109f456b1e74b42a1 K=4 temperature=0.7 resume=True
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.46s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.84s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.93s/it]
+2026-07-23T11:49:56 | lcro.generate            | INFO    | [start] model=/scratch/ma25m004/huggingface_cache/hub/models--tiiuae--Falcon3-3B-Instruct/snapshots/411bb94318f94f7a5735b77109f456b1e74b42a1 dataset=math shard_idx=0 n_total=2000 n_already_done=2000 n_remaining=0 K=4 temperature=0.7 seed=2120688941
+2026-07-23T11:49:56 | lcro.generate            | INFO    | [stage_complete] model=/scratch/ma25m004/huggingface_cache/hub/models--tiiuae--Falcon3-3B-Instruct/snapshots/411bb94318f94f7a5735b77109f456b1e74b42a1 dataset=math n_problems=2000 elapsed_s=0.0
+2026-07-23T11:49:56 | lcro.generate            | INFO    | [done] model=falcon3 dataset=math output_dir=/scratch/ma25m004/lcro_new/trajectories/falcon3/math
+2026-07-23T11:50:01 | lcro.score               | INFO    | [start] model=falcon3 dataset=math verifier_ckpt=checkpoints/verifier/best_model.pt beta_logic=0.5 lambda_u=0.3
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/tokenization_utils_base.py:1617: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be deprecated in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/convert_slow_tokenizer.py:558: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+2026-07-23T11:50:19 | lcro.score               | INFO    | [collection_start] trajectory_dir=/scratch/ma25m004/lcro_new/trajectories/falcon3/math
+2026-07-23T11:50:19 | lcro.score               | INFO    | [dedup] total_trajectories=7966 total_step_pairs=51469 unique_step_pairs=50864 dedup_pct=1.18
+2026-07-23T11:50:19 | lcro.score               | INFO    | [scoring_start] n_unique_pairs=50864 batch_size=64
+2026-07-23T11:50:20 | lcro.score               | INFO    | [batch_scored] pairs_done=64 total_pairs=50864 throughput_per_sec=64.0
+2026-07-23T11:50:46 | lcro.score               | INFO    | [batch_scored] pairs_done=3264 total_pairs=50864 throughput_per_sec=119.1
+2026-07-23T11:51:13 | lcro.score               | INFO    | [batch_scored] pairs_done=6464 total_pairs=50864 throughput_per_sec=119.0
+2026-07-23T11:51:40 | lcro.score               | INFO    | [batch_scored] pairs_done=9664 total_pairs=50864 throughput_per_sec=118.8
+2026-07-23T11:52:08 | lcro.score               | INFO    | [batch_scored] pairs_done=12864 total_pairs=50864 throughput_per_sec=118.6
+2026-07-23T11:52:35 | lcro.score               | INFO    | [batch_scored] pairs_done=16064 total_pairs=50864 throughput_per_sec=118.4
+2026-07-23T11:53:02 | lcro.score               | INFO    | [batch_scored] pairs_done=19264 total_pairs=50864 throughput_per_sec=118.3
+2026-07-23T11:53:29 | lcro.score               | INFO    | [batch_scored] pairs_done=22464 total_pairs=50864 throughput_per_sec=118.2
+2026-07-23T11:53:56 | lcro.score               | INFO    | [batch_scored] pairs_done=25664 total_pairs=50864 throughput_per_sec=118.1
+2026-07-23T11:54:24 | lcro.score               | INFO    | [batch_scored] pairs_done=28864 total_pairs=50864 throughput_per_sec=118.0
+2026-07-23T11:54:51 | lcro.score               | INFO    | [batch_scored] pairs_done=32064 total_pairs=50864 throughput_per_sec=118.0
+2026-07-23T11:55:18 | lcro.score               | INFO    | [batch_scored] pairs_done=35264 total_pairs=50864 throughput_per_sec=118.0
+2026-07-23T11:55:45 | lcro.score               | INFO    | [batch_scored] pairs_done=38464 total_pairs=50864 throughput_per_sec=117.9
+2026-07-23T11:56:12 | lcro.score               | INFO    | [batch_scored] pairs_done=41664 total_pairs=50864 throughput_per_sec=117.9
+2026-07-23T11:56:40 | lcro.score               | INFO    | [batch_scored] pairs_done=44864 total_pairs=50864 throughput_per_sec=117.9
+2026-07-23T11:57:07 | lcro.score               | INFO    | [batch_scored] pairs_done=48064 total_pairs=50864 throughput_per_sec=117.8
+2026-07-23T11:57:32 | lcro.score               | INFO    | [stage_complete] output_path=/scratch/ma25m004/lcro_new/scored/falcon3/math/scored.jsonl.gz total_trajectories=7966 total_step_pairs=51469 unique_step_pairs=50864 dedup_pct=1.18 r_logic_mean=0.2801 r_logic_std=0.1293 r_logic_p25=0.2453 r_logic_p50=0.2694 r_logic_p75=0.2899
+2026-07-23T11:57:32 | lcro.score               | INFO    | [done] model=falcon3 dataset=math output_path=/scratch/ma25m004/lcro_new/scored/falcon3/math/scored.jsonl.gz
+2026-07-23T11:57:37 | lcro.pair_build          | INFO    | [start] model=falcon3 dataset=math strategy=margin
+2026-07-23T11:57:37 | lcro.pair_build          | INFO    | [dataset_summary] n_problems=1997 n_problems_skipped_no_diversity=0 n_pairs_total=2420 n_hard_pairs=0 hard_pair_pct=0.0 margin_mean=0.6139 margin_p50=0.968 margin_p25=0.0422 margin_p75=1.012
+2026-07-23T11:57:38 | lcro.pair_build          | INFO    | [stage_complete] total_pairs_train=2173 total_pairs_val=247 hard_pairs_total=0 train_path=/scratch/ma25m004/lcro_new/pairs/falcon3/math/pairs_train.jsonl.gz val_path=/scratch/ma25m004/lcro_new/pairs/falcon3/math/pairs_val.jsonl.gz
+2026-07-23T11:57:38 | lcro.pair_build          | INFO    | [done] model=falcon3 dataset=math train_path=/scratch/ma25m004/lcro_new/pairs/falcon3/math/pairs_train.jsonl.gz val_path=/scratch/ma25m004/lcro_new/pairs/falcon3/math/pairs_val.jsonl.gz
+/var/share/slurm/d/job547535/slurm_script: line 93: PAIRS_DIR: unbound variable

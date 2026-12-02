@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/ma25m004/lcro/scripts/run_evaluation.py", line 116, in <module>
+    main()
+  File "/home/ma25m004/lcro/scripts/run_evaluation.py", line 96, in main
+    logger.info("eval_start", model=model_slug, dataset=dataset,
+  File "/home/ma25m004/lcro/src/logging_utils.py", line 86, in info
+    self.log(event, level="INFO", **kwargs)
+  File "/home/ma25m004/lcro/src/logging_utils.py", line 72, in log
+    self._fh.write(json.dumps(record, default=str) + "\n")
+OSError: [Errno 122] Disk quota exceeded

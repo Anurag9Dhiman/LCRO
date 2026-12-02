@@ -1,0 +1,9 @@
+2026-06-01T06:28:44 | lcro.ref_logprobs        | INFO    | [start] model=mistral dataset=bbh model_path=mistralai/Mistral-7B-Instruct-v0.2 batch_size=4
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:04<00:08,  4.03s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:08<00:04,  4.44s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:11<00:00,  3.80s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:11<00:00,  3.93s/it]
+2026-06-01T06:28:58 | lcro.ref_logprobs        | INFO    | [start] model=mistralai/Mistral-7B-Instruct-v0.2 n_pairs=1210 batch_size=4
+Starting from v4.46, the `logits` model output will have the same type as the model (except at train time, where it will always be FP32)
+2026-06-01T06:30:21 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=400 total=1210 throughput_per_sec=4.83
+2026-06-01T06:31:42 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=800 total=1210 throughput_per_sec=4.88
+2026-06-01T06:33:04 | lcro.ref_logprobs        | INFO    | [batch_done] model=mistralai/Mistral-7B-Instruct-v0.2 pairs_done=1200 total=1210 throughput_per_sec=4.89
+2026-06-01T06:33:06 | lcro.ref_logprobs        | INFO    | [stage_complete] model=mistralai/Mistral-7B-Instruct-v0.2 n_cached=1197 output_path=data/ref_logprobs/mistral/bbh/ref_logprobs.pt
+2026-06-01T06:33:06 | lcro.ref_logprobs        | INFO    | [done] model=mistral dataset=bbh cache_path=data/ref_logprobs/mistral/bbh/ref_logprobs.pt

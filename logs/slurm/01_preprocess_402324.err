@@ -1,0 +1,4 @@
+environment: line 17: /opt/ohpc/admin/lmod/lmod/libexec/lmod: No such file or directory
+environment: line 17: /opt/ohpc/admin/lmod/lmod/libexec/lmod: No such file or directory
+/var/share/slurm/d/job402324/slurm_script: line 25: conda: command not found
+/var/share/slurm/d/job402324/slurm_script: line 26: conda: command not found

@@ -1,0 +1,91 @@
+2026-04-30T03:20:34 | lcro.generate            | INFO    | [start] model=mistral dataset=math model_path=mistralai/Mistral-7B-Instruct-v0.2 K=8 temperature=0.7 resume=True
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:04<00:09,  4.58s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:09<00:04,  4.60s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:12<00:00,  4.02s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:12<00:00,  4.18s/it]
+2026-04-30T03:21:30 | lcro.generate            | INFO    | [start] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math shard_idx=0 n_total=7496 n_already_done=0 n_remaining=7496 K=8 temperature=0.7 seed=1696880724
+Starting from v4.46, the `logits` model output will have the same type as the model (except at train time, where it will always be FP32)
+2026-04-30T03:38:51 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=50 total=7496 pct=0.7 eta_s=155103.0 throughput_prob_per_hr=172.8
+2026-04-30T03:56:35 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=100 total=7496 pct=1.3 eta_s=155685.0 throughput_prob_per_hr=171.0
+2026-04-30T04:14:05 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=150 total=7496 pct=2.0 eta_s=154521.0 throughput_prob_per_hr=171.1
+2026-04-30T04:31:16 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=200 total=7496 pct=2.7 eta_s=152707.0 throughput_prob_per_hr=172.0
+2026-04-30T04:48:52 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=250 total=7496 pct=3.3 eta_s=151926.0 throughput_prob_per_hr=171.7
+2026-04-30T05:06:08 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=300 total=7496 pct=4.0 eta_s=150602.0 throughput_prob_per_hr=172.0
+2026-04-30T05:23:19 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=350 total=7496 pct=4.7 eta_s=149225.0 throughput_prob_per_hr=172.4
+2026-04-30T05:40:04 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=400 total=7496 pct=5.3 eta_s=147492.0 throughput_prob_per_hr=173.2
+2026-04-30T05:57:09 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=450 total=7496 pct=6.0 eta_s=146226.0 throughput_prob_per_hr=173.5
+2026-04-30T06:14:15 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=500 total=7496 pct=6.7 eta_s=145035.0 throughput_prob_per_hr=173.7
+2026-04-30T06:31:40 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=550 total=7496 pct=7.3 eta_s=144106.0 throughput_prob_per_hr=173.5
+2026-04-30T06:48:09 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=600 total=7496 pct=8.0 eta_s=142513.0 throughput_prob_per_hr=174.2
+2026-04-30T07:05:04 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=650 total=7496 pct=8.7 eta_s=141282.0 throughput_prob_per_hr=174.4
+2026-04-30T07:21:48 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=700 total=7496 pct=9.3 eta_s=139976.0 throughput_prob_per_hr=174.8
+2026-04-30T07:38:33 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=750 total=7496 pct=10.0 eta_s=138731.0 throughput_prob_per_hr=175.1
+2026-04-30T07:55:05 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=800 total=7496 pct=10.7 eta_s=137393.0 throughput_prob_per_hr=175.4
+2026-04-30T08:12:06 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=850 total=7496 pct=11.3 eta_s=136329.0 throughput_prob_per_hr=175.5
+2026-04-30T08:28:47 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=900 total=7496 pct=12.0 eta_s=135125.0 throughput_prob_per_hr=175.7
+2026-04-30T08:45:42 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=950 total=7496 pct=12.7 eta_s=134034.0 throughput_prob_per_hr=175.8
+2026-04-30T09:02:40 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=1000 total=7496 pct=13.3 eta_s=132975.0 throughput_prob_per_hr=175.9
+2026-04-30T09:02:41 | lcro.generate            | INFO    | [shard_written] path=data/trajectories/mistral/math/shard_0000_gpu0.jsonl.gz n_records=1000 size_mb=2.03
+2026-04-30T09:19:38 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=1050 total=7496 pct=14.0 eta_s=131919.0 throughput_prob_per_hr=175.9
+2026-04-30T09:36:35 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=1100 total=7496 pct=14.7 eta_s=130857.0 throughput_prob_per_hr=176.0
+2026-04-30T09:53:04 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=1150 total=7496 pct=15.3 eta_s=129647.0 throughput_prob_per_hr=176.2
+2026-04-30T10:09:35 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=1200 total=7496 pct=16.0 eta_s=128463.0 throughput_prob_per_hr=176.4
+2026-04-30T10:26:45 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=1250 total=7496 pct=16.7 eta_s=127493.0 throughput_prob_per_hr=176.4
+2026-04-30T10:43:45 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=1300 total=7496 pct=17.3 eta_s=126470.0 throughput_prob_per_hr=176.4
+2026-04-30T11:00:33 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=1350 total=7496 pct=18.0 eta_s=125394.0 throughput_prob_per_hr=176.4
+2026-04-30T11:17:44 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=1400 total=7496 pct=18.7 eta_s=124421.0 throughput_prob_per_hr=176.4
+2026-04-30T11:34:57 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=1450 total=7496 pct=19.3 eta_s=123450.0 throughput_prob_per_hr=176.3
+2026-04-30T11:52:27 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=1500 total=7496 pct=20.0 eta_s=122547.0 throughput_prob_per_hr=176.1
+2026-04-30T12:09:37 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=1550 total=7496 pct=20.7 eta_s=121557.0 throughput_prob_per_hr=176.1
+2026-04-30T12:26:23 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=1600 total=7496 pct=21.3 eta_s=120476.0 throughput_prob_per_hr=176.2
+2026-04-30T12:43:10 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=1650 total=7496 pct=22.0 eta_s=119402.0 throughput_prob_per_hr=176.3
+2026-04-30T13:00:24 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=1700 total=7496 pct=22.7 eta_s=118423.0 throughput_prob_per_hr=176.2
+2026-04-30T13:16:54 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=1750 total=7496 pct=23.3 eta_s=117297.0 throughput_prob_per_hr=176.4
+2026-04-30T13:34:11 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=1800 total=7496 pct=24.0 eta_s=116328.0 throughput_prob_per_hr=176.3
+2026-04-30T13:51:12 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=1850 total=7496 pct=24.7 eta_s=115308.0 throughput_prob_per_hr=176.3
+2026-04-30T14:08:32 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=1900 total=7496 pct=25.3 eta_s=114342.0 throughput_prob_per_hr=176.2
+2026-04-30T14:26:06 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=1950 total=7496 pct=26.0 eta_s=113413.0 throughput_prob_per_hr=176.0
+2026-04-30T14:43:08 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=2000 total=7496 pct=26.7 eta_s=112390.0 throughput_prob_per_hr=176.0
+2026-04-30T14:43:09 | lcro.generate            | INFO    | [shard_written] path=data/trajectories/mistral/math/shard_0001_gpu0.jsonl.gz n_records=1000 size_mb=2.12
+2026-04-30T15:00:27 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=2050 total=7496 pct=27.3 eta_s=111409.0 throughput_prob_per_hr=176.0
+2026-04-30T15:18:00 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=2100 total=7496 pct=28.0 eta_s=110464.0 throughput_prob_per_hr=175.9
+2026-04-30T15:36:13 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=2150 total=7496 pct=28.7 eta_s=109614.0 throughput_prob_per_hr=175.6
+2026-04-30T15:54:28 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=2200 total=7496 pct=29.3 eta_s=108756.0 throughput_prob_per_hr=175.3
+2026-04-30T16:11:50 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=2250 total=7496 pct=30.0 eta_s=107765.0 throughput_prob_per_hr=175.2
+2026-04-30T16:29:26 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=2300 total=7496 pct=30.7 eta_s=106803.0 throughput_prob_per_hr=175.1
+2026-04-30T16:46:29 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=2350 total=7496 pct=31.4 eta_s=105766.0 throughput_prob_per_hr=175.2
+2026-04-30T17:03:43 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=2400 total=7496 pct=32.0 eta_s=104752.0 throughput_prob_per_hr=175.1
+2026-04-30T17:21:00 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=2450 total=7496 pct=32.7 eta_s=103743.0 throughput_prob_per_hr=175.1
+2026-04-30T17:38:22 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=2500 total=7496 pct=33.4 eta_s=102742.0 throughput_prob_per_hr=175.1
+2026-04-30T17:56:18 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=2550 total=7496 pct=34.0 eta_s=101806.0 throughput_prob_per_hr=174.9
+2026-04-30T18:14:05 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=2600 total=7496 pct=34.7 eta_s=100848.0 throughput_prob_per_hr=174.8
+2026-04-30T18:31:48 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=2650 total=7496 pct=35.4 eta_s=99879.0 throughput_prob_per_hr=174.7
+2026-04-30T18:49:53 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=2700 total=7496 pct=36.0 eta_s=98946.0 throughput_prob_per_hr=174.5
+2026-04-30T19:07:31 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=2750 total=7496 pct=36.7 eta_s=97960.0 throughput_prob_per_hr=174.4
+2026-04-30T19:25:25 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=2800 total=7496 pct=37.4 eta_s=96997.0 throughput_prob_per_hr=174.3
+2026-04-30T19:43:25 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=2850 total=7496 pct=38.0 eta_s=96042.0 throughput_prob_per_hr=174.1
+2026-04-30T20:01:15 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=2900 total=7496 pct=38.7 eta_s=95067.0 throughput_prob_per_hr=174.0
+2026-04-30T20:19:26 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=2950 total=7496 pct=39.4 eta_s=94119.0 throughput_prob_per_hr=173.9
+2026-04-30T20:37:38 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=3000 total=7496 pct=40.0 eta_s=93170.0 throughput_prob_per_hr=173.7
+2026-04-30T20:37:39 | lcro.generate            | INFO    | [shard_written] path=data/trajectories/mistral/math/shard_0002_gpu0.jsonl.gz n_records=1000 size_mb=2.52
+2026-04-30T20:55:46 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=3050 total=7496 pct=40.7 eta_s=92209.0 throughput_prob_per_hr=173.6
+2026-04-30T21:14:06 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=3100 total=7496 pct=41.4 eta_s=91261.0 throughput_prob_per_hr=173.4
+2026-04-30T21:32:34 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=3150 total=7496 pct=42.0 eta_s=90320.0 throughput_prob_per_hr=173.2
+2026-04-30T21:50:55 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=3200 total=7496 pct=42.7 eta_s=89364.0 throughput_prob_per_hr=173.1
+2026-04-30T22:08:57 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=3250 total=7496 pct=43.4 eta_s=88379.0 throughput_prob_per_hr=173.0
+2026-04-30T22:27:18 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=3300 total=7496 pct=44.0 eta_s=87415.0 throughput_prob_per_hr=172.8
+2026-04-30T22:45:25 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=3350 total=7496 pct=44.7 eta_s=86429.0 throughput_prob_per_hr=172.7
+2026-04-30T23:03:43 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=3400 total=7496 pct=45.4 eta_s=85453.0 throughput_prob_per_hr=172.6
+2026-04-30T23:21:55 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=3450 total=7496 pct=46.0 eta_s=84468.0 throughput_prob_per_hr=172.4
+2026-04-30T23:40:10 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=3500 total=7496 pct=46.7 eta_s=83482.0 throughput_prob_per_hr=172.3
+2026-04-30T23:58:18 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=3550 total=7496 pct=47.4 eta_s=82486.0 throughput_prob_per_hr=172.2
+2026-05-01T00:16:24 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=3600 total=7496 pct=48.0 eta_s=81485.0 throughput_prob_per_hr=172.1
+2026-05-01T00:34:32 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=3650 total=7496 pct=48.7 eta_s=80484.0 throughput_prob_per_hr=172.0
+2026-05-01T00:52:39 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=3700 total=7496 pct=49.4 eta_s=79479.0 throughput_prob_per_hr=171.9
+2026-05-01T01:10:47 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=3750 total=7496 pct=50.0 eta_s=78474.0 throughput_prob_per_hr=171.8
+2026-05-01T01:29:00 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=3800 total=7496 pct=50.7 eta_s=77470.0 throughput_prob_per_hr=171.8
+2026-05-01T01:47:14 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=3850 total=7496 pct=51.4 eta_s=76466.0 throughput_prob_per_hr=171.7
+2026-05-01T02:05:28 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=3900 total=7496 pct=52.0 eta_s=75459.0 throughput_prob_per_hr=171.6
+2026-05-01T02:23:54 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=3950 total=7496 pct=52.7 eta_s=74461.0 throughput_prob_per_hr=171.4
+2026-05-01T02:42:09 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=4000 total=7496 pct=53.4 eta_s=73450.0 throughput_prob_per_hr=171.3
+2026-05-01T02:42:10 | lcro.generate            | INFO    | [shard_written] path=data/trajectories/mistral/math/shard_0003_gpu0.jsonl.gz n_records=1000 size_mb=2.53
+2026-05-01T03:00:20 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=4050 total=7496 pct=54.0 eta_s=72434.0 throughput_prob_per_hr=171.3
+2026-05-01T03:18:43 | lcro.generate            | INFO    | [progress] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=math completed=4100 total=7496 pct=54.7 eta_s=71426.0 throughput_prob_per_hr=171.2
+slurmstepd: error: *** JOB 412041 ON rsgpu013 CANCELLED AT 2026-05-01T03:19:00 DUE TO TIME LIMIT ***

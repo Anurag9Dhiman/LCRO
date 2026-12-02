@@ -1,0 +1,59 @@
+2026-05-03T07:23:37 | lcro.score               | INFO    | [start] model=mistral dataset=bbh verifier_ckpt=checkpoints/verifier/best_model.pt beta_logic=0.5 lambda_u=0.3
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/tokenization_utils_base.py:1617: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be deprecated in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/convert_slow_tokenizer.py:558: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+2026-05-03T07:24:12 | lcro.score               | INFO    | [collection_start] trajectory_dir=data/trajectories/mistral/bbh
+2026-05-03T07:24:14 | lcro.score               | INFO    | [dedup] total_trajectories=36034 total_step_pairs=162821 unique_step_pairs=155610 dedup_pct=4.43
+2026-05-03T07:24:14 | lcro.score               | INFO    | [scoring_start] n_unique_pairs=155610 batch_size=64
+2026-05-03T07:24:21 | lcro.score               | INFO    | [batch_scored] pairs_done=64 total_pairs=155610 throughput_per_sec=8.8
+2026-05-03T07:24:48 | lcro.score               | INFO    | [batch_scored] pairs_done=3264 total_pairs=155610 throughput_per_sec=95.5
+2026-05-03T07:25:15 | lcro.score               | INFO    | [batch_scored] pairs_done=6464 total_pairs=155610 throughput_per_sec=105.5
+2026-05-03T07:25:42 | lcro.score               | INFO    | [batch_scored] pairs_done=9664 total_pairs=155610 throughput_per_sec=109.3
+2026-05-03T07:26:09 | lcro.score               | INFO    | [batch_scored] pairs_done=12864 total_pairs=155610 throughput_per_sec=111.4
+2026-05-03T07:26:36 | lcro.score               | INFO    | [batch_scored] pairs_done=16064 total_pairs=155610 throughput_per_sec=112.7
+2026-05-03T07:27:03 | lcro.score               | INFO    | [batch_scored] pairs_done=19264 total_pairs=155610 throughput_per_sec=113.6
+2026-05-03T07:27:30 | lcro.score               | INFO    | [batch_scored] pairs_done=22464 total_pairs=155610 throughput_per_sec=114.2
+2026-05-03T07:27:58 | lcro.score               | INFO    | [batch_scored] pairs_done=25664 total_pairs=155610 throughput_per_sec=114.6
+2026-05-03T07:28:25 | lcro.score               | INFO    | [batch_scored] pairs_done=28864 total_pairs=155610 throughput_per_sec=114.9
+2026-05-03T07:28:52 | lcro.score               | INFO    | [batch_scored] pairs_done=32064 total_pairs=155610 throughput_per_sec=115.2
+2026-05-03T07:29:19 | lcro.score               | INFO    | [batch_scored] pairs_done=35264 total_pairs=155610 throughput_per_sec=115.4
+2026-05-03T07:29:46 | lcro.score               | INFO    | [batch_scored] pairs_done=38464 total_pairs=155610 throughput_per_sec=115.6
+2026-05-03T07:30:14 | lcro.score               | INFO    | [batch_scored] pairs_done=41664 total_pairs=155610 throughput_per_sec=115.7
+2026-05-03T07:30:41 | lcro.score               | INFO    | [batch_scored] pairs_done=44864 total_pairs=155610 throughput_per_sec=115.8
+2026-05-03T07:31:08 | lcro.score               | INFO    | [batch_scored] pairs_done=48064 total_pairs=155610 throughput_per_sec=115.9
+2026-05-03T07:31:35 | lcro.score               | INFO    | [batch_scored] pairs_done=51264 total_pairs=155610 throughput_per_sec=116.0
+2026-05-03T07:32:03 | lcro.score               | INFO    | [batch_scored] pairs_done=54464 total_pairs=155610 throughput_per_sec=116.0
+2026-05-03T07:32:30 | lcro.score               | INFO    | [batch_scored] pairs_done=57664 total_pairs=155610 throughput_per_sec=116.0
+2026-05-03T07:32:58 | lcro.score               | INFO    | [batch_scored] pairs_done=60864 total_pairs=155610 throughput_per_sec=116.1
+2026-05-03T07:33:25 | lcro.score               | INFO    | [batch_scored] pairs_done=64064 total_pairs=155610 throughput_per_sec=116.1
+2026-05-03T07:33:53 | lcro.score               | INFO    | [batch_scored] pairs_done=67264 total_pairs=155610 throughput_per_sec=116.1
+2026-05-03T07:34:20 | lcro.score               | INFO    | [batch_scored] pairs_done=70464 total_pairs=155610 throughput_per_sec=116.2
+2026-05-03T07:34:47 | lcro.score               | INFO    | [batch_scored] pairs_done=73664 total_pairs=155610 throughput_per_sec=116.2
+2026-05-03T07:35:15 | lcro.score               | INFO    | [batch_scored] pairs_done=76864 total_pairs=155610 throughput_per_sec=116.2
+2026-05-03T07:35:42 | lcro.score               | INFO    | [batch_scored] pairs_done=80064 total_pairs=155610 throughput_per_sec=116.3
+2026-05-03T07:36:10 | lcro.score               | INFO    | [batch_scored] pairs_done=83264 total_pairs=155610 throughput_per_sec=116.3
+2026-05-03T07:36:37 | lcro.score               | INFO    | [batch_scored] pairs_done=86464 total_pairs=155610 throughput_per_sec=116.3
+2026-05-03T07:37:05 | lcro.score               | INFO    | [batch_scored] pairs_done=89664 total_pairs=155610 throughput_per_sec=116.2
+2026-05-03T07:37:33 | lcro.score               | INFO    | [batch_scored] pairs_done=92864 total_pairs=155610 throughput_per_sec=116.2
+2026-05-03T07:38:00 | lcro.score               | INFO    | [batch_scored] pairs_done=96064 total_pairs=155610 throughput_per_sec=116.2
+2026-05-03T07:38:28 | lcro.score               | INFO    | [batch_scored] pairs_done=99264 total_pairs=155610 throughput_per_sec=116.2
+2026-05-03T07:38:55 | lcro.score               | INFO    | [batch_scored] pairs_done=102464 total_pairs=155610 throughput_per_sec=116.3
+2026-05-03T07:39:22 | lcro.score               | INFO    | [batch_scored] pairs_done=105664 total_pairs=155610 throughput_per_sec=116.3
+2026-05-03T07:39:49 | lcro.score               | INFO    | [batch_scored] pairs_done=108864 total_pairs=155610 throughput_per_sec=116.3
+2026-05-03T07:40:17 | lcro.score               | INFO    | [batch_scored] pairs_done=112064 total_pairs=155610 throughput_per_sec=116.4
+2026-05-03T07:40:44 | lcro.score               | INFO    | [batch_scored] pairs_done=115264 total_pairs=155610 throughput_per_sec=116.4
+2026-05-03T07:41:11 | lcro.score               | INFO    | [batch_scored] pairs_done=118464 total_pairs=155610 throughput_per_sec=116.4
+2026-05-03T07:41:38 | lcro.score               | INFO    | [batch_scored] pairs_done=121664 total_pairs=155610 throughput_per_sec=116.4
+2026-05-03T07:42:06 | lcro.score               | INFO    | [batch_scored] pairs_done=124864 total_pairs=155610 throughput_per_sec=116.5
+2026-05-03T07:42:33 | lcro.score               | INFO    | [batch_scored] pairs_done=128064 total_pairs=155610 throughput_per_sec=116.5
+2026-05-03T07:43:00 | lcro.score               | INFO    | [batch_scored] pairs_done=131264 total_pairs=155610 throughput_per_sec=116.5
+2026-05-03T07:43:28 | lcro.score               | INFO    | [batch_scored] pairs_done=134464 total_pairs=155610 throughput_per_sec=116.5
+2026-05-03T07:43:56 | lcro.score               | INFO    | [batch_scored] pairs_done=137664 total_pairs=155610 throughput_per_sec=116.5
+2026-05-03T07:44:23 | lcro.score               | INFO    | [batch_scored] pairs_done=140864 total_pairs=155610 throughput_per_sec=116.4
+2026-05-03T07:44:51 | lcro.score               | INFO    | [batch_scored] pairs_done=144064 total_pairs=155610 throughput_per_sec=116.4
+2026-05-03T07:45:18 | lcro.score               | INFO    | [batch_scored] pairs_done=147264 total_pairs=155610 throughput_per_sec=116.4
+2026-05-03T07:45:46 | lcro.score               | INFO    | [batch_scored] pairs_done=150464 total_pairs=155610 throughput_per_sec=116.4
+2026-05-03T07:46:14 | lcro.score               | INFO    | [batch_scored] pairs_done=153664 total_pairs=155610 throughput_per_sec=116.4
+2026-05-03T07:46:34 | lcro.score               | INFO    | [stage_complete] output_path=data/scored/mistral/bbh/scored.jsonl.gz total_trajectories=36034 total_step_pairs=162821 unique_step_pairs=155610 dedup_pct=4.43 r_logic_mean=0.3125 r_logic_std=0.1802 r_logic_p25=0.2535 r_logic_p50=0.2907 r_logic_p75=0.3223
+2026-05-03T07:46:35 | lcro.score               | INFO    | [done] model=mistral dataset=bbh output_path=data/scored/mistral/bbh/scored.jsonl.gz

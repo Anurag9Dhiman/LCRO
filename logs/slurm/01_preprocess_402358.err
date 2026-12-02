@@ -1,0 +1,8 @@
+environment: line 17: /opt/ohpc/admin/lmod/lmod/libexec/lmod: No such file or directory
+environment: line 17: /opt/ohpc/admin/lmod/lmod/libexec/lmod: No such file or directory
+Traceback (most recent call last):
+  File "/home/ma25m004/lcro/scripts/run_preprocess.py", line 62, in <module>
+    main()
+  File "/home/ma25m004/lcro/scripts/run_preprocess.py", line 42, in main
+    logger = JSONLLogger(
+TypeError: JSONLLogger.__init__() got an unexpected keyword argument 'log_dir'

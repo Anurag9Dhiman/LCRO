@@ -1,0 +1,9 @@
+environment: line 17: /opt/ohpc/admin/lmod/lmod/libexec/lmod: No such file or directory
+environment: line 17: /opt/ohpc/admin/lmod/lmod/libexec/lmod: No such file or directory
+2026-04-23T08:35:10 | lcro.verifier_train      | INFO    | [start] config=configs/lcro_config.json data_dir=data/processed output_dir=checkpoints/verifier resume=False
+Traceback (most recent call last):
+  File "/home/ma25m004/lcro/scripts/run_train_verifier.py", line 83, in <module>
+    main()
+  File "/home/ma25m004/lcro/scripts/run_train_verifier.py", line 64, in main
+    train_verifier(
+TypeError: train_verifier() got an unexpected keyword argument 'data_dir'
