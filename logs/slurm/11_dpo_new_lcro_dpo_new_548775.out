@@ -1,0 +1,32 @@
+[SLURM] Job ID: 548775  Node: rsgpu017
+[SLURM] Model: llama3b  Dataset: math  Variant: vanilla_dpo
+[SLURM] Start: Fri Jul 24 21:25:18 IST 2026
+Fri Jul 24 21:25:22 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.54.14              Driver Version: 550.54.14      CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100 80GB PCIe          Off |   00000000:3B:00.0 Off |                    0 |
+| N/A   58C    P0             81W /  300W |       0MiB /  81920MiB |      2%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA A100 80GB PCIe          Off |   00000000:5E:00.0 Off |                    0 |
+| N/A   58C    P0             76W /  300W |       0MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+trainable params: 24,313,856 || all params: 3,237,063,680 || trainable%: 0.7511083625021551
+{'loss': 1.6826, 'grad_norm': 4.0, 'learning_rate': 2.5e-07, 'epoch': 1.11}
+{'train_runtime': 69.378, 'train_samples_per_second': 4.151, 'train_steps_per_second': 0.259, 'train_loss': 1.7054412629869249, 'epoch': 2.0}
+[dpo_training] Done. Model checkpoint → /scratch/ma25m004/lcro_new/checkpoints/dpo/vanilla_dpo/llama3b/math/
+[SLURM] DPO training done (vanilla_dpo/llama3b/math): Fri Jul 24 21:26:54 IST 2026

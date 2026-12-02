@@ -1,0 +1,84 @@
+[SLURM] Job ID: 548766  Node: rsgpu019
+[SLURM] Model: phi2  Dataset: gsm8k  Variant: lcro
+[SLURM] Start: Fri Jul 24 20:37:51 IST 2026
+Fri Jul 24 20:37:54 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.54.14              Driver Version: 550.54.14      CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100 80GB PCIe          Off |   00000000:3B:00.0 Off |                    0 |
+| N/A   56C    P0             80W /  300W |       0MiB /  81920MiB |      2%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA A100 80GB PCIe          Off |   00000000:5E:00.0 Off |                    0 |
+| N/A   61C    P0             94W /  300W |       0MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+trainable params: 7,864,320 || all params: 2,787,548,160 || trainable%: 0.2821231974697076
+{'loss': 13.185, 'grad_norm': 72.0, 'learning_rate': 9.433962264150943e-08, 'epoch': 0.04}
+{'loss': 12.7334, 'grad_norm': 37.25, 'learning_rate': 1.8867924528301886e-07, 'epoch': 0.08}
+{'loss': 13.354, 'grad_norm': 54.75, 'learning_rate': 2.830188679245283e-07, 'epoch': 0.11}
+{'loss': 12.6024, 'grad_norm': 42.25, 'learning_rate': 3.773584905660377e-07, 'epoch': 0.15}
+{'loss': 13.0108, 'grad_norm': 42.25, 'learning_rate': 4.7169811320754717e-07, 'epoch': 0.19}
+{'loss': 13.0898, 'grad_norm': 124.5, 'learning_rate': 4.997321195347154e-07, 'epoch': 0.23}
+{'loss': 13.1692, 'grad_norm': 36.75, 'learning_rate': 4.984214337613357e-07, 'epoch': 0.26}
+{'loss': 13.1289, 'grad_norm': 42.25, 'learning_rate': 4.960244642658585e-07, 'epoch': 0.3}
+{'loss': 12.2978, 'grad_norm': 32.5, 'learning_rate': 4.925516923860082e-07, 'epoch': 0.34}
+{'loss': 12.8182, 'grad_norm': 37.75, 'learning_rate': 4.880183036696122e-07, 'epoch': 0.38}
+{'loss': 12.6134, 'grad_norm': 45.75, 'learning_rate': 4.824441214720628e-07, 'epoch': 0.42}
+{'loss': 13.7127, 'grad_norm': 38.5, 'learning_rate': 4.758535202738287e-07, 'epoch': 0.45}
+{'loss': 13.0881, 'grad_norm': 59.75, 'learning_rate': 4.6827531909705327e-07, 'epoch': 0.49}
+{'loss': 12.8436, 'grad_norm': 44.5, 'learning_rate': 4.597426554873036e-07, 'epoch': 0.53}
+{'loss': 13.6313, 'grad_norm': 32.0, 'learning_rate': 4.502928406115152e-07, 'epoch': 0.57}
+{'loss': 12.2619, 'grad_norm': 49.0, 'learning_rate': 4.3996719610575215e-07, 'epoch': 0.61}
+{'loss': 13.3469, 'grad_norm': 34.75, 'learning_rate': 4.2881087338620634e-07, 'epoch': 0.64}
+{'loss': 13.6963, 'grad_norm': 44.0, 'learning_rate': 4.168726562135431e-07, 'epoch': 0.68}
+{'loss': 12.885, 'grad_norm': 44.5, 'learning_rate': 4.042047473739277e-07, 'epoch': 0.72}
+{'loss': 12.8872, 'grad_norm': 53.5, 'learning_rate': 3.908625404095242e-07, 'epoch': 0.76}
+{'loss': 12.9738, 'grad_norm': 39.25, 'learning_rate': 3.769043773966292e-07, 'epoch': 0.79}
+{'loss': 12.6318, 'grad_norm': 58.25, 'learning_rate': 3.623912938306176e-07, 'epoch': 0.83}
+{'loss': 12.1846, 'grad_norm': 44.75, 'learning_rate': 3.4738675173325007e-07, 'epoch': 0.87}
+{'loss': 12.9196, 'grad_norm': 40.25, 'learning_rate': 3.3195636214939935e-07, 'epoch': 0.91}
+{'loss': 12.3783, 'grad_norm': 54.75, 'learning_rate': 3.161675982466454e-07, 'epoch': 0.95}
+{'loss': 12.8972, 'grad_norm': 43.5, 'learning_rate': 3.000895002722803e-07, 'epoch': 0.98}
+{'loss': 13.0775, 'grad_norm': 51.25, 'learning_rate': 2.8379237365787425e-07, 'epoch': 1.02}
+{'loss': 13.4798, 'grad_norm': 44.0, 'learning_rate': 2.67347481591511e-07, 'epoch': 1.06}
+{'loss': 12.4259, 'grad_norm': 37.75, 'learning_rate': 2.508267334019988e-07, 'epoch': 1.1}
+{'loss': 12.7626, 'grad_norm': 38.75, 'learning_rate': 2.3430237011767164e-07, 'epoch': 1.13}
+{'loss': 12.7384, 'grad_norm': 34.0, 'learning_rate': 2.1784664857475352e-07, 'epoch': 1.17}
+{'loss': 12.8671, 'grad_norm': 43.75, 'learning_rate': 2.0153152545659796e-07, 'epoch': 1.21}
+{'loss': 13.0353, 'grad_norm': 103.0, 'learning_rate': 1.854283426454209e-07, 'epoch': 1.25}
+{'loss': 12.9254, 'grad_norm': 74.5, 'learning_rate': 1.6960751526240118e-07, 'epoch': 1.29}
+{'loss': 13.7608, 'grad_norm': 64.5, 'learning_rate': 1.541382237602721e-07, 'epoch': 1.32}
+{'loss': 12.751, 'grad_norm': 33.25, 'learning_rate': 1.3908811141480406e-07, 'epoch': 1.36}
+{'loss': 12.7336, 'grad_norm': 62.5, 'learning_rate': 1.245229885379699e-07, 'epoch': 1.4}
+{'loss': 13.0023, 'grad_norm': 35.5, 'learning_rate': 1.10506544706196e-07, 'epoch': 1.44}
+{'loss': 12.6803, 'grad_norm': 38.5, 'learning_rate': 9.710007026204894e-08, 'epoch': 1.48}
+{'loss': 12.0135, 'grad_norm': 38.75, 'learning_rate': 8.436218830716258e-08, 'epoch': 1.51}
+{'loss': 13.5847, 'grad_norm': 36.5, 'learning_rate': 7.234859835833021e-08, 'epoch': 1.55}
+{'loss': 12.4186, 'grad_norm': 39.75, 'learning_rate': 6.111183278768955e-08, 'epoch': 1.59}
+{'loss': 13.5109, 'grad_norm': 36.25, 'learning_rate': 5.070102711202606e-08, 'epoch': 1.63}
+{'loss': 13.2944, 'grad_norm': 69.5, 'learning_rate': 4.116170513565942e-08, 'epoch': 1.66}
+{'loss': 12.3182, 'grad_norm': 37.0, 'learning_rate': 3.2535579886430715e-08, 'epoch': 1.7}
+{'loss': 12.9736, 'grad_norm': 37.5, 'learning_rate': 2.486037121524448e-08, 'epoch': 1.74}
+{'loss': 13.0959, 'grad_norm': 35.75, 'learning_rate': 1.816964085675865e-08, 'epoch': 1.78}
+{'loss': 13.1835, 'grad_norm': 50.5, 'learning_rate': 1.2492645672457836e-08, 'epoch': 1.82}
+{'loss': 13.2899, 'grad_norm': 40.0, 'learning_rate': 7.85420971784223e-09, 'epoch': 1.85}
+{'loss': 12.992, 'grad_norm': 45.5, 'learning_rate': 4.274615693149075e-09, 'epoch': 1.89}
+{'eval_loss': 0.7010685205459595, 'eval_runtime': 92.1791, 'eval_samples_per_second': 4.849, 'eval_steps_per_second': 4.849, 'eval_rewards/chosen': 0.004766981117427349, 'eval_rewards/rejected': 0.01275615394115448, 'eval_rewards/accuracies': 0.4854586124420166, 'eval_rewards/margins': -0.007989171892404556, 'eval_logps/rejected': -116.32347869873047, 'eval_logps/chosen': -100.7660903930664, 'eval_logits/rejected': 0.7545400261878967, 'eval_logits/chosen': 0.660771369934082, 'epoch': 1.89}
+{'loss': 12.6927, 'grad_norm': 48.75, 'learning_rate': 1.769516252265235e-09, 'epoch': 1.93}
+{'loss': 13.0134, 'grad_norm': 48.5, 'learning_rate': 3.498655576543441e-10, 'epoch': 1.97}
+{'train_runtime': 1792.79, 'train_samples_per_second': 4.719, 'train_steps_per_second': 0.295, 'train_loss': 12.937939051425818, 'epoch': 2.0}
+[dpo_training] Done. Model checkpoint → /scratch/ma25m004/lcro_new/checkpoints/dpo/lcro/phi2/gsm8k/
+[SLURM] DPO training done (lcro/phi2/gsm8k): Fri Jul 24 21:09:20 IST 2026

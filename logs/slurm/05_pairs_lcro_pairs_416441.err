@@ -1,0 +1,4 @@
+2026-05-03T17:37:43 | lcro.pair_build          | INFO    | [start] model=qwen dataset=gsm8k strategy=margin
+2026-05-03T17:37:46 | lcro.pair_build          | INFO    | [dataset_summary] n_problems=4473 n_pairs_total=25041 n_hard_pairs=0 hard_pair_pct=0.0 margin_mean=0.0888 margin_p50=0.0801 margin_p25=0.0632 margin_p75=0.1043
+2026-05-03T17:37:49 | lcro.pair_build          | INFO    | [stage_complete] total_pairs_train=22585 total_pairs_val=2456 hard_pairs_total=0 train_path=data/pairs/qwen/gsm8k/pairs_train.jsonl.gz val_path=data/pairs/qwen/gsm8k/pairs_val.jsonl.gz
+2026-05-03T17:37:49 | lcro.pair_build          | INFO    | [done] model=qwen dataset=gsm8k train_path=data/pairs/qwen/gsm8k/pairs_train.jsonl.gz val_path=data/pairs/qwen/gsm8k/pairs_val.jsonl.gz

@@ -1,0 +1,99 @@
+2026-06-02T16:29:44 | lcro.dpo_train           | INFO    | [start] model=qwen dataset=gsm8k model_path=Qwen/Qwen2-7B-Instruct lambda_c=0.0 lambda_u=0.1 beta_dpo=0.1 lr=5e-05 epochs=1 resume=False
+2026-06-02T16:29:47 | lcro.dpo_train           | INFO    | [prompt_lookup_built] n_problems=7473
+2026-06-02T16:29:47 | lcro.dpo_train           | INFO    | [pairs_loaded] n_train=6746 n_val=764
+2026-06-02T16:29:47 | lcro.dpo_train           | INFO    | [ref_cache_loaded] n_cached_pairs=6566
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.99s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.94s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.90s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.83s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.87s/it]
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/training_args.py:1545: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+Map:   0%|          | 0/6746 [00:00<?, ? examples/s]Map:   1%|          | 45/6746 [00:00<00:15, 443.40 examples/s]Map:   1%|▏         | 94/6746 [00:00<00:14, 466.57 examples/s]Map:   2%|▏         | 145/6746 [00:00<00:13, 483.72 examples/s]Map:   3%|▎         | 196/6746 [00:00<00:13, 488.39 examples/s]Map:   4%|▎         | 248/6746 [00:00<00:13, 496.47 examples/s]Map:   4%|▍         | 301/6746 [00:00<00:12, 504.38 examples/s]Map:   5%|▌         | 354/6746 [00:00<00:12, 508.90 examples/s]Map:   6%|▌         | 410/6746 [00:00<00:12, 519.48 examples/s]Map:   7%|▋         | 465/6746 [00:00<00:11, 524.67 examples/s]Map:   8%|▊         | 544/6746 [00:01<00:11, 521.25 examples/s]Map:   9%|▉         | 619/6746 [00:01<00:12, 507.98 examples/s]Map:  10%|▉         | 674/6746 [00:01<00:11, 516.43 examples/s]Map:  11%|█         | 728/6746 [00:01<00:11, 520.18 examples/s]Map:  12%|█▏        | 802/6746 [00:01<00:11, 506.00 examples/s]Map:  13%|█▎        | 879/6746 [00:01<00:11, 504.91 examples/s]Map:  14%|█▍        | 931/6746 [00:01<00:11, 508.06 examples/s]Map:  15%|█▍        | 984/6746 [00:01<00:11, 510.54 examples/s]Map:  15%|█▌        | 1045/6746 [00:02<00:18, 303.32 examples/s]Map:  16%|█▌        | 1095/6746 [00:02<00:16, 336.92 examples/s]Map:  17%|█▋        | 1144/6746 [00:02<00:15, 366.02 examples/s]Map:  18%|█▊        | 1192/6746 [00:02<00:14, 388.92 examples/s]Map:  18%|█▊        | 1244/6746 [00:02<00:13, 417.98 examples/s]Map:  19%|█▉        | 1291/6746 [00:02<00:12, 427.24 examples/s]Map:  20%|█▉        | 1340/6746 [00:02<00:12, 440.24 examples/s]Map:  21%|██        | 1390/6746 [00:03<00:11, 455.32 examples/s]Map:  21%|██▏       | 1441/6746 [00:03<00:11, 465.78 examples/s]Map:  22%|██▏       | 1493/6746 [00:03<00:10, 478.75 examples/s]Map:  23%|██▎       | 1567/6746 [00:03<00:10, 480.84 examples/s]Map:  24%|██▍       | 1619/6746 [00:03<00:10, 488.83 examples/s]Map:  25%|██▍       | 1669/6746 [00:03<00:10, 488.89 examples/s]Map:  26%|██▌       | 1727/6746 [00:03<00:09, 511.25 examples/s]Map:  27%|██▋       | 1805/6746 [00:03<00:09, 509.99 examples/s]Map:  28%|██▊       | 1858/6746 [00:03<00:09, 512.77 examples/s]Map:  28%|██▊       | 1911/6746 [00:04<00:09, 515.02 examples/s]Map:  29%|██▉       | 1963/6746 [00:04<00:09, 514.01 examples/s]Map:  30%|███       | 2025/6746 [00:04<00:15, 304.49 examples/s]Map:  31%|███       | 2075/6746 [00:04<00:13, 340.17 examples/s]Map:  32%|███▏      | 2129/6746 [00:04<00:12, 381.14 examples/s]Map:  32%|███▏      | 2177/6746 [00:04<00:11, 402.23 examples/s]Map:  33%|███▎      | 2228/6746 [00:04<00:10, 427.73 examples/s]Map:  34%|███▍      | 2281/6746 [00:05<00:09, 451.03 examples/s]Map:  35%|███▍      | 2336/6746 [00:05<00:09, 472.80 examples/s]Map:  35%|███▌      | 2389/6746 [00:05<00:08, 486.85 examples/s]Map:  36%|███▌      | 2444/6746 [00:05<00:08, 503.52 examples/s]Map:  37%|███▋      | 2499/6746 [00:05<00:08, 512.24 examples/s]Map:  38%|███▊      | 2570/6746 [00:05<00:08, 495.86 examples/s]Map:  39%|███▉      | 2622/6746 [00:05<00:08, 498.61 examples/s]Map:  40%|███▉      | 2692/6746 [00:05<00:08, 486.10 examples/s]Map:  41%|████      | 2743/6746 [00:05<00:08, 490.15 examples/s]Map:  41%|████▏     | 2793/6746 [00:06<00:08, 489.27 examples/s]Map:  42%|████▏     | 2846/6746 [00:06<00:07, 496.12 examples/s]Map:  43%|████▎     | 2898/6746 [00:06<00:07, 501.68 examples/s]Map:  44%|████▎     | 2949/6746 [00:06<00:07, 500.32 examples/s]Map:  44%|████▍     | 3000/6746 [00:06<00:12, 297.87 examples/s]Map:  45%|████▌     | 3049/6746 [00:06<00:11, 333.71 examples/s]Map:  46%|████▌     | 3105/6746 [00:06<00:09, 380.62 examples/s]Map:  47%|████▋     | 3159/6746 [00:07<00:08, 416.35 examples/s]Map:  48%|████▊     | 3213/6746 [00:07<00:07, 446.26 examples/s]Map:  48%|████▊     | 3264/6746 [00:07<00:07, 460.62 examples/s]Map:  49%|████▉     | 3339/6746 [00:07<00:07, 471.58 examples/s]Map:  50%|█████     | 3394/6746 [00:07<00:06, 488.39 examples/s]Map:  51%|█████     | 3445/6746 [00:07<00:06, 490.74 examples/s]Map:  52%|█████▏    | 3498/6746 [00:07<00:06, 498.16 examples/s]Map:  53%|█████▎    | 3549/6746 [00:07<00:06, 497.27 examples/s]Map:  54%|█████▎    | 3625/6746 [00:07<00:06, 498.64 examples/s]Map:  55%|█████▍    | 3677/6746 [00:08<00:06, 502.66 examples/s]Map:  56%|█████▌    | 3750/6746 [00:08<00:06, 490.89 examples/s]Map:  57%|█████▋    | 3825/6746 [00:08<00:05, 488.63 examples/s]Map:  57%|█████▋    | 3876/6746 [00:08<00:05, 489.97 examples/s]Map:  58%|█████▊    | 3928/6746 [00:08<00:05, 496.77 examples/s]Map:  59%|█████▉    | 3980/6746 [00:08<00:05, 500.48 examples/s]Map:  60%|██████    | 4052/6746 [00:09<00:08, 303.05 examples/s]Map:  61%|██████    | 4104/6746 [00:09<00:07, 339.18 examples/s]Map:  62%|██████▏   | 4155/6746 [00:09<00:06, 371.32 examples/s]Map:  62%|██████▏   | 4204/6746 [00:09<00:06, 396.72 examples/s]Map:  63%|██████▎   | 4253/6746 [00:09<00:06, 415.43 examples/s]Map:  64%|██████▍   | 4305/6746 [00:09<00:05, 438.63 examples/s]Map:  65%|██████▍   | 4354/6746 [00:09<00:05, 449.00 examples/s]Map:  65%|██████▌   | 4406/6746 [00:09<00:05, 465.89 examples/s]Map:  66%|██████▌   | 4456/6746 [00:09<00:04, 473.00 examples/s]Map:  67%|██████▋   | 4508/6746 [00:10<00:06, 320.39 examples/s]Map:  68%|██████▊   | 4560/6746 [00:10<00:06, 360.58 examples/s]Map:  68%|██████▊   | 4610/6746 [00:10<00:05, 389.79 examples/s]Map:  69%|██████▉   | 4657/6746 [00:10<00:05, 407.22 examples/s]Map:  70%|██████▉   | 4708/6746 [00:10<00:04, 431.75 examples/s]Map:  71%|███████   | 4760/6746 [00:10<00:04, 450.73 examples/s]Map:  71%|███████▏  | 4813/6746 [00:10<00:04, 467.24 examples/s]Map:  72%|███████▏  | 4864/6746 [00:10<00:03, 475.48 examples/s]Map:  73%|███████▎  | 4914/6746 [00:10<00:03, 481.00 examples/s]Map:  74%|███████▎  | 4966/6746 [00:11<00:03, 487.85 examples/s]Map:  75%|███████▍  | 5027/6746 [00:11<00:05, 296.64 examples/s]Map:  75%|███████▌  | 5080/6746 [00:11<00:04, 339.31 examples/s]Map:  76%|███████▌  | 5134/6746 [00:11<00:04, 380.27 examples/s]Map:  77%|███████▋  | 5182/6746 [00:11<00:03, 401.25 examples/s]Map:  78%|███████▊  | 5249/6746 [00:11<00:03, 414.85 examples/s]Map:  78%|███████▊  | 5295/6746 [00:12<00:03, 423.17 examples/s]Map:  80%|███████▉  | 5365/6746 [00:12<00:03, 433.45 examples/s]Map:  80%|████████  | 5417/6746 [00:12<00:02, 451.84 examples/s]Map:  81%|████████  | 5470/6746 [00:12<00:02, 467.78 examples/s]Map:  82%|████████▏ | 5523/6746 [00:12<00:02, 481.86 examples/s]Map:  83%|████████▎ | 5593/6746 [00:12<00:02, 470.99 examples/s]Map:  84%|████████▎ | 5644/6746 [00:12<00:02, 479.70 examples/s]Map:  84%|████████▍ | 5694/6746 [00:12<00:02, 482.73 examples/s]Map:  85%|████████▌ | 5746/6746 [00:12<00:02, 491.22 examples/s]Map:  86%|████████▌ | 5797/6746 [00:13<00:01, 492.48 examples/s]Map:  87%|████████▋ | 5850/6746 [00:13<00:01, 497.89 examples/s]Map:  88%|████████▊ | 5924/6746 [00:13<00:01, 492.09 examples/s]Map:  89%|████████▉ | 5997/6746 [00:13<00:01, 487.55 examples/s]Map:  90%|████████▉ | 6048/6746 [00:13<00:02, 301.72 examples/s]Map:  90%|█████████ | 6096/6746 [00:13<00:01, 333.36 examples/s]Map:  91%|█████████ | 6147/6746 [00:14<00:01, 367.99 examples/s]Map:  92%|█████████▏| 6193/6746 [00:14<00:01, 385.98 examples/s]Map:  93%|█████████▎| 6243/6746 [00:14<00:01, 409.11 examples/s]Map:  93%|█████████▎| 6296/6746 [00:14<00:01, 438.34 examples/s]Map:  94%|█████████▍| 6346/6746 [00:14<00:00, 452.82 examples/s]Map:  95%|█████████▌| 6417/6746 [00:14<00:00, 455.90 examples/s]Map:  96%|█████████▌| 6465/6746 [00:14<00:00, 460.67 examples/s]Map:  97%|█████████▋| 6513/6746 [00:14<00:00, 465.38 examples/s]Map:  98%|█████████▊| 6584/6746 [00:14<00:00, 465.52 examples/s]Map:  98%|█████████▊| 6633/6746 [00:15<00:00, 470.68 examples/s]Map:  99%|█████████▉| 6686/6746 [00:15<00:00, 483.28 examples/s]Map: 100%|█████████▉| 6736/6746 [00:15<00:00, 483.97 examples/s]Map: 100%|██████████| 6746/6746 [00:15<00:00, 436.73 examples/s]
+Map:   0%|          | 0/764 [00:00<?, ? examples/s]Map:   6%|▌         | 45/764 [00:00<00:01, 441.48 examples/s]Map:  12%|█▏        | 93/764 [00:00<00:01, 457.29 examples/s]Map:  21%|██        | 161/764 [00:00<00:01, 451.09 examples/s]Map:  27%|██▋       | 210/764 [00:00<00:01, 461.30 examples/s]Map:  34%|███▍      | 258/764 [00:00<00:01, 462.45 examples/s]Map:  41%|████      | 310/764 [00:00<00:00, 475.55 examples/s]Map:  47%|████▋     | 358/764 [00:00<00:00, 475.05 examples/s]Map:  53%|█████▎    | 408/764 [00:00<00:00, 479.71 examples/s]Map:  63%|██████▎   | 480/764 [00:01<00:00, 476.85 examples/s]Map:  72%|███████▏  | 547/764 [00:01<00:00, 462.42 examples/s]Map:  78%|███████▊  | 595/764 [00:01<00:00, 462.31 examples/s]Map:  84%|████████▍ | 643/764 [00:01<00:00, 466.29 examples/s]Map:  91%|█████████ | 695/764 [00:01<00:00, 478.16 examples/s]Map:  98%|█████████▊| 745/764 [00:01<00:00, 478.86 examples/s]Map: 100%|██████████| 764/764 [00:01<00:00, 419.09 examples/s]
+Detected kernel version 4.18.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+2026-06-02T16:30:14 | lcro.dpo_train           | INFO    | [train_start] model=qwen dataset=gsm8k n_train=6746 n_val=764 lambda_c=0.0 lambda_u=0.1
+  0%|          | 0/842 [00:00<?, ?it/s]Starting from v4.46, the `logits` model output will have the same type as the model (except at train time, where it will always be FP32)
+2026-06-02T16:30:15 | lcro.dpo_train           | INFO    | [step] step=0 epoch_frac=0.0 loss_total=8.142676 base_dpo_margin=-4.623236 logic_margin=-0.002767 uncertainty_diff=0.021255 chosen_reward=7.325464 rejected_reward=11.9487 reward_margin=-4.623236 gpu0_mem_gb=8.64
+Could not estimate the number of tokens of the input, floating-point operations will not be computed
+2026-06-02T16:30:16 | lcro.dpo_train           | INFO    | [step] step=0 epoch_frac=0.0 loss_total=5.790378 base_dpo_margin=2.149791 logic_margin=0.016683 uncertainty_diff=-0.013449 chosen_reward=9.851169 rejected_reward=7.701378 reward_margin=2.149791 gpu0_mem_gb=8.82
+2026-06-02T16:30:16 | lcro.dpo_train           | INFO    | [step] step=0 epoch_frac=0.0 loss_total=9.316158 base_dpo_margin=-0.241037 logic_margin=0.191158 uncertainty_diff=-0.042258 chosen_reward=8.350931 rejected_reward=8.591968 reward_margin=-0.241037 gpu0_mem_gb=8.66
+2026-06-02T16:30:17 | lcro.dpo_train           | INFO    | [step] step=0 epoch_frac=0.0 loss_total=5.568057 base_dpo_margin=-0.009369 logic_margin=0.140039 uncertainty_diff=-0.031752 chosen_reward=12.821778 rejected_reward=12.831147 reward_margin=-0.009369 gpu0_mem_gb=8.72
+2026-06-02T16:30:18 | lcro.dpo_train           | INFO    | [step] step=0 epoch_frac=0.0 loss_total=6.139858 base_dpo_margin=-2.029623 logic_margin=0.006835 uncertainty_diff=-0.009909 chosen_reward=10.512679 rejected_reward=12.542302 reward_margin=-2.029623 gpu0_mem_gb=8.21
+2026-06-02T16:30:18 | lcro.dpo_train           | INFO    | [step] step=0 epoch_frac=0.0 loss_total=7.303144 base_dpo_margin=-0.141484 logic_margin=0.044092 uncertainty_diff=-0.016081 chosen_reward=10.200079 rejected_reward=10.341562 reward_margin=-0.141484 gpu0_mem_gb=8.67
+2026-06-02T16:30:19 | lcro.dpo_train           | INFO    | [step] step=0 epoch_frac=0.0 loss_total=7.603406 base_dpo_margin=-1.319701 logic_margin=0.076921 uncertainty_diff=-0.025709 chosen_reward=11.832075 rejected_reward=13.151775 reward_margin=-1.319701 gpu0_mem_gb=8.74
+2026-06-02T16:30:20 | lcro.dpo_train           | INFO    | [step] step=0 epoch_frac=0.0 loss_total=5.053014 base_dpo_margin=0.88456 logic_margin=0.145905 uncertainty_diff=-0.04164 chosen_reward=9.714617 rejected_reward=8.830057 reward_margin=0.88456 gpu0_mem_gb=8.72
+  0%|          | 1/842 [00:05<1:23:22,  5.95s/it]2026-06-02T16:30:20 | lcro.dpo_train           | INFO    | [step] step=1 epoch_frac=0.0024 loss_total=3.961832 base_dpo_margin=1.213743 logic_margin=0.021614 uncertainty_diff=0.003596 chosen_reward=9.295057 rejected_reward=8.081314 reward_margin=1.213743 gpu0_mem_gb=8.61
+2026-06-02T16:30:21 | lcro.dpo_train           | INFO    | [step] step=1 epoch_frac=0.0024 loss_total=8.354868 base_dpo_margin=-1.309978 logic_margin=0.007161 uncertainty_diff=-0.007989 chosen_reward=9.272469 rejected_reward=10.582446 reward_margin=-1.309978 gpu0_mem_gb=8.94
+Traceback (most recent call last):
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/random.py", line 171, in fork_rng
+    yield
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/utils/checkpoint.py", line 302, in backward
+    outputs = ctx.run_function(*detached_inputs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/accelerate/hooks.py", line 166, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/models/qwen2/modeling_qwen2.py", line 717, in forward
+    hidden_states = self.mlp(hidden_states)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/accelerate/hooks.py", line 166, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/models/qwen2/modeling_qwen2.py", line 276, in forward
+    return self.down_proj(self.act_fn(self.gate_proj(hidden_state)) * self.up_proj(hidden_state))
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/peft/tuners/lora/layer.py", line 509, in forward
+    result = result + lora_B(lora_A(dropout(x))) * scaling
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/nn/modules/linear.py", line 116, in forward
+    return F.linear(input, self.weight, self.bias)
+RuntimeError: CUDA error: CUBLAS_STATUS_INTERNAL_ERROR when calling `cublasGemmEx( handle, opa, opb, m, n, k, &falpha, a, CUDA_R_16BF, lda, b, CUDA_R_16BF, ldb, &fbeta, c, CUDA_R_16BF, ldc, CUDA_R_32F, CUBLAS_GEMM_DEFAULT_TENSOR_OP)`
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ma25m004/lcro/scripts/run_dpo_training.py", line 145, in <module>
+    main()
+  File "/home/ma25m004/lcro/scripts/run_dpo_training.py", line 121, in main
+    run_lcro_training(
+  File "/home/ma25m004/lcro/src/dpo/lcro_trainer.py", line 436, in run_lcro_training
+    trainer.train()
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/trainer.py", line 2052, in train
+    return inner_training_loop(
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/trainer.py", line 2388, in _inner_training_loop
+    tr_loss_step = self.training_step(model, inputs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/trainer.py", line 3518, in training_step
+    self.accelerator.backward(loss, **kwargs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/accelerate/accelerator.py", line 2013, in backward
+    loss.backward(**kwargs)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/_tensor.py", line 522, in backward
+    torch.autograd.backward(
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/autograd/__init__.py", line 266, in backward
+    Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/autograd/function.py", line 289, in apply
+    return user_fn(self, *args)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/utils/checkpoint.py", line 288, in backward
+    with torch.random.fork_rng(
+  File "/home/ma25m004/lcro_env/lib/python3.10/contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/random.py", line 175, in fork_rng
+    device_mod.set_rng_state(device_rng_state, device)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/cuda/random.py", line 74, in set_rng_state
+    _lazy_call(cb)
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/cuda/__init__.py", line 232, in _lazy_call
+    callable()
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/torch/cuda/random.py", line 72, in cb
+    default_generator.set_state(new_state_copy)
+RuntimeError: CUDA error: uncorrectable ECC error encountered
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1.
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+  0%|          | 1/842 [00:07<1:51:52,  7.98s/it]

@@ -1,0 +1,68 @@
+[SLURM] Job ID: 449712  Node: rsgpu029
+[SLURM] Model: mistral  Dataset: bbh  Variant: vanilla_dpo
+[SLURM] Start: Tue Jun  2 10:09:28 IST 2026
+Tue Jun  2 10:09:31 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.54.14              Driver Version: 550.54.14      CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100 80GB PCIe          Off |   00000000:3B:00.0 Off |                  Off |
+| N/A   42C    P0             69W /  300W |       0MiB /  81920MiB |      2%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA A100 80GB PCIe          Off |   00000000:5E:00.0 Off |                  Off |
+| N/A   37C    P0             71W /  300W |       0MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+trainable params: 41,943,040 || all params: 7,283,675,136 || trainable%: 0.5758499550960753
+{'loss': 1.9313, 'grad_norm': 27.0, 'learning_rate': 1.3157894736842104e-07, 'epoch': 0.05}
+{'loss': 2.0664, 'grad_norm': 46.25, 'learning_rate': 2.631578947368421e-07, 'epoch': 0.11}
+{'loss': 1.7925, 'grad_norm': 21.125, 'learning_rate': 3.9473684210526315e-07, 'epoch': 0.16}
+{'loss': 1.796, 'grad_norm': 26.875, 'learning_rate': 4.999562902281866e-07, 'epoch': 0.21}
+{'loss': 2.0566, 'grad_norm': 25.75, 'learning_rate': 4.984280524733107e-07, 'epoch': 0.27}
+{'loss': 2.1556, 'grad_norm': 22.25, 'learning_rate': 4.947295864744121e-07, 'epoch': 0.32}
+{'loss': 2.182, 'grad_norm': 25.0, 'learning_rate': 4.888932014465352e-07, 'epoch': 0.37}
+{'loss': 2.1021, 'grad_norm': 22.125, 'learning_rate': 4.809698831278217e-07, 'epoch': 0.43}
+{'loss': 2.1194, 'grad_norm': 21.5, 'learning_rate': 4.710288483761524e-07, 'epoch': 0.48}
+{'loss': 2.1242, 'grad_norm': 27.0, 'learning_rate': 4.591569405016049e-07, 'epoch': 0.53}
+{'loss': 2.1238, 'grad_norm': 25.75, 'learning_rate': 4.4545787061700746e-07, 'epoch': 0.59}
+{'loss': 1.9974, 'grad_norm': 25.125, 'learning_rate': 4.3005131163403164e-07, 'epoch': 0.64}
+{'loss': 1.7782, 'grad_norm': 18.625, 'learning_rate': 4.130718528195303e-07, 'epoch': 0.69}
+{'loss': 2.0719, 'grad_norm': 25.625, 'learning_rate': 3.946678240449515e-07, 'epoch': 0.75}
+{'loss': 1.8955, 'grad_norm': 21.25, 'learning_rate': 3.75e-07, 'epoch': 0.8}
+{'loss': 2.1826, 'grad_norm': 21.875, 'learning_rate': 3.5424019569033206e-07, 'epoch': 0.85}
+{'loss': 1.7624, 'grad_norm': 24.875, 'learning_rate': 3.325697654887918e-07, 'epoch': 0.91}
+{'loss': 1.748, 'grad_norm': 23.625, 'learning_rate': 3.1017801885224326e-07, 'epoch': 0.96}
+{'loss': 1.8712, 'grad_norm': 23.25, 'learning_rate': 2.872605665440436e-07, 'epoch': 1.01}
+{'loss': 1.832, 'grad_norm': 27.25, 'learning_rate': 2.640176118092979e-07, 'epoch': 1.07}
+{'loss': 1.7777, 'grad_norm': 24.875, 'learning_rate': 2.406522014309186e-07, 'epoch': 1.12}
+{'loss': 1.9571, 'grad_norm': 19.5, 'learning_rate': 2.1736845194498716e-07, 'epoch': 1.17}
+{'loss': 2.3822, 'grad_norm': 27.0, 'learning_rate': 1.9436976651092142e-07, 'epoch': 1.23}
+{'loss': 2.1135, 'grad_norm': 18.0, 'learning_rate': 1.718570580135889e-07, 'epoch': 1.28}
+{'loss': 1.9882, 'grad_norm': 19.25, 'learning_rate': 1.500269939200648e-07, 'epoch': 1.33}
+{'loss': 1.993, 'grad_norm': 23.25, 'learning_rate': 1.2907027822369005e-07, 'epoch': 1.38}
+{'loss': 1.7407, 'grad_norm': 14.75, 'learning_rate': 1.0916998548409447e-07, 'epoch': 1.44}
+{'loss': 1.9444, 'grad_norm': 29.25, 'learning_rate': 9.049996151674788e-08, 'epoch': 1.49}
+{'loss': 2.0106, 'grad_norm': 16.375, 'learning_rate': 7.322330470336313e-08, 'epoch': 1.54}
+{'loss': 2.099, 'grad_norm': 24.75, 'learning_rate': 5.74909411901843e-08, 'epoch': 1.6}
+{'loss': 2.1244, 'grad_norm': 26.125, 'learning_rate': 4.3440306421001324e-08, 'epoch': 1.65}
+{'loss': 2.2112, 'grad_norm': 23.75, 'learning_rate': 3.119414452281158e-08, 'epoch': 1.7}
+{'loss': 2.0669, 'grad_norm': 18.75, 'learning_rate': 2.085943603250595e-08, 'epoch': 1.76}
+{'loss': 1.4747, 'grad_norm': 24.0, 'learning_rate': 1.2526463331788501e-08, 'epoch': 1.81}
+{'loss': 2.0216, 'grad_norm': 22.625, 'learning_rate': 6.268021954544095e-09, 'epoch': 1.86}
+{'loss': 1.8311, 'grad_norm': 44.0, 'learning_rate': 2.1387846565474044e-09, 'epoch': 1.92}
+{'loss': 2.1246, 'grad_norm': 16.75, 'learning_rate': 1.7482380290034792e-10, 'epoch': 1.97}
+{'train_runtime': 1978.9608, 'train_samples_per_second': 3.035, 'train_steps_per_second': 0.189, 'train_loss': 1.9855329263656534, 'epoch': 1.99}
+[dpo_training] Done. Model checkpoint → checkpoints/dpo/vanilla_dpo/mistral/bbh/
+[SLURM] DPO training done (vanilla_dpo/mistral/bbh): Tue Jun  2 10:44:05 IST 2026

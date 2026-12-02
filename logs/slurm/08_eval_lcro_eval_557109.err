@@ -1,0 +1,14 @@
+2026-07-30T08:32:16 | lcro.eval                | INFO    | [eval_start] model=mistral dataset=bbh adapter_path=checkpoints/dpo/sft/mistral/bbh/final_adapter
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:04<00:08,  4.45s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:08<00:04,  4.27s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:11<00:00,  3.73s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:11<00:00,  3.89s/it]
+2026-07-30T08:32:39 | lcro.eval                | INFO    | [adapter_loaded] checkpoint_path=checkpoints/dpo/sft/mistral/bbh/final_adapter
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/tokenization_utils_base.py:1617: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be deprecated in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/convert_slow_tokenizer.py:558: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+2026-07-30T08:32:55 | lcro.eval                | INFO    | [eval_seed_start] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=bbh seed=0
+Starting from v4.46, the `logits` model output will have the same type as the model (except at train time, where it will always be FP32)
+2026-07-30T08:41:46 | lcro.eval                | INFO    | [seed_result] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=bbh split=test seed=0 task_accuracy=0.142 contradiction_rate=0.052978 uncertainty=0.015486 n_correct=71 n_total=500
+2026-07-30T08:41:46 | lcro.eval                | INFO    | [causal_eval_start] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=bbh
+2026-07-30T09:38:52 | lcro.eval                | INFO    | [dataset_result] model=mistralai/Mistral-7B-Instruct-v0.2 dataset=bbh split=test n_seeds=1 task_accuracy_mean=0.142 task_accuracy_std=0.0 task_accuracy_ci_lower=0.142 task_accuracy_ci_upper=0.142 contradiction_rate_mean=0.052978 contradiction_rate_std=0.0 uncertainty_mean=0.015486 uncertainty_std=0.0 causal_delta=0.057789 causal_n_evaluated=398
+2026-07-30T09:38:52 | lcro.eval                | INFO    | [stage_complete] model=mistralai/Mistral-7B-Instruct-v0.2
+2026-07-30T09:38:52 | lcro.eval                | INFO    | [all_done] 

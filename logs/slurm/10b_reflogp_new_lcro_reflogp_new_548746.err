@@ -1,0 +1,6 @@
+2026-07-24T17:00:33 | lcro.ref_logprobs        | INFO    | [start] model=llama3b dataset=math model_path=/scratch/ma25m004/huggingface_cache/hub/models--meta-llama--Llama-3.2-3B/snapshots/13afe5124825b4f3751f836b40dafda64c1ed062 batch_size=4
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:04<00:04,  4.01s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.65s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.85s/it]
+2026-07-24T17:00:41 | lcro.ref_logprobs        | INFO    | [start] model=/scratch/ma25m004/huggingface_cache/hub/models--meta-llama--Llama-3.2-3B/snapshots/13afe5124825b4f3751f836b40dafda64c1ed062 n_pairs=144 batch_size=4
+Starting from v4.46, the `logits` model output will have the same type as the model (except at train time, where it will always be FP32)
+2026-07-24T17:00:57 | lcro.ref_logprobs        | INFO    | [stage_complete] model=/scratch/ma25m004/huggingface_cache/hub/models--meta-llama--Llama-3.2-3B/snapshots/13afe5124825b4f3751f836b40dafda64c1ed062 n_cached=144 output_path=/scratch/ma25m004/lcro_new/ref_logprobs/llama3b/math/ref_logprobs.pt
+2026-07-24T17:00:57 | lcro.ref_logprobs        | INFO    | [done] model=llama3b dataset=math cache_path=/scratch/ma25m004/lcro_new/ref_logprobs/llama3b/math/ref_logprobs.pt

@@ -1,0 +1,5 @@
+2026-07-24T16:42:10 | lcro.ref_logprobs        | INFO    | [start] model=deepseek dataset=math model_path=/scratch/ma25m004/huggingface_cache/hub/models--deepseek-ai--DeepSeek-R1-Distill-Qwen-1.5B/snapshots/ad9f0ae0864d7fbcd1cd905e3c6c5b069cc8b562 batch_size=4
+2026-07-24T16:42:21 | lcro.ref_logprobs        | INFO    | [start] model=/scratch/ma25m004/huggingface_cache/hub/models--deepseek-ai--DeepSeek-R1-Distill-Qwen-1.5B/snapshots/ad9f0ae0864d7fbcd1cd905e3c6c5b069cc8b562 n_pairs=364 batch_size=4
+Starting from v4.46, the `logits` model output will have the same type as the model (except at train time, where it will always be FP32)
+2026-07-24T16:42:44 | lcro.ref_logprobs        | INFO    | [stage_complete] model=/scratch/ma25m004/huggingface_cache/hub/models--deepseek-ai--DeepSeek-R1-Distill-Qwen-1.5B/snapshots/ad9f0ae0864d7fbcd1cd905e3c6c5b069cc8b562 n_cached=364 output_path=/scratch/ma25m004/lcro_new/ref_logprobs/deepseek/math/ref_logprobs.pt
+2026-07-24T16:42:44 | lcro.ref_logprobs        | INFO    | [done] model=deepseek dataset=math cache_path=/scratch/ma25m004/lcro_new/ref_logprobs/deepseek/math/ref_logprobs.pt

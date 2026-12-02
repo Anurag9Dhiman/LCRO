@@ -1,0 +1,20 @@
+2026-06-01T06:22:31 | lcro.score               | INFO    | [start] model=mistral dataset=bbh verifier_ckpt=checkpoints/verifier/best_model.pt beta_logic=0.5 lambda_u=0.3
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/tokenization_utils_base.py:1617: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be deprecated in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/convert_slow_tokenizer.py:558: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+2026-06-01T06:23:04 | lcro.score               | INFO    | [collection_start] trajectory_dir=data/trajectories/mistral/bbh
+2026-06-01T06:23:04 | lcro.score               | INFO    | [dedup] total_trajectories=7917 total_step_pairs=32776 unique_step_pairs=31523 dedup_pct=3.82
+2026-06-01T06:23:04 | lcro.score               | INFO    | [scoring_start] n_unique_pairs=31523 batch_size=64
+2026-06-01T06:23:10 | lcro.score               | INFO    | [batch_scored] pairs_done=64 total_pairs=31523 throughput_per_sec=10.6
+2026-06-01T06:23:37 | lcro.score               | INFO    | [batch_scored] pairs_done=3264 total_pairs=31523 throughput_per_sec=99.3
+2026-06-01T06:24:04 | lcro.score               | INFO    | [batch_scored] pairs_done=6464 total_pairs=31523 throughput_per_sec=107.7
+2026-06-01T06:24:31 | lcro.score               | INFO    | [batch_scored] pairs_done=9664 total_pairs=31523 throughput_per_sec=110.9
+2026-06-01T06:24:59 | lcro.score               | INFO    | [batch_scored] pairs_done=12864 total_pairs=31523 throughput_per_sec=112.5
+2026-06-01T06:25:26 | lcro.score               | INFO    | [batch_scored] pairs_done=16064 total_pairs=31523 throughput_per_sec=113.5
+2026-06-01T06:25:53 | lcro.score               | INFO    | [batch_scored] pairs_done=19264 total_pairs=31523 throughput_per_sec=114.0
+2026-06-01T06:26:21 | lcro.score               | INFO    | [batch_scored] pairs_done=22464 total_pairs=31523 throughput_per_sec=114.4
+2026-06-01T06:26:48 | lcro.score               | INFO    | [batch_scored] pairs_done=25664 total_pairs=31523 throughput_per_sec=114.7
+2026-06-01T06:27:15 | lcro.score               | INFO    | [batch_scored] pairs_done=28864 total_pairs=31523 throughput_per_sec=114.9
+2026-06-01T06:27:39 | lcro.score               | INFO    | [stage_complete] output_path=data/scored/mistral/bbh/scored.jsonl.gz total_trajectories=7917 total_step_pairs=32776 unique_step_pairs=31523 dedup_pct=3.82 r_logic_mean=0.3323 r_logic_std=0.2639 r_logic_p25=0.2283 r_logic_p50=0.2684 r_logic_p75=0.3145
+2026-06-01T06:27:39 | lcro.score               | INFO    | [done] model=mistral dataset=bbh output_path=data/scored/mistral/bbh/scored.jsonl.gz

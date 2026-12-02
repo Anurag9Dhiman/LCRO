@@ -1,0 +1,4 @@
+2026-05-03T07:48:28 | lcro.pair_build          | INFO    | [start] model=mistral dataset=bbh strategy=margin
+2026-05-03T07:48:31 | lcro.pair_build          | INFO    | [dataset_summary] n_problems=4509 n_pairs_total=31407 n_hard_pairs=0 hard_pair_pct=0.0 margin_mean=0.184 margin_p50=0.08 margin_p25=0.0625 margin_p75=0.1126
+2026-05-03T07:48:35 | lcro.pair_build          | INFO    | [stage_complete] total_pairs_train=28216 total_pairs_val=3191 hard_pairs_total=0 train_path=data/pairs/mistral/bbh/pairs_train.jsonl.gz val_path=data/pairs/mistral/bbh/pairs_val.jsonl.gz
+2026-05-03T07:48:35 | lcro.pair_build          | INFO    | [done] model=mistral dataset=bbh train_path=data/pairs/mistral/bbh/pairs_train.jsonl.gz val_path=data/pairs/mistral/bbh/pairs_val.jsonl.gz

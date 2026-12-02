@@ -1,0 +1,101 @@
+environment: line 17: /opt/ohpc/admin/lmod/lmod/libexec/lmod: No such file or directory
+environment: line 17: /opt/ohpc/admin/lmod/lmod/libexec/lmod: No such file or directory
+2026-04-23T08:04:28 | lcro.preprocess          | INFO    | [start] config=configs/lcro_config.json output_dir=data/processed
+2026-04-23T08:04:29 | lcro.preprocess          | INFO    | [dataset_loading] dataset=gsm8k split=train
+Using the latest cached version of the dataset since gsm8k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'main' at /scratch/ma25m004/huggingface_cache/datasets/gsm8k/main/0.0.0/740312add88f781978c0658806c59bc2815b9866 (last modified on Wed Apr 22 16:11:11 2026).
+2026-04-23T08:04:30 | lcro.preprocess          | INFO    | [dataset_loaded] dataset=gsm8k split=train n_problems=7473 n_filtered=0 path=data/processed/gsm8k_train.jsonl
+2026-04-23T08:04:30 | lcro.preprocess          | INFO    | [dataset_loading] dataset=gsm8k split=test
+Using the latest cached version of the dataset since gsm8k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'main' at /scratch/ma25m004/huggingface_cache/datasets/gsm8k/main/0.0.0/740312add88f781978c0658806c59bc2815b9866 (last modified on Wed Apr 22 16:11:11 2026).
+2026-04-23T08:04:30 | lcro.preprocess          | INFO    | [dataset_loaded] dataset=gsm8k split=test n_problems=1319 n_filtered=0 path=data/processed/gsm8k_test.jsonl
+2026-04-23T08:04:30 | lcro.preprocess          | INFO    | [dataset_loading] dataset=math split=train
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'algebra' at /scratch/ma25m004/huggingface_cache/datasets/EleutherAI___hendrycks_math/algebra/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Wed Apr 22 16:15:45 2026).
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'counting_and_probability' at /scratch/ma25m004/huggingface_cache/datasets/EleutherAI___hendrycks_math/counting_and_probability/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Wed Apr 22 16:15:54 2026).
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'geometry' at /scratch/ma25m004/huggingface_cache/datasets/EleutherAI___hendrycks_math/geometry/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Wed Apr 22 16:16:02 2026).
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'intermediate_algebra' at /scratch/ma25m004/huggingface_cache/datasets/EleutherAI___hendrycks_math/intermediate_algebra/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Wed Apr 22 16:16:11 2026).
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'number_theory' at /scratch/ma25m004/huggingface_cache/datasets/EleutherAI___hendrycks_math/number_theory/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Wed Apr 22 16:16:19 2026).
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'prealgebra' at /scratch/ma25m004/huggingface_cache/datasets/EleutherAI___hendrycks_math/prealgebra/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Wed Apr 22 16:16:27 2026).
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'precalculus' at /scratch/ma25m004/huggingface_cache/datasets/EleutherAI___hendrycks_math/precalculus/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Wed Apr 22 16:16:35 2026).
+2026-04-23T08:04:31 | lcro.preprocess          | INFO    | [dataset_loaded] dataset=math split=train n_problems=7496 n_filtered=4 path=data/processed/math_train.jsonl
+2026-04-23T08:04:31 | lcro.preprocess          | INFO    | [dataset_loading] dataset=math split=test
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'algebra' at /scratch/ma25m004/huggingface_cache/datasets/EleutherAI___hendrycks_math/algebra/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Wed Apr 22 16:15:45 2026).
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'counting_and_probability' at /scratch/ma25m004/huggingface_cache/datasets/EleutherAI___hendrycks_math/counting_and_probability/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Wed Apr 22 16:15:54 2026).
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'geometry' at /scratch/ma25m004/huggingface_cache/datasets/EleutherAI___hendrycks_math/geometry/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Wed Apr 22 16:16:02 2026).
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'intermediate_algebra' at /scratch/ma25m004/huggingface_cache/datasets/EleutherAI___hendrycks_math/intermediate_algebra/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Wed Apr 22 16:16:11 2026).
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'number_theory' at /scratch/ma25m004/huggingface_cache/datasets/EleutherAI___hendrycks_math/number_theory/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Wed Apr 22 16:16:19 2026).
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'prealgebra' at /scratch/ma25m004/huggingface_cache/datasets/EleutherAI___hendrycks_math/prealgebra/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Wed Apr 22 16:16:27 2026).
+Using the latest cached version of the dataset since EleutherAI/hendrycks_math couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'precalculus' at /scratch/ma25m004/huggingface_cache/datasets/EleutherAI___hendrycks_math/precalculus/0.0.0/21a5633873b6a120296cce3e2df9d5550074f4a3 (last modified on Wed Apr 22 16:16:35 2026).
+2026-04-23T08:04:32 | lcro.preprocess          | INFO    | [dataset_loaded] dataset=math split=test n_problems=5000 n_filtered=0 path=data/processed/math_test.jsonl
+2026-04-23T08:04:32 | lcro.preprocess          | INFO    | [dataset_loading] dataset=bbh split=test
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'boolean_expressions' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/boolean_expressions/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:20:38 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'causal_judgement' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/causal_judgement/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:20:44 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'date_understanding' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/date_understanding/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:20:48 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'disambiguation_qa' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/disambiguation_qa/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:20:52 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'dyck_languages' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/dyck_languages/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:20:56 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'formal_fallacies' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/formal_fallacies/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:21:01 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'geometric_shapes' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/geometric_shapes/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:21:05 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'hyperbaton' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/hyperbaton/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:21:09 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'logical_deduction_five_objects' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/logical_deduction_five_objects/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:21:13 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'logical_deduction_seven_objects' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/logical_deduction_seven_objects/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:21:18 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'logical_deduction_three_objects' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/logical_deduction_three_objects/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:21:22 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'movie_recommendation' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/movie_recommendation/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:21:26 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'multistep_arithmetic_two' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/multistep_arithmetic_two/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:21:31 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'navigate' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/navigate/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:21:36 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'object_counting' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/object_counting/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:21:40 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'penguins_in_a_table' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/penguins_in_a_table/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:21:44 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'reasoning_about_colored_objects' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/reasoning_about_colored_objects/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:21:48 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'ruin_names' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/ruin_names/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:21:52 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'salient_translation_error_detection' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/salient_translation_error_detection/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:21:57 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'snarks' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/snarks/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:22:01 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'sports_understanding' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/sports_understanding/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:22:05 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'temporal_sequences' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/temporal_sequences/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:22:09 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'tracking_shuffled_objects_five_objects' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/tracking_shuffled_objects_five_objects/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:22:13 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'tracking_shuffled_objects_seven_objects' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/tracking_shuffled_objects_seven_objects/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:22:17 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'tracking_shuffled_objects_three_objects' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/tracking_shuffled_objects_three_objects/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:22:21 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'web_of_lies' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/web_of_lies/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:22:25 2026).
+Using the latest cached version of the dataset since lukaemon/bbh couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'word_sorting' at /scratch/ma25m004/huggingface_cache/datasets/lukaemon___bbh/word_sorting/0.0.0/982bb89fd79532a8ac676a61fc42eb1aeec63f99 (last modified on Wed Apr 22 16:22:29 2026).
+2026-04-23T08:04:33 | lcro.preprocess          | INFO    | [dataset_loaded] dataset=bbh split=test n_problems=6511 n_filtered=0 path=data/processed/bbh_test.jsonl
+2026-04-23T08:04:33 | lcro.preprocess          | INFO    | [stage_complete] total_train=14969 total_test=12830
+2026-04-23T08:04:33 | lcro.preprocess          | INFO    | [done] output_dir=data/processed

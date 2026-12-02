@@ -1,0 +1,6 @@
+2026-07-24T16:55:32 | lcro.ref_logprobs        | INFO    | [start] model=phi2 dataset=math model_path=/scratch/ma25m004/huggingface_cache/models--microsoft--phi-2/snapshots/810d367871c1d460086d9f82db8696f2e0a0fcd0 batch_size=4
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [02:03<02:03, 123.35s/it]Loading checkpoint shards: 100%|██████████| 2/2 [02:15<00:00, 58.02s/it] Loading checkpoint shards: 100%|██████████| 2/2 [02:15<00:00, 67.82s/it]
+2026-07-24T16:57:50 | lcro.ref_logprobs        | INFO    | [start] model=/scratch/ma25m004/huggingface_cache/models--microsoft--phi-2/snapshots/810d367871c1d460086d9f82db8696f2e0a0fcd0 n_pairs=353 batch_size=4
+Starting from v4.46, the `logits` model output will have the same type as the model (except at train time, where it will always be FP32)
+2026-07-24T16:58:25 | lcro.ref_logprobs        | INFO    | [stage_complete] model=/scratch/ma25m004/huggingface_cache/models--microsoft--phi-2/snapshots/810d367871c1d460086d9f82db8696f2e0a0fcd0 n_cached=353 output_path=/scratch/ma25m004/lcro_new/ref_logprobs/phi2/math/ref_logprobs.pt
+2026-07-24T16:58:25 | lcro.ref_logprobs        | INFO    | [done] model=phi2 dataset=math cache_path=/scratch/ma25m004/lcro_new/ref_logprobs/phi2/math/ref_logprobs.pt

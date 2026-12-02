@@ -1,0 +1,7 @@
+2026-04-26T00:21:23 | lcro.generate            | INFO    | [start] model=mistral dataset=bbh model_path=mistralai/Mistral-7B-Instruct-v0.2 K=8 temperature=0.7 resume=True
+Traceback (most recent call last):
+  File "/home/ma25m004/lcro/scripts/run_generate_trajectories.py", line 116, in <module>
+    main()
+  File "/home/ma25m004/lcro/scripts/run_generate_trajectories.py", line 93, in main
+    n_written = generate_trajectories(
+TypeError: generate_trajectories() got an unexpected keyword argument 'model_path'

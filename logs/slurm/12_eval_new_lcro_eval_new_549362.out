@@ -1,0 +1,26 @@
+[SLURM] Job ID: 549362  Node: rsgpu024
+[SLURM] Model: llama3b  Dataset: math  Variant: lcro
+[SLURM] Checkpoint dir: /scratch/ma25m004/lcro_new/checkpoints/dpo/lcro
+[SLURM] Start: Sat Jul 25 10:02:24 IST 2026
+Sat Jul 25 10:02:26 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.54.14              Driver Version: 550.54.14      CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100 80GB PCIe          Off |   00000000:3B:00.0 Off |                    0 |
+| N/A   55C    P0             74W /  300W |       0MiB /  81920MiB |      2%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+[evaluation] Done. Results logged to /scratch/ma25m004/lcro_new/logs/app/evaluate.jsonl
+[SLURM] Evaluation done for lcro/llama3b/math: Sat Jul 25 11:32:15 IST 2026

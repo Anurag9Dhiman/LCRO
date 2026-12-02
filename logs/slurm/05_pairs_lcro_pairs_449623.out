@@ -1,0 +1,4 @@
+[SLURM] Job ID: 449623  Node: rsgpu004  Model: mistral  Dataset: gsm8k
+[SLURM] Start: Mon Jun  1 20:58:17 IST 2026
+[build_pairs] Done. Pairs → data/pairs/mistral/gsm8k/
+[SLURM] Build pairs done (mistral/gsm8k): Mon Jun  1 20:59:27 IST 2026

@@ -1,0 +1,20 @@
+2026-05-31T22:50:18 | lcro.score               | INFO    | [start] model=qwen dataset=bbh verifier_ckpt=checkpoints/verifier/best_model.pt beta_logic=0.5 lambda_u=0.3
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/tokenization_utils_base.py:1617: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be deprecated in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/convert_slow_tokenizer.py:558: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+2026-05-31T22:50:51 | lcro.score               | INFO    | [collection_start] trajectory_dir=data/trajectories/qwen/bbh
+2026-05-31T22:50:51 | lcro.score               | INFO    | [dedup] total_trajectories=7942 total_step_pairs=33018 unique_step_pairs=31212 dedup_pct=5.47
+2026-05-31T22:50:51 | lcro.score               | INFO    | [scoring_start] n_unique_pairs=31212 batch_size=64
+2026-05-31T22:50:57 | lcro.score               | INFO    | [batch_scored] pairs_done=64 total_pairs=31212 throughput_per_sec=11.4
+2026-05-31T22:51:24 | lcro.score               | INFO    | [batch_scored] pairs_done=3264 total_pairs=31212 throughput_per_sec=100.7
+2026-05-31T22:51:51 | lcro.score               | INFO    | [batch_scored] pairs_done=6464 total_pairs=31212 throughput_per_sec=108.9
+2026-05-31T22:52:18 | lcro.score               | INFO    | [batch_scored] pairs_done=9664 total_pairs=31212 throughput_per_sec=111.8
+2026-05-31T22:52:45 | lcro.score               | INFO    | [batch_scored] pairs_done=12864 total_pairs=31212 throughput_per_sec=113.0
+2026-05-31T22:53:13 | lcro.score               | INFO    | [batch_scored] pairs_done=16064 total_pairs=31212 throughput_per_sec=113.8
+2026-05-31T22:53:40 | lcro.score               | INFO    | [batch_scored] pairs_done=19264 total_pairs=31212 throughput_per_sec=114.2
+2026-05-31T22:54:08 | lcro.score               | INFO    | [batch_scored] pairs_done=22464 total_pairs=31212 throughput_per_sec=114.4
+2026-05-31T22:54:35 | lcro.score               | INFO    | [batch_scored] pairs_done=25664 total_pairs=31212 throughput_per_sec=114.7
+2026-05-31T22:55:03 | lcro.score               | INFO    | [batch_scored] pairs_done=28864 total_pairs=31212 throughput_per_sec=114.9
+2026-05-31T22:55:24 | lcro.score               | INFO    | [stage_complete] output_path=data/scored/qwen/bbh/scored.jsonl.gz total_trajectories=7942 total_step_pairs=33018 unique_step_pairs=31212 dedup_pct=5.47 r_logic_mean=0.4137 r_logic_std=0.3521 r_logic_p25=0.2467 r_logic_p50=0.2919 r_logic_p75=0.3338
+2026-05-31T22:55:24 | lcro.score               | INFO    | [done] model=qwen dataset=bbh output_path=data/scored/qwen/bbh/scored.jsonl.gz

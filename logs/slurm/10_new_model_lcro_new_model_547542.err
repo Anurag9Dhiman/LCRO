@@ -1,0 +1,26 @@
+2026-07-23T15:19:19 | lcro.generate            | INFO    | [start] model=gemma dataset=bbh model_path=/scratch/ma25m004/huggingface_cache/models--google--gemma-2-2b/snapshots/c5ebcd40d208330abc697524c919956e692655cf K=4 temperature=0.7 resume=True
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [01:42<03:25, 102.64s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [03:28<01:44, 104.66s/it]Loading checkpoint shards: 100%|██████████| 3/3 [03:37<00:00, 61.01s/it] Loading checkpoint shards: 100%|██████████| 3/3 [03:37<00:00, 72.59s/it]
+2026-07-23T15:23:48 | lcro.generate            | INFO    | [start] model=/scratch/ma25m004/huggingface_cache/models--google--gemma-2-2b/snapshots/c5ebcd40d208330abc697524c919956e692655cf dataset=bbh shard_idx=0 n_total=2000 n_already_done=1998 n_remaining=0 K=4 temperature=0.7 seed=958279010
+2026-07-23T15:23:48 | lcro.generate            | INFO    | [stage_complete] model=/scratch/ma25m004/huggingface_cache/models--google--gemma-2-2b/snapshots/c5ebcd40d208330abc697524c919956e692655cf dataset=bbh n_problems=2000 elapsed_s=0.0
+2026-07-23T15:23:48 | lcro.generate            | INFO    | [done] model=gemma dataset=bbh output_dir=/scratch/ma25m004/lcro_new/trajectories/gemma/bbh
+2026-07-23T15:24:00 | lcro.score               | INFO    | [start] model=gemma dataset=bbh verifier_ckpt=checkpoints/verifier/best_model.pt beta_logic=0.5 lambda_u=0.3
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/tokenization_utils_base.py:1617: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be deprecated in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/convert_slow_tokenizer.py:558: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+2026-07-23T15:24:22 | lcro.score               | INFO    | [collection_start] trajectory_dir=/scratch/ma25m004/lcro_new/trajectories/gemma/bbh
+2026-07-23T15:24:22 | lcro.score               | INFO    | [dedup] total_trajectories=5284 total_step_pairs=19076 unique_step_pairs=17194 dedup_pct=9.87
+2026-07-23T15:24:22 | lcro.score               | INFO    | [scoring_start] n_unique_pairs=17194 batch_size=64
+2026-07-23T15:24:30 | lcro.score               | INFO    | [batch_scored] pairs_done=64 total_pairs=17194 throughput_per_sec=8.2
+2026-07-23T15:24:57 | lcro.score               | INFO    | [batch_scored] pairs_done=3264 total_pairs=17194 throughput_per_sec=94.9
+2026-07-23T15:25:23 | lcro.score               | INFO    | [batch_scored] pairs_done=6464 total_pairs=17194 throughput_per_sec=105.7
+2026-07-23T15:25:50 | lcro.score               | INFO    | [batch_scored] pairs_done=9664 total_pairs=17194 throughput_per_sec=109.7
+2026-07-23T15:26:17 | lcro.score               | INFO    | [batch_scored] pairs_done=12864 total_pairs=17194 throughput_per_sec=111.7
+2026-07-23T15:26:44 | lcro.score               | INFO    | [batch_scored] pairs_done=16064 total_pairs=17194 throughput_per_sec=112.9
+2026-07-23T15:26:54 | lcro.score               | INFO    | [stage_complete] output_path=/scratch/ma25m004/lcro_new/scored/gemma/bbh/scored.jsonl.gz total_trajectories=5284 total_step_pairs=19076 unique_step_pairs=17194 dedup_pct=9.87 r_logic_mean=0.2634 r_logic_std=0.2007 r_logic_p25=0.1706 r_logic_p50=0.2332 r_logic_p75=0.3024
+2026-07-23T15:26:55 | lcro.score               | INFO    | [done] model=gemma dataset=bbh output_path=/scratch/ma25m004/lcro_new/scored/gemma/bbh/scored.jsonl.gz
+2026-07-23T15:27:00 | lcro.pair_build          | INFO    | [start] model=gemma dataset=bbh strategy=margin
+2026-07-23T15:27:00 | lcro.pair_build          | INFO    | [dataset_summary] n_problems=1936 n_problems_skipped_no_diversity=13 n_pairs_total=2072 n_hard_pairs=0 hard_pair_pct=0.0 margin_mean=0.6355 margin_p50=0.8902 margin_p25=0.099 margin_p75=1.0167
+2026-07-23T15:27:00 | lcro.pair_build          | INFO    | [stage_complete] total_pairs_train=1889 total_pairs_val=183 hard_pairs_total=0 train_path=/scratch/ma25m004/lcro_new/pairs/gemma/bbh/pairs_train.jsonl.gz val_path=/scratch/ma25m004/lcro_new/pairs/gemma/bbh/pairs_val.jsonl.gz
+2026-07-23T15:27:00 | lcro.pair_build          | INFO    | [done] model=gemma dataset=bbh train_path=/scratch/ma25m004/lcro_new/pairs/gemma/bbh/pairs_train.jsonl.gz val_path=/scratch/ma25m004/lcro_new/pairs/gemma/bbh/pairs_val.jsonl.gz
+/var/share/slurm/d/job547542/slurm_script: line 93: PAIRS_DIR: unbound variable

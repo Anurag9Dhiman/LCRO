@@ -1,0 +1,4 @@
+2026-06-01T08:34:06 | lcro.pair_build          | INFO    | [start] model=mistral dataset=math strategy=margin
+2026-06-01T08:34:06 | lcro.pair_build          | INFO    | [dataset_summary] n_problems=400 n_problems_skipped_no_diversity=384 n_pairs_total=65 n_hard_pairs=0 hard_pair_pct=0.0 margin_mean=0.8021 margin_p50=0.9683 margin_p25=0.8869 margin_p75=1.0105
+2026-06-01T08:34:06 | lcro.pair_build          | INFO    | [stage_complete] total_pairs_train=65 total_pairs_val=0 hard_pairs_total=0 train_path=data/pairs/mistral/math/pairs_train.jsonl.gz val_path=data/pairs/mistral/math/pairs_val.jsonl.gz
+2026-06-01T08:34:06 | lcro.pair_build          | INFO    | [done] model=mistral dataset=math train_path=data/pairs/mistral/math/pairs_train.jsonl.gz val_path=data/pairs/mistral/math/pairs_val.jsonl.gz

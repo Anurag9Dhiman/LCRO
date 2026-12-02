@@ -1,0 +1,26 @@
+[SLURM] Job ID: 549254  Node: rsgpu019
+[SLURM] Model: falcon3  Dataset: gsm8k  Variant: lcro
+[SLURM] Checkpoint dir: /scratch/ma25m004/lcro_new/checkpoints/dpo/lcro
+[SLURM] Start: Fri Jul 24 22:46:58 IST 2026
+Fri Jul 24 22:47:00 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.54.14              Driver Version: 550.54.14      CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100 80GB PCIe          Off |   00000000:3B:00.0 Off |                    0 |
+| N/A   47C    P0             73W /  300W |       0MiB /  81920MiB |      2%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+[evaluation] Done. Results logged to logs/app/evaluate.jsonl
+[SLURM] Evaluation done for lcro/falcon3/gsm8k: Fri Jul 24 23:41:28 IST 2026

@@ -1,0 +1,20 @@
+{
+  "base": {
+    "mean_coherence": 0.2078,
+    "std_coherence": 0.0832,
+    "task_accuracy": 0.03,
+    "n_problems": 200
+  },
+  "vanilla_dpo": {
+    "mean_coherence": 0.2015,
+    "std_coherence": 0.0876,
+    "task_accuracy": 0.03,
+    "n_problems": 200
+  },
+  "lcro": {
+    "mean_coherence": 0.2082,
+    "std_coherence": 0.0901,
+    "task_accuracy": 0.01,
+    "n_problems": 200
+  }
+}

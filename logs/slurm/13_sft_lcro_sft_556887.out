@@ -1,0 +1,35 @@
+[SLURM] Job ID: 556887  Node: rsgpu019
+[SLURM] Model: mistral  Dataset: bbh
+[SLURM] Start: Thu Jul 30 00:15:49 IST 2026
+Thu Jul 30 00:15:52 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.54.14              Driver Version: 550.54.14      CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100 80GB PCIe          Off |   00000000:3B:00.0 Off |                    0 |
+| N/A   49C    P0             73W /  300W |       0MiB /  81920MiB |      2%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA A100 80GB PCIe          Off |   00000000:5E:00.0 Off |                    0 |
+| N/A   60C    P0             92W /  300W |       0MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+trainable params: 41,943,040 || all params: 7,283,675,136 || trainable%: 0.5758499550960753
+{'loss': 1.2824, 'grad_norm': 3.53125, 'learning_rate': 4.776310437993656e-07, 'epoch': 0.45}
+{'loss': 1.2122, 'grad_norm': 2.984375, 'learning_rate': 3.369456906329956e-07, 'epoch': 0.9}
+{'loss': 1.1574, 'grad_norm': 2.59375, 'learning_rate': 1.4484248634655399e-07, 'epoch': 1.35}
+{'loss': 1.1336, 'grad_norm': 2.65625, 'learning_rate': 1.492722193183113e-08, 'epoch': 1.79}
+{'train_runtime': 491.8381, 'train_samples_per_second': 7.25, 'train_steps_per_second': 0.451, 'train_loss': 1.1866164508166614, 'epoch': 1.99}
+[sft_training] Done. Adapter → checkpoints/dpo/sft/mistral/bbh/final_adapter/
+[SLURM] SFT done (mistral/bbh): Thu Jul 30 00:24:33 IST 2026

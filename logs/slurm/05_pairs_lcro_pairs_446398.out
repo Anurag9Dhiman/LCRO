@@ -1,0 +1,4 @@
+[SLURM] Job ID: 446398  Node: rsgpu020  Model: qwen  Dataset: bbh
+[SLURM] Start: Sun May 31 22:55:29 IST 2026
+[build_pairs] Done. Pairs → data/pairs/qwen/bbh/
+[SLURM] Build pairs done (qwen/bbh): Sun May 31 22:55:34 IST 2026

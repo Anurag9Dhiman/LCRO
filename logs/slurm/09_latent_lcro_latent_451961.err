@@ -1,0 +1,51 @@
+2026-06-03T07:09:31 | lcro.latent_analysis     | INFO    | [problems_loaded] n=200 dataset=math
+2026-06-03T07:09:31 | lcro.latent_analysis     | INFO    | [variant_start] variant=base
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:09<00:29,  9.74s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:22<00:23, 11.52s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:36<00:12, 12.83s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:48<00:00, 12.27s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:48<00:00, 12.07s/it]
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:601: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:606: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:623: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+Starting from v4.46, the `logits` model output will have the same type as the model (except at train time, where it will always be FP32)
+2026-06-03T07:13:23 | lcro.latent_analysis     | INFO    | [progress] done=20 total=200
+2026-06-03T07:16:19 | lcro.latent_analysis     | INFO    | [progress] done=40 total=200
+2026-06-03T07:18:46 | lcro.latent_analysis     | INFO    | [progress] done=60 total=200
+2026-06-03T07:21:40 | lcro.latent_analysis     | INFO    | [progress] done=80 total=200
+2026-06-03T07:24:25 | lcro.latent_analysis     | INFO    | [progress] done=100 total=200
+2026-06-03T07:27:12 | lcro.latent_analysis     | INFO    | [progress] done=120 total=200
+2026-06-03T07:30:00 | lcro.latent_analysis     | INFO    | [progress] done=140 total=200
+2026-06-03T07:32:41 | lcro.latent_analysis     | INFO    | [progress] done=160 total=200
+2026-06-03T07:35:36 | lcro.latent_analysis     | INFO    | [progress] done=180 total=200
+2026-06-03T07:38:33 | lcro.latent_analysis     | INFO    | [progress] done=200 total=200
+2026-06-03T07:38:33 | lcro.latent_analysis     | INFO    | [variant_done] variant=base mean_coherence=0.2551 task_accuracy=0.155 n_problems=200
+2026-06-03T07:38:33 | lcro.latent_analysis     | INFO    | [variant_start] variant=vanilla_dpo
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.10s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.93s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.88s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.79s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.85s/it]
+2026-06-03T07:41:26 | lcro.latent_analysis     | INFO    | [progress] done=20 total=200
+2026-06-03T07:44:21 | lcro.latent_analysis     | INFO    | [progress] done=40 total=200
+2026-06-03T07:46:46 | lcro.latent_analysis     | INFO    | [progress] done=60 total=200
+2026-06-03T07:49:39 | lcro.latent_analysis     | INFO    | [progress] done=80 total=200
+2026-06-03T07:52:23 | lcro.latent_analysis     | INFO    | [progress] done=100 total=200
+2026-06-03T07:55:10 | lcro.latent_analysis     | INFO    | [progress] done=120 total=200
+2026-06-03T07:57:57 | lcro.latent_analysis     | INFO    | [progress] done=140 total=200
+2026-06-03T08:00:36 | lcro.latent_analysis     | INFO    | [progress] done=160 total=200
+2026-06-03T08:03:29 | lcro.latent_analysis     | INFO    | [progress] done=180 total=200
+2026-06-03T08:06:24 | lcro.latent_analysis     | INFO    | [progress] done=200 total=200
+2026-06-03T08:06:24 | lcro.latent_analysis     | INFO    | [variant_done] variant=vanilla_dpo mean_coherence=0.2551 task_accuracy=0.155 n_problems=200
+2026-06-03T08:06:24 | lcro.latent_analysis     | INFO    | [variant_start] variant=lcro
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.90s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.85s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.83s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.76s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.79s/it]
+2026-06-03T08:09:14 | lcro.latent_analysis     | INFO    | [progress] done=20 total=200
+2026-06-03T08:12:08 | lcro.latent_analysis     | INFO    | [progress] done=40 total=200
+2026-06-03T08:14:34 | lcro.latent_analysis     | INFO    | [progress] done=60 total=200
+2026-06-03T08:18:09 | lcro.latent_analysis     | INFO    | [progress] done=80 total=200
+2026-06-03T08:21:34 | lcro.latent_analysis     | INFO    | [progress] done=100 total=200
+2026-06-03T08:25:01 | lcro.latent_analysis     | INFO    | [progress] done=120 total=200
+2026-06-03T08:28:30 | lcro.latent_analysis     | INFO    | [progress] done=140 total=200
+2026-06-03T08:31:50 | lcro.latent_analysis     | INFO    | [progress] done=160 total=200
+2026-06-03T08:35:26 | lcro.latent_analysis     | INFO    | [progress] done=180 total=200
+2026-06-03T08:39:04 | lcro.latent_analysis     | INFO    | [progress] done=200 total=200
+2026-06-03T08:39:04 | lcro.latent_analysis     | INFO    | [variant_done] variant=lcro mean_coherence=0.2551 task_accuracy=0.155 n_problems=200
+2026-06-03T08:39:08 | lcro.latent_analysis     | WARNING | [tsne_failed] error=TSNE.__init__() got an unexpected keyword argument 'n_iter'
+/home/ma25m004/lcro/scripts/run_latent_analysis.py:324: UserWarning: Tight layout not applied. The bottom and top margins cannot be made large enough to accommodate all Axes decorations.
+  plt.tight_layout()
+2026-06-03T08:39:09 | lcro.latent_analysis     | INFO    | [done] output_dir=results/latent_analysis/qwen/math

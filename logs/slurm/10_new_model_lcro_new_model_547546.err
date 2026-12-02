@@ -1,0 +1,30 @@
+2026-07-23T16:56:21 | lcro.generate            | INFO    | [start] model=llama3b dataset=gsm8k model_path=/scratch/ma25m004/huggingface_cache/hub/models--meta-llama--Llama-3.2-3B/snapshots/13afe5124825b4f3751f836b40dafda64c1ed062 K=4 temperature=0.7 resume=True
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:04<00:04,  4.42s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.79s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.04s/it]
+2026-07-23T16:56:41 | lcro.generate            | INFO    | [start] model=/scratch/ma25m004/huggingface_cache/hub/models--meta-llama--Llama-3.2-3B/snapshots/13afe5124825b4f3751f836b40dafda64c1ed062 dataset=gsm8k shard_idx=0 n_total=2000 n_already_done=2000 n_remaining=0 K=4 temperature=0.7 seed=503479668
+2026-07-23T16:56:41 | lcro.generate            | INFO    | [stage_complete] model=/scratch/ma25m004/huggingface_cache/hub/models--meta-llama--Llama-3.2-3B/snapshots/13afe5124825b4f3751f836b40dafda64c1ed062 dataset=gsm8k n_problems=2000 elapsed_s=0.0
+2026-07-23T16:56:41 | lcro.generate            | INFO    | [done] model=llama3b dataset=gsm8k output_dir=/scratch/ma25m004/lcro_new/trajectories/llama3b/gsm8k
+2026-07-23T16:56:48 | lcro.score               | INFO    | [start] model=llama3b dataset=gsm8k verifier_ckpt=checkpoints/verifier/best_model.pt beta_logic=0.5 lambda_u=0.3
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/tokenization_utils_base.py:1617: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be deprecated in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/convert_slow_tokenizer.py:558: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+2026-07-23T16:56:52 | lcro.score               | INFO    | [collection_start] trajectory_dir=/scratch/ma25m004/lcro_new/trajectories/llama3b/gsm8k
+2026-07-23T16:56:53 | lcro.score               | INFO    | [dedup] total_trajectories=6506 total_step_pairs=32506 unique_step_pairs=30321 dedup_pct=6.72
+2026-07-23T16:56:53 | lcro.score               | INFO    | [scoring_start] n_unique_pairs=30321 batch_size=64
+2026-07-23T16:56:53 | lcro.score               | INFO    | [batch_scored] pairs_done=64 total_pairs=30321 throughput_per_sec=64.0
+2026-07-23T16:57:20 | lcro.score               | INFO    | [batch_scored] pairs_done=3264 total_pairs=30321 throughput_per_sec=118.7
+2026-07-23T16:57:47 | lcro.score               | INFO    | [batch_scored] pairs_done=6464 total_pairs=30321 throughput_per_sec=118.7
+2026-07-23T16:58:14 | lcro.score               | INFO    | [batch_scored] pairs_done=9664 total_pairs=30321 throughput_per_sec=118.5
+2026-07-23T16:58:41 | lcro.score               | INFO    | [batch_scored] pairs_done=12864 total_pairs=30321 throughput_per_sec=118.3
+2026-07-23T16:59:09 | lcro.score               | INFO    | [batch_scored] pairs_done=16064 total_pairs=30321 throughput_per_sec=118.2
+2026-07-23T16:59:36 | lcro.score               | INFO    | [batch_scored] pairs_done=19264 total_pairs=30321 throughput_per_sec=118.1
+2026-07-23T17:00:03 | lcro.score               | INFO    | [batch_scored] pairs_done=22464 total_pairs=30321 throughput_per_sec=118.0
+2026-07-23T17:00:30 | lcro.score               | INFO    | [batch_scored] pairs_done=25664 total_pairs=30321 throughput_per_sec=118.0
+2026-07-23T17:00:57 | lcro.score               | INFO    | [batch_scored] pairs_done=28864 total_pairs=30321 throughput_per_sec=117.9
+2026-07-23T17:01:10 | lcro.score               | INFO    | [stage_complete] output_path=/scratch/ma25m004/lcro_new/scored/llama3b/gsm8k/scored.jsonl.gz total_trajectories=6506 total_step_pairs=32506 unique_step_pairs=30321 dedup_pct=6.72 r_logic_mean=0.3465 r_logic_std=0.2732 r_logic_p25=0.2347 r_logic_p50=0.2858 r_logic_p75=0.3357
+2026-07-23T17:01:10 | lcro.score               | INFO    | [done] model=llama3b dataset=gsm8k output_path=/scratch/ma25m004/lcro_new/scored/llama3b/gsm8k/scored.jsonl.gz
+2026-07-23T17:01:16 | lcro.pair_build          | INFO    | [start] model=llama3b dataset=gsm8k strategy=margin
+2026-07-23T17:01:16 | lcro.pair_build          | INFO    | [dataset_summary] n_problems=1984 n_problems_skipped_no_diversity=10 n_pairs_total=3141 n_hard_pairs=0 hard_pair_pct=0.0 margin_mean=0.6492 margin_p50=0.9406 margin_p25=0.0917 margin_p75=1.0317
+2026-07-23T17:01:17 | lcro.pair_build          | INFO    | [stage_complete] total_pairs_train=2808 total_pairs_val=333 hard_pairs_total=0 train_path=/scratch/ma25m004/lcro_new/pairs/llama3b/gsm8k/pairs_train.jsonl.gz val_path=/scratch/ma25m004/lcro_new/pairs/llama3b/gsm8k/pairs_val.jsonl.gz
+2026-07-23T17:01:17 | lcro.pair_build          | INFO    | [done] model=llama3b dataset=gsm8k train_path=/scratch/ma25m004/lcro_new/pairs/llama3b/gsm8k/pairs_train.jsonl.gz val_path=/scratch/ma25m004/lcro_new/pairs/llama3b/gsm8k/pairs_val.jsonl.gz
+/var/share/slurm/d/job547546/slurm_script: line 93: PAIRS_DIR: unbound variable

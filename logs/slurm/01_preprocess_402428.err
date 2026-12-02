@@ -1,0 +1,25 @@
+environment: line 17: /opt/ohpc/admin/lmod/lmod/libexec/lmod: No such file or directory
+environment: line 17: /opt/ohpc/admin/lmod/lmod/libexec/lmod: No such file or directory
+2026-04-23T07:40:46 | lcro.preprocess          | INFO    | [start] config=configs/lcro_config.json output_dir=data/processed
+2026-04-23T07:40:47 | lcro.preprocess          | INFO    | [dataset_loading] dataset=gsm8k split=train
+Using the latest cached version of the dataset since gsm8k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'main' at /home/ma25m004/.cache/huggingface/datasets/gsm8k/main/0.0.0/740312add88f781978c0658806c59bc2815b9866 (last modified on Wed Apr 22 16:11:11 2026).
+Traceback (most recent call last):
+  File "/home/ma25m004/lcro/src/dataset/preprocessor.py", line 217, in preprocess_all
+    f.write(json.dumps(rec) + "\n")
+OSError: [Errno 122] Disk quota exceeded
+
+During handling of the above exception, another exception occurred:
+
+OSError: [Errno 122] Disk quota exceeded
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ma25m004/lcro/scripts/run_preprocess.py", line 60, in <module>
+    main()
+  File "/home/ma25m004/lcro/scripts/run_preprocess.py", line 53, in main
+    preprocess_all(output_dir=args.output_dir, logger=logger)
+  File "/home/ma25m004/lcro/src/dataset/preprocessor.py", line 215, in preprocess_all
+    with open(out_path, "w") as f:
+OSError: [Errno 122] Disk quota exceeded

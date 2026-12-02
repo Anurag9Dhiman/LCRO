@@ -1,0 +1,11 @@
+2026-06-01T08:31:56 | lcro.generate            | INFO    | [start] model=qwen dataset=math model_path=Qwen/Qwen2-7B-Instruct K=4 temperature=0.7 resume=True
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:03<00:10,  3.34s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:06<00:06,  3.25s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:12<00:04,  4.48s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:15<00:00,  3.90s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:15<00:00,  3.87s/it]
+2026-06-01T08:32:41 | lcro.generate            | INFO    | [start] model=Qwen/Qwen2-7B-Instruct dataset=math shard_idx=0 n_total=2000 n_already_done=1800 n_remaining=200 K=4 temperature=0.7 seed=1816757221
+Starting from v4.46, the `logits` model output will have the same type as the model (except at train time, where it will always be FP32)
+2026-06-01T08:49:29 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=math completed=1850 total=2000 pct=92.5 eta_s=82.0 throughput_prob_per_hr=6609.6
+2026-06-01T09:04:54 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=math completed=1900 total=2000 pct=95.0 eta_s=102.0 throughput_prob_per_hr=3539.5
+2026-06-01T09:21:20 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=math completed=1950 total=2000 pct=97.5 eta_s=75.0 throughput_prob_per_hr=2405.3
+2026-06-01T09:38:13 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=math completed=2000 total=2000 pct=100.0 eta_s=0.0 throughput_prob_per_hr=1831.4
+2026-06-01T09:38:13 | lcro.generate            | INFO    | [shard_written] path=data/trajectories/qwen/math/shard_0000_gpu0.jsonl.gz n_records=200 size_mb=0.3
+2026-06-01T09:38:13 | lcro.generate            | INFO    | [stage_complete] model=Qwen/Qwen2-7B-Instruct dataset=math n_problems=2000 elapsed_s=3931.6
+2026-06-01T09:38:13 | lcro.generate            | INFO    | [done] model=qwen dataset=math output_dir=data/trajectories/qwen/math

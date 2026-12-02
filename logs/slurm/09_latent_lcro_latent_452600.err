@@ -1,0 +1,49 @@
+2026-06-03T22:46:02 | lcro.latent_analysis     | INFO    | [problems_loaded] n=200 dataset=bbh
+2026-06-03T22:46:02 | lcro.latent_analysis     | INFO    | [variant_start] variant=base
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:04<00:14,  4.95s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:06<00:06,  3.18s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:08<00:02,  2.61s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:11<00:00,  2.70s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:11<00:00,  2.92s/it]
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:601: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:606: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:623: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+Starting from v4.46, the `logits` model output will have the same type as the model (except at train time, where it will always be FP32)
+2026-06-03T22:47:40 | lcro.latent_analysis     | INFO    | [progress] done=20 total=200
+2026-06-03T22:49:24 | lcro.latent_analysis     | INFO    | [progress] done=40 total=200
+2026-06-03T22:51:20 | lcro.latent_analysis     | INFO    | [progress] done=60 total=200
+2026-06-03T22:53:17 | lcro.latent_analysis     | INFO    | [progress] done=80 total=200
+2026-06-03T22:55:06 | lcro.latent_analysis     | INFO    | [progress] done=100 total=200
+2026-06-03T22:57:10 | lcro.latent_analysis     | INFO    | [progress] done=120 total=200
+2026-06-03T22:59:13 | lcro.latent_analysis     | INFO    | [progress] done=140 total=200
+2026-06-03T23:01:07 | lcro.latent_analysis     | INFO    | [progress] done=160 total=200
+2026-06-03T23:03:11 | lcro.latent_analysis     | INFO    | [progress] done=180 total=200
+2026-06-03T23:05:06 | lcro.latent_analysis     | INFO    | [progress] done=200 total=200
+2026-06-03T23:05:06 | lcro.latent_analysis     | INFO    | [variant_done] variant=base mean_coherence=0.2617 task_accuracy=0.065 n_problems=200
+2026-06-03T23:05:06 | lcro.latent_analysis     | INFO    | [variant_start] variant=vanilla_dpo
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.99s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.90s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:06<00:02,  2.48s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:08<00:00,  2.19s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:08<00:00,  2.19s/it]
+2026-06-03T23:06:16 | lcro.latent_analysis     | INFO    | [progress] done=20 total=200
+2026-06-03T23:08:04 | lcro.latent_analysis     | INFO    | [progress] done=40 total=200
+2026-06-03T23:10:07 | lcro.latent_analysis     | INFO    | [progress] done=60 total=200
+2026-06-03T23:11:57 | lcro.latent_analysis     | INFO    | [progress] done=80 total=200
+2026-06-03T23:13:49 | lcro.latent_analysis     | INFO    | [progress] done=100 total=200
+2026-06-03T23:15:56 | lcro.latent_analysis     | INFO    | [progress] done=120 total=200
+2026-06-03T23:18:06 | lcro.latent_analysis     | INFO    | [progress] done=140 total=200
+2026-06-03T23:20:04 | lcro.latent_analysis     | INFO    | [progress] done=160 total=200
+2026-06-03T23:22:14 | lcro.latent_analysis     | INFO    | [progress] done=180 total=200
+2026-06-03T23:24:13 | lcro.latent_analysis     | INFO    | [progress] done=200 total=200
+2026-06-03T23:24:13 | lcro.latent_analysis     | INFO    | [variant_done] variant=vanilla_dpo mean_coherence=0.2745 task_accuracy=0.045 n_problems=200
+2026-06-03T23:24:13 | lcro.latent_analysis     | INFO    | [variant_start] variant=lcro
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.91s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:05<00:05,  2.77s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:07<00:02,  2.39s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:08<00:00,  2.11s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:08<00:00,  2.22s/it]
+2026-06-03T23:25:21 | lcro.latent_analysis     | INFO    | [progress] done=20 total=200
+2026-06-03T23:27:07 | lcro.latent_analysis     | INFO    | [progress] done=40 total=200
+2026-06-03T23:29:13 | lcro.latent_analysis     | INFO    | [progress] done=60 total=200
+2026-06-03T23:31:07 | lcro.latent_analysis     | INFO    | [progress] done=80 total=200
+2026-06-03T23:33:04 | lcro.latent_analysis     | INFO    | [progress] done=100 total=200
+2026-06-03T23:35:11 | lcro.latent_analysis     | INFO    | [progress] done=120 total=200
+2026-06-03T23:37:14 | lcro.latent_analysis     | INFO    | [progress] done=140 total=200
+2026-06-03T23:39:10 | lcro.latent_analysis     | INFO    | [progress] done=160 total=200
+2026-06-03T23:41:11 | lcro.latent_analysis     | INFO    | [progress] done=180 total=200
+2026-06-03T23:43:08 | lcro.latent_analysis     | INFO    | [progress] done=200 total=200
+2026-06-03T23:43:08 | lcro.latent_analysis     | INFO    | [variant_done] variant=lcro mean_coherence=0.2705 task_accuracy=0.04 n_problems=200
+2026-06-03T23:43:10 | lcro.latent_analysis     | WARNING | [tsne_failed] error=TSNE.__init__() got an unexpected keyword argument 'n_iter'
+2026-06-03T23:43:10 | lcro.latent_analysis     | INFO    | [done] output_dir=results/latent_analysis/qwen/bbh

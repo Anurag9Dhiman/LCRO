@@ -1,0 +1,44 @@
+2026-07-22T17:39:47 | lcro.generate            | INFO    | [start] model=glm dataset=math model_path=/scratch/ma25m004/huggingface_cache/models--THUDM--glm-edge-4b-chat/snapshots/a1817f2ab339ecdd8497c4d752ea71a65299f29a K=4 temperature=0.7 resume=True
+Traceback (most recent call last):
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/models/auto/configuration_auto.py", line 1023, in from_pretrained
+    config_class = CONFIG_MAPPING[config_dict["model_type"]]
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/models/auto/configuration_auto.py", line 725, in __getitem__
+    raise KeyError(key)
+KeyError: 'glm'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ma25m004/lcro/src/trajectory/generator.py", line 134, in load_policy_model
+    model = AutoModelForCausalLM.from_pretrained(
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 526, in from_pretrained
+    config, kwargs = AutoConfig.from_pretrained(
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/models/auto/configuration_auto.py", line 1025, in from_pretrained
+    raise ValueError(
+ValueError: The checkpoint you are trying to load has model type `glm` but Transformers does not recognize this architecture. This could be because of an issue with the checkpoint, or because your version of Transformers is out of date.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/models/auto/configuration_auto.py", line 1023, in from_pretrained
+    config_class = CONFIG_MAPPING[config_dict["model_type"]]
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/models/auto/configuration_auto.py", line 725, in __getitem__
+    raise KeyError(key)
+KeyError: 'glm'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ma25m004/lcro/scripts/run_generate_trajectories.py", line 126, in <module>
+    main()
+  File "/home/ma25m004/lcro/scripts/run_generate_trajectories.py", line 108, in main
+    generate_trajectories(
+  File "/home/ma25m004/lcro/src/trajectory/generator.py", line 242, in generate_trajectories
+    model, tokenizer = load_policy_model(
+  File "/home/ma25m004/lcro/src/trajectory/generator.py", line 143, in load_policy_model
+    model = AutoModelForCausalLM.from_pretrained(
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 526, in from_pretrained
+    config, kwargs = AutoConfig.from_pretrained(
+  File "/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/models/auto/configuration_auto.py", line 1025, in from_pretrained
+    raise ValueError(
+ValueError: The checkpoint you are trying to load has model type `glm` but Transformers does not recognize this architecture. This could be because of an issue with the checkpoint, or because your version of Transformers is out of date.

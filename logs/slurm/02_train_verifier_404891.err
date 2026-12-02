@@ -1,0 +1,23 @@
+environment: line 17: /opt/ohpc/admin/lmod/lmod/libexec/lmod: No such file or directory
+environment: line 17: /opt/ohpc/admin/lmod/lmod/libexec/lmod: No such file or directory
+2026-04-24T13:21:13 | lcro.verifier_train      | INFO    | [start] config=configs/lcro_config.json data_dir=data/processed output_dir=checkpoints/verifier resume=False
+2026-04-24T13:21:19 | lcro.verifier_train      | INFO    | [train_start] model=microsoft/deberta-v3-large n_train_pairs=84161 n_val_pairs=9351 n_pos=30183 n_neg=63329 dtype=bfloat16
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/tokenization_utils_base.py:1617: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be deprecated in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+/home/ma25m004/lcro_env/lib/python3.10/site-packages/transformers/convert_slow_tokenizer.py:558: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+2026-04-24T13:23:25 | lcro.verifier_train      | INFO    | [step] epoch=1 step=100 train_loss=0.215261 lr=1.52e-06
+2026-04-24T13:25:16 | lcro.verifier_train      | INFO    | [step] epoch=1 step=200 train_loss=0.21182 lr=3.04e-06
+2026-04-24T13:27:06 | lcro.verifier_train      | INFO    | [step] epoch=1 step=300 train_loss=0.211968 lr=4.56e-06
+2026-04-24T13:28:57 | lcro.verifier_train      | INFO    | [step] epoch=1 step=400 train_loss=0.210533 lr=6.08e-06
+2026-04-24T13:30:47 | lcro.verifier_train      | INFO    | [step] epoch=1 step=500 train_loss=0.204345 lr=7.6e-06
+Traceback (most recent call last):
+  File "/home/ma25m004/lcro/scripts/run_train_verifier.py", line 83, in <module>
+    main()
+  File "/home/ma25m004/lcro/scripts/run_train_verifier.py", line 68, in main
+    train_verifier(
+  File "/home/ma25m004/lcro/src/verifier/trainer.py", line 354, in train_verifier
+    cal = compute_calibration(model, val_loader, device)
+  File "/home/ma25m004/lcro/src/verifier/trainer.py", line 170, in compute_calibration
+    preds = model(input_ids=ids, attention_mask=mask).cpu().numpy()
+TypeError: Got unsupported ScalarType BFloat16

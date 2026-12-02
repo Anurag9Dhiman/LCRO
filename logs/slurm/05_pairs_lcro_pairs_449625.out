@@ -1,0 +1,4 @@
+[SLURM] Job ID: 449625  Node: rsgpu004  Model: mistral  Dataset: bbh
+[SLURM] Start: Mon Jun  1 21:12:45 IST 2026
+[build_pairs] Done. Pairs → data/pairs/mistral/bbh/
+[SLURM] Build pairs done (mistral/bbh): Mon Jun  1 21:12:50 IST 2026

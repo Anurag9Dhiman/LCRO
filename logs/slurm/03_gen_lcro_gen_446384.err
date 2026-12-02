@@ -1,0 +1,48 @@
+2026-05-31T13:32:34 | lcro.generate            | INFO    | [start] model=qwen dataset=gsm8k model_path=Qwen/Qwen2-7B-Instruct K=4 temperature=0.7 resume=True
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:03<00:09,  3.33s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:06<00:06,  3.32s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:09<00:03,  3.24s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:12<00:00,  3.12s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:12<00:00,  3.18s/it]
+2026-05-31T13:33:25 | lcro.generate            | INFO    | [start] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k shard_idx=0 n_total=2000 n_already_done=0 n_remaining=2000 K=4 temperature=0.7 seed=983778197
+Starting from v4.46, the `logits` model output will have the same type as the model (except at train time, where it will always be FP32)
+2026-05-31T13:42:10 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=50 total=2000 pct=2.5 eta_s=20481.0 throughput_prob_per_hr=342.8
+2026-05-31T13:50:44 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=100 total=2000 pct=5.0 eta_s=19731.0 throughput_prob_per_hr=346.7
+2026-05-31T13:59:07 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=150 total=2000 pct=7.5 eta_s=19010.0 throughput_prob_per_hr=350.3
+2026-05-31T14:07:40 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=200 total=2000 pct=10.0 eta_s=18490.0 throughput_prob_per_hr=350.5
+2026-05-31T14:16:15 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=250 total=2000 pct=12.5 eta_s=17991.0 throughput_prob_per_hr=350.2
+2026-05-31T14:24:58 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=300 total=2000 pct=15.0 eta_s=17523.0 throughput_prob_per_hr=349.3
+2026-05-31T14:33:27 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=350 total=2000 pct=17.5 eta_s=16978.0 throughput_prob_per_hr=349.9
+2026-05-31T14:41:29 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=400 total=2000 pct=20.0 eta_s=16335.0 throughput_prob_per_hr=352.6
+2026-05-31T14:48:35 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=450 total=2000 pct=22.5 eta_s=15533.0 throughput_prob_per_hr=359.2
+2026-05-31T14:55:39 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=500 total=2000 pct=25.0 eta_s=14800.0 throughput_prob_per_hr=364.9
+2026-05-31T15:02:37 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=550 total=2000 pct=27.5 eta_s=14108.0 throughput_prob_per_hr=370.0
+2026-05-31T15:09:46 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=600 total=2000 pct=30.0 eta_s=13488.0 throughput_prob_per_hr=373.7
+2026-05-31T15:16:43 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=650 total=2000 pct=32.5 eta_s=12873.0 throughput_prob_per_hr=377.5
+2026-05-31T15:23:43 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=700 total=2000 pct=35.0 eta_s=12291.0 throughput_prob_per_hr=380.8
+2026-05-31T15:30:44 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=750 total=2000 pct=37.5 eta_s=11732.0 throughput_prob_per_hr=383.6
+2026-05-31T15:37:42 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=800 total=2000 pct=40.0 eta_s=11185.0 throughput_prob_per_hr=386.2
+2026-05-31T15:44:50 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=850 total=2000 pct=42.5 eta_s=10667.0 throughput_prob_per_hr=388.1
+2026-05-31T15:51:49 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=900 total=2000 pct=45.0 eta_s=10150.0 throughput_prob_per_hr=390.2
+2026-05-31T15:58:57 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=950 total=2000 pct=47.5 eta_s=9651.0 throughput_prob_per_hr=391.7
+2026-05-31T16:05:59 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=1000 total=2000 pct=50.0 eta_s=9154.0 throughput_prob_per_hr=393.3
+2026-05-31T16:06:00 | lcro.generate            | INFO    | [shard_written] path=data/trajectories/qwen/gsm8k/shard_0000_gpu0.jsonl.gz n_records=1000 size_mb=0.86
+2026-05-31T16:12:58 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=1050 total=2000 pct=52.5 eta_s=8661.0 throughput_prob_per_hr=394.9
+2026-05-31T16:19:59 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=1100 total=2000 pct=55.0 eta_s=8177.0 throughput_prob_per_hr=396.3
+2026-05-31T16:26:59 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=1150 total=2000 pct=57.5 eta_s=7697.0 throughput_prob_per_hr=397.6
+2026-05-31T16:34:08 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=1200 total=2000 pct=60.0 eta_s=7228.0 throughput_prob_per_hr=398.4
+2026-05-31T16:41:06 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=1250 total=2000 pct=62.5 eta_s=6756.0 throughput_prob_per_hr=399.6
+2026-05-31T16:48:17 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=1300 total=2000 pct=65.0 eta_s=6296.0 throughput_prob_per_hr=400.3
+2026-05-31T16:55:18 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=1350 total=2000 pct=67.5 eta_s=5832.0 throughput_prob_per_hr=401.2
+2026-05-31T17:02:19 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=1400 total=2000 pct=70.0 eta_s=5372.0 throughput_prob_per_hr=402.1
+2026-05-31T17:09:20 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=1450 total=2000 pct=72.5 eta_s=4914.0 throughput_prob_per_hr=402.9
+2026-05-31T17:16:23 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=1500 total=2000 pct=75.0 eta_s=4459.0 throughput_prob_per_hr=403.7
+2026-05-31T17:23:18 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=1550 total=2000 pct=77.5 eta_s=4004.0 throughput_prob_per_hr=404.5
+2026-05-31T17:30:28 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=1600 total=2000 pct=80.0 eta_s=3556.0 throughput_prob_per_hr=405.0
+2026-05-31T17:37:36 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=1650 total=2000 pct=82.5 eta_s=3108.0 throughput_prob_per_hr=405.4
+2026-05-31T17:44:43 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=1700 total=2000 pct=85.0 eta_s=2661.0 throughput_prob_per_hr=405.9
+2026-05-31T17:51:55 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=1750 total=2000 pct=87.5 eta_s=2216.0 throughput_prob_per_hr=406.2
+2026-05-31T17:59:01 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=1800 total=2000 pct=90.0 eta_s=1771.0 throughput_prob_per_hr=406.6
+2026-05-31T18:05:58 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=1850 total=2000 pct=92.5 eta_s=1326.0 throughput_prob_per_hr=407.3
+2026-05-31T18:13:02 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=1900 total=2000 pct=95.0 eta_s=883.0 throughput_prob_per_hr=407.7
+2026-05-31T18:20:09 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=1950 total=2000 pct=97.5 eta_s=441.0 throughput_prob_per_hr=408.0
+2026-05-31T18:27:10 | lcro.generate            | INFO    | [progress] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k completed=2000 total=2000 pct=100.0 eta_s=0.0 throughput_prob_per_hr=408.5
+2026-05-31T18:27:10 | lcro.generate            | INFO    | [shard_written] path=data/trajectories/qwen/gsm8k/shard_0001_gpu0.jsonl.gz n_records=1000 size_mb=0.86
+2026-05-31T18:27:10 | lcro.generate            | INFO    | [stage_complete] model=Qwen/Qwen2-7B-Instruct dataset=gsm8k n_problems=2000 elapsed_s=17625.2
+2026-05-31T18:27:11 | lcro.generate            | INFO    | [done] model=qwen dataset=gsm8k output_dir=data/trajectories/qwen/gsm8k

@@ -1,0 +1,64 @@
+[SLURM] Job ID: 449708  Node: rsgpu023
+[SLURM] Model: mistral  Dataset: gsm8k  Variant: vanilla_dpo
+[SLURM] Start: Tue Jun  2 08:30:44 IST 2026
+Tue Jun  2 08:30:47 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.54.14              Driver Version: 550.54.14      CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100 80GB PCIe          Off |   00000000:3B:00.0 Off |                    0 |
+| N/A   55C    P0             68W /  300W |       0MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA A100 80GB PCIe          Off |   00000000:5E:00.0 Off |                    0 |
+| N/A   61C    P0             83W /  300W |       0MiB /  81920MiB |      2%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+trainable params: 41,943,040 || all params: 7,283,675,136 || trainable%: 0.5758499550960753
+{'loss': 1.5445, 'grad_norm': 17.75, 'learning_rate': 1.4705882352941175e-07, 'epoch': 0.06}
+{'loss': 1.3476, 'grad_norm': 19.0, 'learning_rate': 2.941176470588235e-07, 'epoch': 0.12}
+{'loss': 1.6262, 'grad_norm': 14.375, 'learning_rate': 4.4117647058823526e-07, 'epoch': 0.18}
+{'loss': 1.6206, 'grad_norm': 18.875, 'learning_rate': 4.995131923687487e-07, 'epoch': 0.24}
+{'loss': 1.4352, 'grad_norm': 17.5, 'learning_rate': 4.965451197130372e-07, 'epoch': 0.3}
+{'loss': 1.631, 'grad_norm': 19.375, 'learning_rate': 4.909114739839079e-07, 'epoch': 0.36}
+{'loss': 1.677, 'grad_norm': 13.625, 'learning_rate': 4.826731644963704e-07, 'epoch': 0.42}
+{'loss': 1.6763, 'grad_norm': 16.125, 'learning_rate': 4.719192614212969e-07, 'epoch': 0.47}
+{'loss': 1.4425, 'grad_norm': 19.875, 'learning_rate': 4.5876603278502027e-07, 'epoch': 0.53}
+{'loss': 1.6056, 'grad_norm': 13.75, 'learning_rate': 4.4335568741374695e-07, 'epoch': 0.59}
+{'loss': 1.6779, 'grad_norm': 14.875, 'learning_rate': 4.2585483741369755e-07, 'epoch': 0.65}
+{'loss': 1.6037, 'grad_norm': 16.875, 'learning_rate': 4.0645269681018434e-07, 'epoch': 0.71}
+{'loss': 1.6038, 'grad_norm': 17.625, 'learning_rate': 3.8535903582141184e-07, 'epoch': 0.77}
+{'loss': 1.6964, 'grad_norm': 17.625, 'learning_rate': 3.6280191288478435e-07, 'epoch': 0.83}
+{'loss': 1.5161, 'grad_norm': 17.625, 'learning_rate': 3.390252089563867e-07, 'epoch': 0.89}
+{'loss': 1.6154, 'grad_norm': 15.375, 'learning_rate': 3.142859907420615e-07, 'epoch': 0.95}
+{'loss': 1.753, 'grad_norm': 17.0, 'learning_rate': 2.8885173136805125e-07, 'epoch': 1.01}
+{'loss': 1.5295, 'grad_norm': 12.1875, 'learning_rate': 2.629974185404951e-07, 'epoch': 1.07}
+{'loss': 1.638, 'grad_norm': 16.75, 'learning_rate': 2.3700258145950493e-07, 'epoch': 1.13}
+{'loss': 1.3477, 'grad_norm': 16.125, 'learning_rate': 2.1114826863194878e-07, 'epoch': 1.19}
+{'loss': 1.3787, 'grad_norm': 15.25, 'learning_rate': 1.8571400925793852e-07, 'epoch': 1.25}
+{'loss': 1.6683, 'grad_norm': 12.875, 'learning_rate': 1.6097479104361326e-07, 'epoch': 1.31}
+{'loss': 1.3231, 'grad_norm': 21.25, 'learning_rate': 1.371980871152157e-07, 'epoch': 1.36}
+{'loss': 1.6768, 'grad_norm': 21.75, 'learning_rate': 1.146409641785882e-07, 'epoch': 1.42}
+{'loss': 1.801, 'grad_norm': 18.5, 'learning_rate': 9.354730318981561e-08, 'epoch': 1.48}
+{'loss': 1.2378, 'grad_norm': 14.1875, 'learning_rate': 7.414516258630244e-08, 'epoch': 1.54}
+{'loss': 1.7996, 'grad_norm': 16.0, 'learning_rate': 5.6644312586253044e-08, 'epoch': 1.6}
+{'loss': 1.8175, 'grad_norm': 19.5, 'learning_rate': 4.1233967214979764e-08, 'epoch': 1.66}
+{'loss': 1.663, 'grad_norm': 24.25, 'learning_rate': 2.8080738578703052e-08, 'epoch': 1.72}
+{'loss': 1.8878, 'grad_norm': 16.5, 'learning_rate': 1.732683550362954e-08, 'epoch': 1.78}
+{'loss': 1.5803, 'grad_norm': 12.5625, 'learning_rate': 9.088526016092141e-09, 'epoch': 1.84}
+{'loss': 1.6982, 'grad_norm': 13.5625, 'learning_rate': 3.4548802869627804e-09, 'epoch': 1.9}
+{'loss': 1.555, 'grad_norm': 13.5625, 'learning_rate': 4.868076312512515e-10, 'epoch': 1.96}
+{'train_runtime': 1580.5134, 'train_samples_per_second': 3.412, 'train_steps_per_second': 0.213, 'train_loss': 1.5929839185306005, 'epoch': 1.99}
+[dpo_training] Done. Model checkpoint → checkpoints/dpo/vanilla_dpo/mistral/gsm8k/
+[SLURM] DPO training done (vanilla_dpo/mistral/gsm8k): Tue Jun  2 08:57:36 IST 2026

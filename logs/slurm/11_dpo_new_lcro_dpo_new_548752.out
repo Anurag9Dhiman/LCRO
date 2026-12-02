@@ -1,0 +1,55 @@
+[SLURM] Job ID: 548752  Node: rsgpu021
+[SLURM] Model: falcon3  Dataset: bbh  Variant: lcro
+[SLURM] Start: Fri Jul 24 19:28:18 IST 2026
+Fri Jul 24 19:28:22 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.54.14              Driver Version: 550.54.14      CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100 80GB PCIe          Off |   00000000:3B:00.0 Off |                    0 |
+| N/A   47C    P0             67W /  300W |       0MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA A100 80GB PCIe          Off |   00000000:5E:00.0 Off |                    0 |
+| N/A   54C    P0             79W /  300W |       0MiB /  81920MiB |      2%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+trainable params: 20,185,088 || all params: 3,247,840,256 || trainable%: 0.6214926353816338
+{'loss': 6.328, 'grad_norm': 8.25, 'learning_rate': 2e-07, 'epoch': 0.08}
+{'loss': 7.0149, 'grad_norm': 21.125, 'learning_rate': 4e-07, 'epoch': 0.17}
+{'loss': 6.4379, 'grad_norm': 6.3125, 'learning_rate': 4.993453025430797e-07, 'epoch': 0.25}
+{'loss': 6.573, 'grad_norm': 6.78125, 'learning_rate': 4.941282791083835e-07, 'epoch': 0.33}
+{'loss': 5.7288, 'grad_norm': 9.1875, 'learning_rate': 4.838033874275615e-07, 'epoch': 0.41}
+{'loss': 6.2324, 'grad_norm': 9.875, 'learning_rate': 4.685866540361455e-07, 'epoch': 0.5}
+{'loss': 6.366, 'grad_norm': 7.59375, 'learning_rate': 4.4879645691797106e-07, 'epoch': 0.58}
+{'loss': 5.7572, 'grad_norm': 8.1875, 'learning_rate': 4.248468641187955e-07, 'epoch': 0.66}
+{'loss': 6.4868, 'grad_norm': 9.5625, 'learning_rate': 3.972389702476225e-07, 'epoch': 0.74}
+{'loss': 5.5399, 'grad_norm': 6.875, 'learning_rate': 3.665504121311318e-07, 'epoch': 0.83}
+{'loss': 5.7024, 'grad_norm': 7.8125, 'learning_rate': 3.3342328298398565e-07, 'epoch': 0.91}
+{'loss': 7.0281, 'grad_norm': 6.78125, 'learning_rate': 2.9855069796545183e-07, 'epoch': 0.99}
+{'loss': 5.5179, 'grad_norm': 6.96875, 'learning_rate': 2.626622922096782e-07, 'epoch': 1.07}
+{'loss': 5.1822, 'grad_norm': 9.25, 'learning_rate': 2.2650895475268083e-07, 'epoch': 1.16}
+{'loss': 5.8209, 'grad_norm': 9.0625, 'learning_rate': 1.9084711776635956e-07, 'epoch': 1.24}
+{'loss': 6.8124, 'grad_norm': 11.9375, 'learning_rate': 1.5642292981410976e-07, 'epoch': 1.32}
+{'loss': 6.3879, 'grad_norm': 6.53125, 'learning_rate': 1.2395664426920788e-07, 'epoch': 1.4}
+{'loss': 5.8704, 'grad_norm': 6.8125, 'learning_rate': 9.412754953531663e-08, 'epoch': 1.49}
+{'loss': 6.2046, 'grad_norm': 6.78125, 'learning_rate': 6.755975637239547e-08, 'epoch': 1.57}
+{'loss': 6.6931, 'grad_norm': 6.5625, 'learning_rate': 4.480913969818098e-08, 'epoch': 1.65}
+{'loss': 6.0542, 'grad_norm': 7.25, 'learning_rate': 2.6351708080440766e-08, 'epoch': 1.74}
+{'loss': 6.4202, 'grad_norm': 6.78125, 'learning_rate': 1.2573644263794481e-08, 'epoch': 1.82}
+{'loss': 6.2939, 'grad_norm': 7.8125, 'learning_rate': 3.763225112025204e-09, 'epoch': 1.9}
+{'loss': 6.8753, 'grad_norm': 6.875, 'learning_rate': 1.0479002401264648e-10, 'epoch': 1.98}
+{'train_runtime': 890.3983, 'train_samples_per_second': 4.346, 'train_steps_per_second': 0.272, 'train_loss': 6.243117836881275, 'epoch': 2.0}
+[dpo_training] Done. Model checkpoint → /scratch/ma25m004/lcro_new/checkpoints/dpo/lcro/falcon3/bbh/
+[SLURM] DPO training done (lcro/falcon3/bbh): Fri Jul 24 19:45:53 IST 2026
